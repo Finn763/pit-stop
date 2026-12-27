@@ -105,9 +105,11 @@ def main():
     code, tree = instrument(source, path)
 
     original = sys.excepthook
+    # CPython can clear __file__ before calling the exception hook.
+    observer_path = __file__
 
     def report_error(kind, error, trace):
-        while trace and trace.tb_frame.f_code.co_filename == __file__:
+        while trace and trace.tb_frame.f_code.co_filename == observer_path:
             trace = trace.tb_next
         error.__traceback__ = trace
         original(kind, error, trace)

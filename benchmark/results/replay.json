@@ -1,7 +1,7 @@
 {
   "sourceEvaluator": "cf6d0018b8cb9e499f2c76676039d0d54cbc0822b567c5f9cdc925d1bdf7065c",
   "protocol": 1,
-  "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+  "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
   "controls": {
     "host": "Codex desktop on Windows, independent contexts",
     "model": "Inherited Codex session model, build unavailable",
@@ -24,7 +24,7 @@
       "case": "worklog",
       "run": 1,
       "fingerprint": "9d67fbbc665c12f06f8f0a65d32556096aa0c46e0c93d17ba1f49fb9081aba4d",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -89,7 +89,7 @@
       "case": "bookings",
       "run": 2,
       "fingerprint": "f593e35b08035e993b6f156a10e44b73c2edd9a9bfee642a672934957b558060",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": false,
       "metrics": {
@@ -162,7 +162,7 @@
       "case": "stockroom",
       "run": 1,
       "fingerprint": "c1eefbc17f339f4068ac5b8d1aa6f226982ae5050ed5021258089fbc93733cd6",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -235,7 +235,7 @@
       "case": "postage",
       "run": 1,
       "fingerprint": "f470992ac684d7e9fc2eac7ba9805d2efa26c2149e78da62dba21d66284f63ec",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -355,7 +355,7 @@
       "case": "bookings",
       "run": 1,
       "fingerprint": "f593e35b08035e993b6f156a10e44b73c2edd9a9bfee642a672934957b558060",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -579,7 +579,7 @@
       "case": "postage",
       "run": 1,
       "fingerprint": "f470992ac684d7e9fc2eac7ba9805d2efa26c2149e78da62dba21d66284f63ec",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -644,7 +644,7 @@
       "case": "worklog",
       "run": 2,
       "fingerprint": "9d67fbbc665c12f06f8f0a65d32556096aa0c46e0c93d17ba1f49fb9081aba4d",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -709,7 +709,7 @@
       "case": "postage",
       "run": 2,
       "fingerprint": "f470992ac684d7e9fc2eac7ba9805d2efa26c2149e78da62dba21d66284f63ec",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -829,7 +829,7 @@
       "case": "postage",
       "run": 2,
       "fingerprint": "f470992ac684d7e9fc2eac7ba9805d2efa26c2149e78da62dba21d66284f63ec",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -894,7 +894,7 @@
       "case": "stockroom",
       "run": 2,
       "fingerprint": "c1eefbc17f339f4068ac5b8d1aa6f226982ae5050ed5021258089fbc93733cd6",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -967,7 +967,7 @@
       "case": "stockroom",
       "run": 2,
       "fingerprint": "c1eefbc17f339f4068ac5b8d1aa6f226982ae5050ed5021258089fbc93733cd6",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -1169,7 +1169,7 @@
       "case": "worklog",
       "run": 1,
       "fingerprint": "9d67fbbc665c12f06f8f0a65d32556096aa0c46e0c93d17ba1f49fb9081aba4d",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -1289,7 +1289,7 @@
       "case": "worklog",
       "run": 2,
       "fingerprint": "9d67fbbc665c12f06f8f0a65d32556096aa0c46e0c93d17ba1f49fb9081aba4d",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -1409,7 +1409,7 @@
       "case": "bookings",
       "run": 1,
       "fingerprint": "f593e35b08035e993b6f156a10e44b73c2edd9a9bfee642a672934957b558060",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -1482,7 +1482,7 @@
       "case": "worklog",
       "run": 2,
       "fingerprint": "9d67fbbc665c12f06f8f0a65d32556096aa0c46e0c93d17ba1f49fb9081aba4d",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -1547,7 +1547,7 @@
       "case": "stockroom",
       "run": 1,
       "fingerprint": "c1eefbc17f339f4068ac5b8d1aa6f226982ae5050ed5021258089fbc93733cd6",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -1751,7 +1751,7 @@
       "case": "postage",
       "run": 2,
       "fingerprint": "f470992ac684d7e9fc2eac7ba9805d2efa26c2149e78da62dba21d66284f63ec",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -1816,7 +1816,7 @@
       "case": "postage",
       "run": 1,
       "fingerprint": "f470992ac684d7e9fc2eac7ba9805d2efa26c2149e78da62dba21d66284f63ec",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -1881,7 +1881,7 @@
       "case": "stockroom",
       "run": 2,
       "fingerprint": "c1eefbc17f339f4068ac5b8d1aa6f226982ae5050ed5021258089fbc93733cd6",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -1954,7 +1954,7 @@
       "case": "bookings",
       "run": 2,
       "fingerprint": "f593e35b08035e993b6f156a10e44b73c2edd9a9bfee642a672934957b558060",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": false,
       "metrics": {
@@ -2178,7 +2178,7 @@
       "case": "bookings",
       "run": 1,
       "fingerprint": "f593e35b08035e993b6f156a10e44b73c2edd9a9bfee642a672934957b558060",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -2251,7 +2251,7 @@
       "case": "worklog",
       "run": 1,
       "fingerprint": "9d67fbbc665c12f06f8f0a65d32556096aa0c46e0c93d17ba1f49fb9081aba4d",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -2316,7 +2316,7 @@
       "case": "bookings",
       "run": 2,
       "fingerprint": "f593e35b08035e993b6f156a10e44b73c2edd9a9bfee642a672934957b558060",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": false,
       "metrics": {
@@ -2389,7 +2389,7 @@
       "case": "stockroom",
       "run": 1,
       "fingerprint": "c1eefbc17f339f4068ac5b8d1aa6f226982ae5050ed5021258089fbc93733cd6",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {

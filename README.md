@@ -23,7 +23,9 @@ From a trusted copy of this release, use Node.js 22+ and Git.
 node bin/pit-stop.mjs install
 ```
 
-This installs the shared engine under `~/.pit-stop/engine` and the skill under `~/.agents/skills/pit-stop`. It leaves existing unmanaged copies alone. Restart or refresh your host's skill list. For another skill directory, see the [host setup and evidence matrix](docs/INSTALL.md). The v1 package is prepared for release. No registry publication is assumed.
+This installs the shared engine under `~/.pit-stop/engine` and the skill under `~/.agents/skills/pit-stop`. It leaves existing unmanaged copies alone. Restart or refresh your host's skill list. For another skill directory, see the [host setup and evidence matrix](docs/INSTALL.md).
+
+The [v1.0.0 downloads](https://github.com/Finn763/pit-stop/releases/tag/v1.0.0) include the standalone skill, an offline installation package, the source tree and SHA-256 checksums.
 
 **Basic mode** works by copying [skills/pit-stop](skills/pit-stop/) into your host's skill directory. No engine is needed. It supports diagnosis, prioritized findings, repair proposals and separate unified diffs. The project stays untouched.
 

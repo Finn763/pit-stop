@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## v1.0.0 · Prepared for release
+## v1.0.0 · 2026-12-27
 
 - Added the on-demand local engine, standalone basic mode, verified installation, update and removal.
 - Made diagnosis read-only and organized investigation by project structure, scope, risk and evidence.

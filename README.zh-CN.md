@@ -23,7 +23,9 @@
 node bin/pit-stop.mjs install
 ```
 
-引擎安装到 `~/.pit-stop/engine`，Skill 安装到 `~/.agents/skills/pit-stop`。安装器会保护已有的非托管副本。刷新宿主的技能列表或重启宿主后即可使用。其他目录与各宿主实测情况见[安装和兼容性矩阵](docs/INSTALL.zh-CN.md)。v1 包已进入发布准备，使用本地命令无需等待上架。
+引擎安装到 `~/.pit-stop/engine`，Skill 安装到 `~/.agents/skills/pit-stop`。安装器会保护已有的非托管副本。刷新宿主的技能列表或重启宿主后即可使用。其他目录与各宿主实测情况见[安装和兼容性矩阵](docs/INSTALL.zh-CN.md)。
+
+在 [v1.0.0 下载页](https://github.com/Finn763/pit-stop/releases/tag/v1.0.0) 可获取独立 Skill、增强版离线安装包、源码和 SHA-256 校验值。
 
 **基础模式**只需将 [skills/pit-stop](skills/pit-stop/) 复制到宿主的技能目录。没有引擎也可以诊断项目、整理问题优先级、设计修复方案并提供独立的统一差异补丁。项目文件保持不变。
 

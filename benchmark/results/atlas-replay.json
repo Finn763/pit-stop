@@ -1,7 +1,7 @@
 {
   "sourceEvaluator": "9e0b448f293930e0fab8c018b38be7505a5df825e41fd67382f41ffa08b89119",
   "protocol": 1,
-  "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+  "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
   "controls": {
     "host": "Codex Desktop on Windows, Ubuntu WSL2 workspace",
     "model": "inherited session, exact revision unavailable",
@@ -24,7 +24,7 @@
       "case": "atlas",
       "run": 2,
       "fingerprint": "594545a3247ca8f98aa88965c2e3eaeda6816a057eb5d818924695ebaf654b06",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -267,7 +267,7 @@
       "case": "atlas",
       "run": 2,
       "fingerprint": "594545a3247ca8f98aa88965c2e3eaeda6816a057eb5d818924695ebaf654b06",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -538,7 +538,7 @@
       "case": "atlas",
       "run": 2,
       "fingerprint": "594545a3247ca8f98aa88965c2e3eaeda6816a057eb5d818924695ebaf654b06",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -615,7 +615,7 @@
       "case": "atlas",
       "run": 1,
       "fingerprint": "594545a3247ca8f98aa88965c2e3eaeda6816a057eb5d818924695ebaf654b06",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -692,7 +692,7 @@
       "case": "atlas",
       "run": 1,
       "fingerprint": "594545a3247ca8f98aa88965c2e3eaeda6816a057eb5d818924695ebaf654b06",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
@@ -963,7 +963,7 @@
       "case": "atlas",
       "run": 1,
       "fingerprint": "594545a3247ca8f98aa88965c2e3eaeda6816a057eb5d818924695ebaf654b06",
-      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "evaluator": "62f960e663ea6ae12e0becd676e4c3d241bd89405e2ef54c7f2ed0f295b73179",
       "status": "completed",
       "protocolMatched": true,
       "metrics": {
