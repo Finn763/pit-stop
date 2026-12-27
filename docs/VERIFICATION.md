@@ -22,7 +22,9 @@ PIT_STOP_REQUIRE_RESTRICTED=1 npm run smoke:package
 PIT_STOP_BENCH_RESTRICTED=1 node benchmark/replay.mjs --allow-exec
 ```
 
-Use `PIT_STOP_TEST_OTHER_TMP` for a writable test directory on a second local volume. The test creates a disposable subdirectory. A skipped platform probe earns no capability claim. The checkout's CI includes Windows, Ubuntu and macOS. The [installation matrix](INSTALL.md) separates local observations from configured jobs.
+Use `PIT_STOP_TEST_OTHER_TMP` for a writable test directory on a second local volume. The test creates a disposable subdirectory. A skipped platform probe earns no capability claim.
+
+Pushes and pull requests test Node.js 22, 24 and 26 on Windows, Ubuntu and Intel macOS. To run the same macOS checks on Apple silicon, select `macos_arm64` when starting the `ci` workflow manually. The [installation matrix](INSTALL.md) lists the agent integrations tested separately.
 
 ## Required scenarios
 

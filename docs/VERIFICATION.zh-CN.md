@@ -24,6 +24,8 @@ PIT_STOP_BENCH_RESTRICTED=1 node benchmark/replay.mjs --allow-exec
 
 跨卷专项可将 `PIT_STOP_TEST_OTHER_TMP` 指向另一个本地卷上的可写临时目录。用例会在其中建立独立子目录。
 
+推送和拉取请求会在 Windows、Ubuntu 和 Intel 版 macOS 上分别测试 Node.js 22、24、26。要在 Apple 芯片上运行相同的 macOS 测试，可以在手动启动 `ci` 工作流时勾选 `macos_arm64`。各编程助手的单独验证结果见[安装与兼容性](INSTALL.zh-CN.md)。
+
 ## 必测场景
 
 表中名称对应 [test 目录](../test/) 下的测试文件。所有写入、终止进程和冲突恢复均使用临时项目。完整结果须同时看退出状态、失败数和跳过数。

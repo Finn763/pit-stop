@@ -1,6 +1,14 @@
 name: ci
 
-on: [push, pull_request, workflow_dispatch]
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      macos_arm64:
+        description: Run the macOS matrix on Apple silicon instead of Intel
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -10,16 +18,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest]
+        os:
+          - ubuntu-latest
+          - windows-latest
+          - ${{ inputs.macos_arm64 && 'macos-latest' || 'macos-26-intel' }}
         node: [22, 24, 26]
-        # Keep Apple silicon coverage without queuing all three jobs on the same runner pool.
-        include:
-          - os: macos-26-intel
-            node: 22
-          - os: macos-latest
-            node: 24
-          - os: macos-26-intel
-            node: 26
     runs-on: ${{ matrix.os }}
     timeout-minutes: 25
     steps:
