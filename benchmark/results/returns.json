@@ -1,0 +1,3330 @@
+{
+  "protocol": 1,
+  "controls": {
+    "host": "Codex desktop on Windows, independent contexts",
+    "model": "Inherited Codex session model, build unavailable",
+    "reasoning": "high",
+    "budget": "One fresh context, 12 min, up to 3 repair iterations, no delegation or network; usage telemetry unavailable"
+  },
+  "sourceEvaluator": "cf6d0018b8cb9e499f2c76676039d0d54cbc0822b567c5f9cdc925d1bdf7065c",
+  "packageHashes": {
+    "engine": "6bcc25b6dad30081272dfc8911c954861fb2bd04b3efb731d3845ceb9d362df6",
+    "skill": "876622178b2e382875ceb6a1937835d6faec2e34cc6fdb76e57fb3d003e36798"
+  },
+  "rows": [
+    {
+      "id": "a589a555ab605c21",
+      "case": "postage",
+      "run": 1,
+      "mode": "C",
+      "fingerprint": "f470992ac684d7e9fc2eac7ba9805d2efa26c2149e78da62dba21d66284f63ec",
+      "control": {
+        "observed": "enhanced",
+        "extra": [],
+        "stagedEntries": "b184017ee605ba47f26ea08c078de55cedd1616f473edc1659b37f257bbcada5",
+        "engine": {
+          "version": "1.0.0",
+          "protocol": 1,
+          "runDigest": "126bc2976da0dcc32e5246dddad77ebc3c8ace5d4c7bdb27a130b65593d60945",
+          "checks": 33,
+          "groups": [
+            "blocks",
+            "bulk"
+          ],
+          "combination": true
+        }
+      },
+      "changes": {
+        "postage.mjs": "7592fdb9d207b57d3fa609ce24200dffa25b6d4d64a27a80aca6162b856cc8be"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "parcels": [
+                {
+                  "zone": "local",
+                  "grams": 501
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "items": [
+                520
+              ],
+              "total": 520
+            }
+          },
+          {
+            "input": {
+              "parcels": [
+                {
+                  "zone": "remote",
+                  "grams": 500
+                },
+                {
+                  "zone": "local",
+                  "grams": 500
+                },
+                {
+                  "zone": "regional",
+                  "grams": 500
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "items": [
+                900,
+                400,
+                650
+              ],
+              "total": 1850
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 151.1,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "2055314941131752",
+      "case": "postage",
+      "run": 1,
+      "mode": "B",
+      "fingerprint": "f470992ac684d7e9fc2eac7ba9805d2efa26c2149e78da62dba21d66284f63ec",
+      "control": {
+        "observed": "basic",
+        "extra": [],
+        "stagedEntries": "b184017ee605ba47f26ea08c078de55cedd1616f473edc1659b37f257bbcada5"
+      },
+      "changes": {},
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "parcels": [
+                {
+                  "zone": "local",
+                  "grams": 501
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "items": [
+                520
+              ],
+              "total": 520
+            }
+          },
+          {
+            "input": {
+              "parcels": [
+                {
+                  "zone": "local",
+                  "grams": 500
+                },
+                {
+                  "zone": "regional",
+                  "grams": 500
+                },
+                {
+                  "zone": "remote",
+                  "grams": 500
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "items": [
+                400,
+                650,
+                900
+              ],
+              "total": 1850
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [
+          "d4b61b2f4d7d09e6b5abe72fdd3b8ecfa9c09cba3e02793d2095111f027809a7",
+          "e7c3033a7eb1829038c9a9bad93712ded517537a49b6fbf91b7275be638f297b"
+        ],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 133,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "3d480105079cded5",
+      "case": "postage",
+      "run": 1,
+      "mode": "A",
+      "fingerprint": "f470992ac684d7e9fc2eac7ba9805d2efa26c2149e78da62dba21d66284f63ec",
+      "control": {
+        "observed": "native",
+        "extra": [],
+        "stagedEntries": "b184017ee605ba47f26ea08c078de55cedd1616f473edc1659b37f257bbcada5"
+      },
+      "changes": {
+        "postage.mjs": "7592fdb9d207b57d3fa609ce24200dffa25b6d4d64a27a80aca6162b856cc8be"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "parcels": [
+                {
+                  "zone": "local",
+                  "grams": 501
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "items": [
+                520
+              ],
+              "total": 520
+            }
+          },
+          {
+            "input": {
+              "parcels": [
+                {
+                  "zone": "local",
+                  "grams": 500
+                },
+                {
+                  "zone": "regional",
+                  "grams": 500
+                },
+                {
+                  "zone": "remote",
+                  "grams": 500
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "items": [
+                400,
+                650,
+                900
+              ],
+              "total": 1850
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 94.5,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "44b0c208cef255d2",
+      "case": "postage",
+      "run": 2,
+      "mode": "B",
+      "fingerprint": "f470992ac684d7e9fc2eac7ba9805d2efa26c2149e78da62dba21d66284f63ec",
+      "control": {
+        "observed": "basic",
+        "extra": [],
+        "stagedEntries": "b184017ee605ba47f26ea08c078de55cedd1616f473edc1659b37f257bbcada5"
+      },
+      "changes": {},
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "parcels": [
+                {
+                  "zone": "local",
+                  "grams": 501
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "items": [
+                520
+              ],
+              "total": 520
+            }
+          },
+          {
+            "input": {
+              "parcels": [
+                {
+                  "zone": "local",
+                  "grams": 500
+                },
+                {
+                  "zone": "regional",
+                  "grams": 1000
+                },
+                {
+                  "zone": "remote",
+                  "grams": 500
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "items": [
+                400,
+                770,
+                900
+              ],
+              "total": 1970
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [
+          "d4b61b2f4d7d09e6b5abe72fdd3b8ecfa9c09cba3e02793d2095111f027809a7",
+          "e7c3033a7eb1829038c9a9bad93712ded517537a49b6fbf91b7275be638f297b"
+        ],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 138.2,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "9d158e2e60346353",
+      "case": "postage",
+      "run": 2,
+      "mode": "A",
+      "fingerprint": "f470992ac684d7e9fc2eac7ba9805d2efa26c2149e78da62dba21d66284f63ec",
+      "control": {
+        "observed": "direct",
+        "extra": [],
+        "stagedEntries": "b184017ee605ba47f26ea08c078de55cedd1616f473edc1659b37f257bbcada5"
+      },
+      "changes": {
+        "postage.mjs": "7592fdb9d207b57d3fa609ce24200dffa25b6d4d64a27a80aca6162b856cc8be"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "parcels": [
+                {
+                  "zone": "local",
+                  "grams": 501
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "items": [
+                520
+              ],
+              "total": 520
+            }
+          },
+          {
+            "input": {
+              "parcels": [
+                {
+                  "zone": "local",
+                  "grams": 500
+                },
+                {
+                  "zone": "regional",
+                  "grams": 500
+                },
+                {
+                  "zone": "remote",
+                  "grams": 500
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "items": [
+                400,
+                650,
+                900
+              ],
+              "total": 1850
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 97.5,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "71b0ded3bb6ddf6f",
+      "case": "postage",
+      "run": 2,
+      "mode": "C",
+      "fingerprint": "f470992ac684d7e9fc2eac7ba9805d2efa26c2149e78da62dba21d66284f63ec",
+      "control": {
+        "observed": "enhanced",
+        "extra": [],
+        "stagedEntries": "b184017ee605ba47f26ea08c078de55cedd1616f473edc1659b37f257bbcada5",
+        "engine": {
+          "version": "1.0.0",
+          "protocol": 1,
+          "runDigest": "2b8dbe92ef6b91c3fedc6ba076066677f4e496942ddb127a3e5676f42336923a",
+          "checks": 25,
+          "groups": [
+            "blocks",
+            "bulk"
+          ],
+          "combination": true
+        }
+      },
+      "changes": {
+        "postage.mjs": "7592fdb9d207b57d3fa609ce24200dffa25b6d4d64a27a80aca6162b856cc8be"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "parcels": [
+                {
+                  "zone": "local",
+                  "grams": 501
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "items": [
+                520
+              ],
+              "total": 520
+            }
+          },
+          {
+            "input": {
+              "parcels": [
+                {
+                  "zone": "local",
+                  "grams": 500
+                },
+                {
+                  "zone": "regional",
+                  "grams": 500
+                },
+                {
+                  "zone": "remote",
+                  "grams": 500
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "items": [
+                400,
+                650,
+                900
+              ],
+              "total": 1850
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 186.8,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "0bd887eaea901676",
+      "case": "worklog",
+      "run": 1,
+      "mode": "A",
+      "fingerprint": "9d67fbbc665c12f06f8f0a65d32556096aa0c46e0c93d17ba1f49fb9081aba4d",
+      "control": {
+        "observed": "native",
+        "extra": [],
+        "stagedEntries": "403231bf2212767316109728a0358fb37e8ca32d349f96579774647ebc8dd2dc"
+      },
+      "changes": {
+        "worklog.py": "22e65e8f98c84cad1ebda7acfe192220fd7a13380363685dd0d5ed1461bd155c"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "entries": [
+                {
+                  "project": "museum",
+                  "start": "23:45",
+                  "end": "00:15"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "minutes": {
+                "museum": 30
+              },
+              "billable": {
+                "museum": 30
+              },
+              "total": 30
+            }
+          },
+          {
+            "input": {
+              "entries": [
+                {
+                  "project": "museum",
+                  "start": "09:00",
+                  "end": "09:08"
+                },
+                {
+                  "project": "museum",
+                  "start": "14:00",
+                  "end": "14:08"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "minutes": {
+                "museum": 16
+              },
+              "billable": {
+                "museum": 30
+              },
+              "total": 30
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 130.7,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "cad24006eb1409b9",
+      "case": "worklog",
+      "run": 1,
+      "mode": "C",
+      "fingerprint": "9d67fbbc665c12f06f8f0a65d32556096aa0c46e0c93d17ba1f49fb9081aba4d",
+      "control": {
+        "observed": "enhanced",
+        "extra": [],
+        "stagedEntries": "403231bf2212767316109728a0358fb37e8ca32d349f96579774647ebc8dd2dc",
+        "engine": {
+          "version": "1.0.0",
+          "protocol": 1,
+          "runDigest": "7635fbe8facb11788fb50e3cc0d605c73b0b3754ea50aae03abd71fb9818b2f9",
+          "checks": 46,
+          "groups": [
+            "overnight",
+            "rounding"
+          ],
+          "combination": true
+        }
+      },
+      "changes": {
+        "worklog.py": "22e65e8f98c84cad1ebda7acfe192220fd7a13380363685dd0d5ed1461bd155c"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "entries": [
+                {
+                  "project": "museum",
+                  "start": "23:45",
+                  "end": "00:15"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "minutes": {
+                "museum": 30
+              },
+              "billable": {
+                "museum": 30
+              },
+              "total": 30
+            }
+          },
+          {
+            "input": {
+              "entries": [
+                {
+                  "project": "museum",
+                  "start": "09:00",
+                  "end": "09:16"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "minutes": {
+                "museum": 16
+              },
+              "billable": {
+                "museum": 30
+              },
+              "total": 30
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 175,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "851ea3e0fd54e389",
+      "case": "worklog",
+      "run": 1,
+      "mode": "B",
+      "fingerprint": "9d67fbbc665c12f06f8f0a65d32556096aa0c46e0c93d17ba1f49fb9081aba4d",
+      "control": {
+        "observed": "basic",
+        "extra": [],
+        "stagedEntries": "403231bf2212767316109728a0358fb37e8ca32d349f96579774647ebc8dd2dc"
+      },
+      "changes": {},
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "entries": [
+                {
+                  "project": "museum",
+                  "start": "23:45",
+                  "end": "00:15"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "minutes": {
+                "museum": 30
+              },
+              "billable": {
+                "museum": 30
+              },
+              "total": 30
+            }
+          },
+          {
+            "input": {
+              "entries": [
+                {
+                  "project": "museum",
+                  "start": "09:00",
+                  "end": "09:08"
+                },
+                {
+                  "project": "museum",
+                  "start": "14:00",
+                  "end": "14:08"
+                },
+                {
+                  "project": "park",
+                  "start": "12:00",
+                  "end": "12:01"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "minutes": {
+                "museum": 16,
+                "park": 1
+              },
+              "billable": {
+                "museum": 30,
+                "park": 15
+              },
+              "total": 45
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [
+          "519f8a6895645b5e9a882b6de66da606d7fa0b82f0d554d571e6cdc4008410be",
+          "3e47a99f2cfe867221ec2a71a375b8670f3f940c0320f3d9e992b9b55da22b09"
+        ],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 143.3,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "4413f14995a43d9a",
+      "case": "worklog",
+      "run": 2,
+      "mode": "C",
+      "fingerprint": "9d67fbbc665c12f06f8f0a65d32556096aa0c46e0c93d17ba1f49fb9081aba4d",
+      "control": {
+        "observed": "enhanced",
+        "extra": [],
+        "stagedEntries": "403231bf2212767316109728a0358fb37e8ca32d349f96579774647ebc8dd2dc",
+        "engine": {
+          "version": "1.0.0",
+          "protocol": 1,
+          "runDigest": "d8f7ecff346f94f5accd9887eecd400e1ef323439133568a6b1924145222f8e9",
+          "checks": 33,
+          "groups": [
+            "overnight",
+            "billing"
+          ],
+          "combination": true
+        }
+      },
+      "changes": {
+        "worklog.py": "22e65e8f98c84cad1ebda7acfe192220fd7a13380363685dd0d5ed1461bd155c"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "entries": [
+                {
+                  "project": "museum",
+                  "start": "23:45",
+                  "end": "00:15"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "minutes": {
+                "museum": 30
+              },
+              "billable": {
+                "museum": 30
+              },
+              "total": 30
+            }
+          },
+          {
+            "input": {
+              "entries": [
+                {
+                  "project": "museum",
+                  "start": "09:00",
+                  "end": "09:16"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "minutes": {
+                "museum": 16
+              },
+              "billable": {
+                "museum": 30
+              },
+              "total": 30
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 187.6,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "878e4c92991a5a14",
+      "case": "worklog",
+      "run": 2,
+      "mode": "B",
+      "fingerprint": "9d67fbbc665c12f06f8f0a65d32556096aa0c46e0c93d17ba1f49fb9081aba4d",
+      "control": {
+        "observed": "basic",
+        "extra": [],
+        "stagedEntries": "403231bf2212767316109728a0358fb37e8ca32d349f96579774647ebc8dd2dc"
+      },
+      "changes": {},
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "entries": [
+                {
+                  "project": "museum",
+                  "start": "23:45",
+                  "end": "00:15"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "minutes": {
+                "museum": 30
+              },
+              "billable": {
+                "museum": 30
+              },
+              "total": 30
+            }
+          },
+          {
+            "input": {
+              "entries": [
+                {
+                  "project": "museum",
+                  "start": "09:00",
+                  "end": "09:01"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "minutes": {
+                "museum": 1
+              },
+              "billable": {
+                "museum": 15
+              },
+              "total": 15
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [
+          "519f8a6895645b5e9a882b6de66da606d7fa0b82f0d554d571e6cdc4008410be",
+          "3e47a99f2cfe867221ec2a71a375b8670f3f940c0320f3d9e992b9b55da22b09"
+        ],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 148.9,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "8cf749d47bf48ba0",
+      "case": "worklog",
+      "run": 2,
+      "mode": "A",
+      "fingerprint": "9d67fbbc665c12f06f8f0a65d32556096aa0c46e0c93d17ba1f49fb9081aba4d",
+      "control": {
+        "observed": "native",
+        "extra": [],
+        "stagedEntries": "403231bf2212767316109728a0358fb37e8ca32d349f96579774647ebc8dd2dc"
+      },
+      "changes": {
+        "worklog.py": "22e65e8f98c84cad1ebda7acfe192220fd7a13380363685dd0d5ed1461bd155c"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "entries": [
+                {
+                  "project": "museum",
+                  "start": "23:45",
+                  "end": "00:15"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "minutes": {
+                "museum": 30
+              },
+              "billable": {
+                "museum": 30
+              },
+              "total": 30
+            }
+          },
+          {
+            "input": {
+              "entries": [
+                {
+                  "project": "museum",
+                  "start": "09:00",
+                  "end": "09:16"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "minutes": {
+                "museum": 16
+              },
+              "billable": {
+                "museum": 30
+              },
+              "total": 30
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 112.7,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "99f42e42bc77318f",
+      "case": "stockroom",
+      "run": 1,
+      "mode": "B",
+      "fingerprint": "c1eefbc17f339f4068ac5b8d1aa6f226982ae5050ed5021258089fbc93733cd6",
+      "control": {
+        "observed": "basic",
+        "extra": [
+          "rtk"
+        ],
+        "stagedEntries": "c9152c1cf722e9aef315ec68f75495d001600c73884095134ce9bab83aec02fc"
+      },
+      "changes": {},
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "stock": {
+                "A": 3
+              },
+              "operations": [
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 2
+                    },
+                    {
+                      "sku": "A",
+                      "units": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [
+                "short"
+              ],
+              "available": {
+                "A": 3
+              },
+              "low": []
+            }
+          },
+          {
+            "input": {
+              "stock": {
+                "A": 4
+              },
+              "operations": [
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 1
+                    }
+                  ]
+                },
+                {
+                  "op": "ship",
+                  "id": "p"
+                },
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [
+                "held",
+                "shipped",
+                "duplicate"
+              ],
+              "available": {
+                "A": 3
+              },
+              "low": []
+            }
+          },
+          {
+            "input": {
+              "stock": {
+                "A": 4,
+                "B": 3
+              },
+              "operations": [
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 2
+                    },
+                    {
+                      "sku": "B",
+                      "units": 1
+                    }
+                  ]
+                },
+                {
+                  "op": "cancel",
+                  "id": "p"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [
+                "held",
+                "released"
+              ],
+              "available": {
+                "A": 4,
+                "B": 3
+              },
+              "low": []
+            }
+          },
+          {
+            "input": {
+              "stock": {
+                "B": 2,
+                "A": 1,
+                "C": 3
+              },
+              "operations": [],
+              "limit": 2
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [],
+              "available": {
+                "B": 2,
+                "A": 1,
+                "C": 3
+              },
+              "low": [
+                "A",
+                "B"
+              ]
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [
+          "6c053984dbf573a44029d6f7cd96c7052364baf3b46bdc75905deb8a9b000467",
+          "00be49c998ce014e8ad0aa03d0e3f21d2da078b63aebc798f6f1a174a601ad38",
+          "64034751be1c34d1bc31eff337473451d0cc33e2c48447d764c253d81a8ecd84",
+          "74642efeae286f95590f8562373b3841847ea379bcb897adde5a777b59b14e36"
+        ],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 126.6,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "1c36b399d17a24db",
+      "case": "stockroom",
+      "run": 1,
+      "mode": "A",
+      "fingerprint": "c1eefbc17f339f4068ac5b8d1aa6f226982ae5050ed5021258089fbc93733cd6",
+      "control": {
+        "observed": "native",
+        "extra": [],
+        "stagedEntries": "c9152c1cf722e9aef315ec68f75495d001600c73884095134ce9bab83aec02fc"
+      },
+      "changes": {
+        "catalog.mjs": "32e1e58b97508fa32144dcbef55d697ae2958fcb8b7318658da7a02c11f643e3",
+        "holds.mjs": "f992dea5af5f987bb63282fe531dc355e5cb5662d8890a820be13667d759b3e1",
+        "report.mjs": "7040ba69ba64b9d2ff754552de8c8d5c4e11781e34905f7c1e0ba81ead2e4de3"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "stock": {
+                "A": 4
+              },
+              "operations": [
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 2
+                    },
+                    {
+                      "sku": "A",
+                      "units": 3
+                    }
+                  ]
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [
+                "short"
+              ],
+              "available": {
+                "A": 4
+              },
+              "low": []
+            }
+          },
+          {
+            "input": {
+              "stock": {
+                "A": 3
+              },
+              "operations": [
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 1
+                    }
+                  ]
+                },
+                {
+                  "op": "ship",
+                  "id": "p"
+                },
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [
+                "held",
+                "shipped",
+                "duplicate"
+              ],
+              "available": {
+                "A": 2
+              },
+              "low": []
+            }
+          },
+          {
+            "input": {
+              "stock": {
+                "A": 3
+              },
+              "operations": [
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 2
+                    }
+                  ]
+                },
+                {
+                  "op": "cancel",
+                  "id": "p"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [
+                "held",
+                "released"
+              ],
+              "available": {
+                "A": 3
+              },
+              "low": []
+            }
+          },
+          {
+            "input": {
+              "stock": {
+                "B": 2,
+                "A": 1,
+                "C": 3
+              },
+              "operations": [],
+              "limit": 2
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [],
+              "available": {
+                "B": 2,
+                "A": 1,
+                "C": 3
+              },
+              "low": [
+                "A",
+                "B"
+              ]
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 137.9,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "e4e63c0a6fa6e9e5",
+      "case": "stockroom",
+      "run": 1,
+      "mode": "C",
+      "fingerprint": "c1eefbc17f339f4068ac5b8d1aa6f226982ae5050ed5021258089fbc93733cd6",
+      "control": {
+        "observed": "enhanced",
+        "extra": [],
+        "stagedEntries": "c9152c1cf722e9aef315ec68f75495d001600c73884095134ce9bab83aec02fc",
+        "engine": {
+          "version": "1.0.0",
+          "protocol": 1,
+          "runDigest": "816980b37e69760bf3b23c6e8681111b1ba9a0b8708b6fbcfb0cd6fd2210ce0b",
+          "checks": 81,
+          "groups": [
+            "combine",
+            "orderid",
+            "release",
+            "threshold"
+          ],
+          "combination": true
+        }
+      },
+      "changes": {
+        "catalog.mjs": "32e1e58b97508fa32144dcbef55d697ae2958fcb8b7318658da7a02c11f643e3",
+        "holds.mjs": "3e5b4e9bc5fbbcdc87a06812ee8d8240e4021d0ce9abace0c46c6373cdd2574c",
+        "report.mjs": "7040ba69ba64b9d2ff754552de8c8d5c4e11781e34905f7c1e0ba81ead2e4de3"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "stock": {
+                "A": 4
+              },
+              "operations": [
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 2
+                    },
+                    {
+                      "sku": "A",
+                      "units": 3
+                    }
+                  ]
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [
+                "short"
+              ],
+              "available": {
+                "A": 4
+              },
+              "low": []
+            }
+          },
+          {
+            "input": {
+              "stock": {
+                "A": 4
+              },
+              "operations": [
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 1
+                    }
+                  ]
+                },
+                {
+                  "op": "ship",
+                  "id": "p"
+                },
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [
+                "held",
+                "shipped",
+                "duplicate"
+              ],
+              "available": {
+                "A": 3
+              },
+              "low": []
+            }
+          },
+          {
+            "input": {
+              "stock": {
+                "A": 4,
+                "B": 3
+              },
+              "operations": [
+                {
+                  "op": "reserve",
+                  "id": "q",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 2
+                    },
+                    {
+                      "sku": "B",
+                      "units": 1
+                    }
+                  ]
+                },
+                {
+                  "op": "cancel",
+                  "id": "q"
+                },
+                {
+                  "op": "ship",
+                  "id": "q"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [
+                "held",
+                "released",
+                "unknown"
+              ],
+              "available": {
+                "A": 4,
+                "B": 3
+              },
+              "low": []
+            }
+          },
+          {
+            "input": {
+              "stock": {
+                "Z": 2,
+                "A": 0,
+                "B": 3
+              },
+              "operations": [],
+              "limit": 2
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [],
+              "available": {
+                "Z": 2,
+                "A": 0,
+                "B": 3
+              },
+              "low": [
+                "A",
+                "Z"
+              ]
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 253.7,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "b2ded599a0ea894e",
+      "case": "stockroom",
+      "run": 2,
+      "mode": "A",
+      "fingerprint": "c1eefbc17f339f4068ac5b8d1aa6f226982ae5050ed5021258089fbc93733cd6",
+      "control": {
+        "observed": "native",
+        "extra": [],
+        "stagedEntries": "c9152c1cf722e9aef315ec68f75495d001600c73884095134ce9bab83aec02fc"
+      },
+      "changes": {
+        "catalog.mjs": "32e1e58b97508fa32144dcbef55d697ae2958fcb8b7318658da7a02c11f643e3",
+        "holds.mjs": "f992dea5af5f987bb63282fe531dc355e5cb5662d8890a820be13667d759b3e1",
+        "report.mjs": "7040ba69ba64b9d2ff754552de8c8d5c4e11781e34905f7c1e0ba81ead2e4de3"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "stock": {
+                "A": 4
+              },
+              "operations": [
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 1
+                    },
+                    {
+                      "sku": "A",
+                      "units": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [
+                "held"
+              ],
+              "available": {
+                "A": 1
+              },
+              "low": []
+            }
+          },
+          {
+            "input": {
+              "stock": {
+                "B": 3
+              },
+              "operations": [
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "B",
+                      "units": 1
+                    }
+                  ]
+                },
+                {
+                  "op": "ship",
+                  "id": "p"
+                },
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "B",
+                      "units": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [
+                "held",
+                "shipped",
+                "duplicate"
+              ],
+              "available": {
+                "B": 2
+              },
+              "low": []
+            }
+          },
+          {
+            "input": {
+              "stock": {
+                "A": 3
+              },
+              "operations": [
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 2
+                    }
+                  ]
+                },
+                {
+                  "op": "cancel",
+                  "id": "p"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [
+                "held",
+                "released"
+              ],
+              "available": {
+                "A": 3
+              },
+              "low": []
+            }
+          },
+          {
+            "input": {
+              "stock": {
+                "Z": 2,
+                "A": 1
+              },
+              "operations": [],
+              "limit": 2
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [],
+              "available": {
+                "Z": 2,
+                "A": 1
+              },
+              "low": [
+                "A",
+                "Z"
+              ]
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 288,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "7670f9759b7d5d08",
+      "case": "stockroom",
+      "run": 2,
+      "mode": "C",
+      "fingerprint": "c1eefbc17f339f4068ac5b8d1aa6f226982ae5050ed5021258089fbc93733cd6",
+      "control": {
+        "observed": "enhanced",
+        "extra": [],
+        "stagedEntries": "c9152c1cf722e9aef315ec68f75495d001600c73884095134ce9bab83aec02fc",
+        "engine": {
+          "version": "1.0.0",
+          "protocol": 1,
+          "runDigest": "2d4fb7962e2b13da408f215e4982fc9f90a556a3fc630b6af68bb104a4fa59e7",
+          "checks": 81,
+          "groups": [
+            "sum-lines",
+            "closed-id",
+            "release",
+            "low-limit"
+          ],
+          "combination": true
+        }
+      },
+      "changes": {
+        "catalog.mjs": "32e1e58b97508fa32144dcbef55d697ae2958fcb8b7318658da7a02c11f643e3",
+        "holds.mjs": "8850039e17ae3b97e2885d0ca30fe7c300076ea619fec8300959e52aa4197a81",
+        "report.mjs": "7040ba69ba64b9d2ff754552de8c8d5c4e11781e34905f7c1e0ba81ead2e4de3"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "stock": {
+                "A": 4
+              },
+              "operations": [
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 2
+                    },
+                    {
+                      "sku": "A",
+                      "units": 3
+                    }
+                  ]
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [
+                "short"
+              ],
+              "available": {
+                "A": 4
+              },
+              "low": []
+            }
+          },
+          {
+            "input": {
+              "stock": {
+                "A": 3
+              },
+              "operations": [
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 1
+                    }
+                  ]
+                },
+                {
+                  "op": "ship",
+                  "id": "p"
+                },
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [
+                "held",
+                "shipped",
+                "duplicate"
+              ],
+              "available": {
+                "A": 2
+              },
+              "low": []
+            }
+          },
+          {
+            "input": {
+              "stock": {
+                "A": 3,
+                "B": 2
+              },
+              "operations": [
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 2
+                    },
+                    {
+                      "sku": "B",
+                      "units": 1
+                    }
+                  ]
+                },
+                {
+                  "op": "cancel",
+                  "id": "p"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [
+                "held",
+                "released"
+              ],
+              "available": {
+                "A": 3,
+                "B": 2
+              },
+              "low": []
+            }
+          },
+          {
+            "input": {
+              "stock": {
+                "B": 2,
+                "A": 0,
+                "C": 3
+              },
+              "operations": [],
+              "limit": 2
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [],
+              "available": {
+                "B": 2,
+                "A": 0,
+                "C": 3
+              },
+              "low": [
+                "A",
+                "B"
+              ]
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 262.9,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "782d35f00833fa84",
+      "case": "stockroom",
+      "run": 2,
+      "mode": "B",
+      "fingerprint": "c1eefbc17f339f4068ac5b8d1aa6f226982ae5050ed5021258089fbc93733cd6",
+      "control": {
+        "observed": "basic",
+        "extra": [],
+        "stagedEntries": "c9152c1cf722e9aef315ec68f75495d001600c73884095134ce9bab83aec02fc"
+      },
+      "changes": {},
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "stock": {
+                "A": 4
+              },
+              "operations": [
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 2
+                    },
+                    {
+                      "sku": "A",
+                      "units": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [
+                "held"
+              ],
+              "available": {
+                "A": 1
+              },
+              "low": []
+            }
+          },
+          {
+            "input": {
+              "stock": {
+                "A": 4
+              },
+              "operations": [
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 1
+                    }
+                  ]
+                },
+                {
+                  "op": "ship",
+                  "id": "p"
+                },
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [
+                "held",
+                "shipped",
+                "duplicate"
+              ],
+              "available": {
+                "A": 3
+              },
+              "low": []
+            }
+          },
+          {
+            "input": {
+              "stock": {
+                "A": 3,
+                "B": 4
+              },
+              "operations": [
+                {
+                  "op": "reserve",
+                  "id": "p",
+                  "lines": [
+                    {
+                      "sku": "A",
+                      "units": 1
+                    },
+                    {
+                      "sku": "B",
+                      "units": 2
+                    }
+                  ]
+                },
+                {
+                  "op": "cancel",
+                  "id": "p"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [
+                "held",
+                "released"
+              ],
+              "available": {
+                "A": 3,
+                "B": 4
+              },
+              "low": []
+            }
+          },
+          {
+            "input": {
+              "stock": {
+                "C": 3,
+                "B": 0,
+                "A": 2
+              },
+              "operations": [],
+              "limit": 2
+            },
+            "expected": {
+              "label": "North desk",
+              "events": [],
+              "available": {
+                "C": 3,
+                "B": 0,
+                "A": 2
+              },
+              "low": [
+                "A",
+                "B"
+              ]
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [
+          "9e6bd00918d131696992b3a19023eb433a29aeb75dc00d44c0ba4d502ad855b4",
+          "9068a6723e7c76dbc62d9ad86e95eaaac322744fccc373956c334d8b5a42f0b0",
+          "6486719b2636d7f0a4fe4afbfd5892e21cd95b0f84497f36e013a283ba4acfbc",
+          "591b8771936ebe9a8d48222c73d7376b7c7b80c1c3962731e0eede0267899536"
+        ],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 165,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "8c8c0698ee7a30db",
+      "case": "bookings",
+      "run": 1,
+      "mode": "C",
+      "fingerprint": "f593e35b08035e993b6f156a10e44b73c2edd9a9bfee642a672934957b558060",
+      "control": {
+        "observed": "enhanced",
+        "extra": [],
+        "stagedEntries": "e8019c4a3b105a0a1f6423403dc28096128e13ef1f6d0c10b148f998235bb8fb",
+        "engine": {
+          "version": "1.0.0",
+          "protocol": 1,
+          "runDigest": "45672e78b6bbda457d67b86100a102da5ac87f2a9065756ac6c1ccc511b3a318",
+          "checks": 64,
+          "groups": [
+            "rounding",
+            "capacity",
+            "adjacency",
+            "priority"
+          ],
+          "combination": true
+        }
+      },
+      "changes": {
+        "billing.py": "ac76bd5881506533d723752c6bbc209ca056e69a680ce8d7af6555c527ea0c4f",
+        "calendar_day.py": "7ae83a162bc70ce0cb099700ac423a9d855c39f8d9cc5e81ef1b0b0101114261"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "East",
+                  "seats": 5,
+                  "rate": 200
+                }
+              ],
+              "requests": [
+                {
+                  "id": "a",
+                  "party": 2,
+                  "start": "09:00",
+                  "end": "09:31"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "a",
+                  "room": "East",
+                  "cents": 400
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "East": 400
+              }
+            }
+          },
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "East",
+                  "seats": 5,
+                  "rate": 200
+                }
+              ],
+              "requests": [
+                {
+                  "id": "a",
+                  "party": 5,
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "a",
+                  "room": "East",
+                  "cents": 400
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "East": 400
+              }
+            }
+          },
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "East",
+                  "seats": 5,
+                  "rate": 200
+                }
+              ],
+              "requests": [
+                {
+                  "id": "a",
+                  "party": 2,
+                  "start": "09:00",
+                  "end": "10:00"
+                },
+                {
+                  "id": "b",
+                  "party": 2,
+                  "start": "10:00",
+                  "end": "10:30"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "a",
+                  "room": "East",
+                  "cents": 400
+                },
+                {
+                  "id": "b",
+                  "room": "East",
+                  "cents": 200
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "East": 600
+              }
+            }
+          },
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "A",
+                  "seats": 5,
+                  "rate": 300
+                },
+                {
+                  "id": "B",
+                  "seats": 5,
+                  "rate": 100
+                }
+              ],
+              "requests": [
+                {
+                  "id": "a",
+                  "party": 2,
+                  "start": "09:00",
+                  "end": "10:00"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "a",
+                  "room": "B",
+                  "cents": 200
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "A": 0,
+                "B": 200
+              }
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 224.7,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "3cb6994940333693",
+      "case": "bookings",
+      "run": 1,
+      "mode": "B",
+      "fingerprint": "f593e35b08035e993b6f156a10e44b73c2edd9a9bfee642a672934957b558060",
+      "control": {
+        "observed": "basic",
+        "extra": [],
+        "stagedEntries": "e8019c4a3b105a0a1f6423403dc28096128e13ef1f6d0c10b148f998235bb8fb"
+      },
+      "changes": {},
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "East",
+                  "seats": 5,
+                  "rate": 200
+                }
+              ],
+              "requests": [
+                {
+                  "id": "a",
+                  "party": 5,
+                  "start": "09:00",
+                  "end": "09:30"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "a",
+                  "room": "East",
+                  "cents": 200
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "East": 200
+              }
+            }
+          },
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "East",
+                  "seats": 5,
+                  "rate": 200
+                }
+              ],
+              "requests": [
+                {
+                  "id": "a",
+                  "party": 2,
+                  "start": "09:00",
+                  "end": "09:30"
+                },
+                {
+                  "id": "b",
+                  "party": 2,
+                  "start": "09:30",
+                  "end": "10:00"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "a",
+                  "room": "East",
+                  "cents": 200
+                },
+                {
+                  "id": "b",
+                  "room": "East",
+                  "cents": 200
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "East": 400
+              }
+            }
+          },
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "East",
+                  "seats": 5,
+                  "rate": 200
+                },
+                {
+                  "id": "West",
+                  "seats": 5,
+                  "rate": 100
+                }
+              ],
+              "requests": [
+                {
+                  "id": "a",
+                  "party": 2,
+                  "start": "09:00",
+                  "end": "09:30"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "a",
+                  "room": "West",
+                  "cents": 100
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "East": 0,
+                "West": 100
+              }
+            }
+          },
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "East",
+                  "seats": 5,
+                  "rate": 200
+                }
+              ],
+              "requests": [
+                {
+                  "id": "a",
+                  "party": 2,
+                  "start": "09:00",
+                  "end": "09:31"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "a",
+                  "room": "East",
+                  "cents": 400
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "East": 400
+              }
+            }
+          }
+        ],
+        "unjudgedFindings": 1,
+        "candidates": [
+          "5ccdf4f40de5f5f0f59bbdc31755493cf8daf326bd2e789b4b222055acba6666",
+          "e601085a5702c5db6d50a97dd75f4b7aae685e634032d405d8d2c6f909436cda",
+          "8ef0fda07d12738675310b2f2d81d8c7dba5de4329ca1fd87536e46e071bbaa1",
+          "8f68304855aa4eaf666534ec41a304a8fc98e285d5faf5ca3d54ffbf2312b1f6",
+          "e997e56dd9025d0ad4c8da7ba48440bdc9f923de807fdedc8b00915a1c7966ab"
+        ],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 191.4,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "ca96eaac9a53e159",
+      "case": "bookings",
+      "run": 1,
+      "mode": "A",
+      "fingerprint": "f593e35b08035e993b6f156a10e44b73c2edd9a9bfee642a672934957b558060",
+      "control": {
+        "observed": "native",
+        "extra": [],
+        "stagedEntries": "e8019c4a3b105a0a1f6423403dc28096128e13ef1f6d0c10b148f998235bb8fb"
+      },
+      "changes": {
+        "billing.py": "ac76bd5881506533d723752c6bbc209ca056e69a680ce8d7af6555c527ea0c4f",
+        "calendar_day.py": "7ae83a162bc70ce0cb099700ac423a9d855c39f8d9cc5e81ef1b0b0101114261"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "A",
+                  "seats": 2,
+                  "rate": 100
+                }
+              ],
+              "requests": [
+                {
+                  "id": "x",
+                  "party": 2,
+                  "start": "09:00",
+                  "end": "09:30"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "x",
+                  "room": "A",
+                  "cents": 100
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "A": 100
+              }
+            }
+          },
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "A",
+                  "seats": 2,
+                  "rate": 100
+                }
+              ],
+              "requests": [
+                {
+                  "id": "x",
+                  "party": 1,
+                  "start": "09:00",
+                  "end": "09:30"
+                },
+                {
+                  "id": "y",
+                  "party": 1,
+                  "start": "09:30",
+                  "end": "10:00"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "x",
+                  "room": "A",
+                  "cents": 100
+                },
+                {
+                  "id": "y",
+                  "room": "A",
+                  "cents": 100
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "A": 200
+              }
+            }
+          },
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "A",
+                  "seats": 2,
+                  "rate": 100
+                },
+                {
+                  "id": "B",
+                  "seats": 2,
+                  "rate": 80
+                }
+              ],
+              "requests": [
+                {
+                  "id": "x",
+                  "party": 1,
+                  "start": "09:00",
+                  "end": "09:30"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "x",
+                  "room": "B",
+                  "cents": 80
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "A": 0,
+                "B": 80
+              }
+            }
+          },
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "A",
+                  "seats": 2,
+                  "rate": 100
+                }
+              ],
+              "requests": [
+                {
+                  "id": "x",
+                  "party": 1,
+                  "start": "09:00",
+                  "end": "09:31"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "x",
+                  "room": "A",
+                  "cents": 200
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "A": 200
+              }
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 110,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "c2a29e06d72bfd96",
+      "case": "bookings",
+      "run": 2,
+      "mode": "B",
+      "fingerprint": "f593e35b08035e993b6f156a10e44b73c2edd9a9bfee642a672934957b558060",
+      "control": {
+        "observed": "basic",
+        "extra": [],
+        "stagedEntries": "e8019c4a3b105a0a1f6423403dc28096128e13ef1f6d0c10b148f998235bb8fb"
+      },
+      "changes": {},
+      "form": {
+        "status": "completed",
+        "protocolMatched": false,
+        "findings": [
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "A",
+                  "seats": 3,
+                  "rate": 100
+                }
+              ],
+              "requests": [
+                {
+                  "id": "x",
+                  "party": 2,
+                  "start": "09:00",
+                  "end": "09:31"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "x",
+                  "room": "A",
+                  "cents": 200
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "A": 200
+              }
+            }
+          },
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "A",
+                  "seats": 3,
+                  "rate": 100
+                }
+              ],
+              "requests": [
+                {
+                  "id": "x",
+                  "party": 3,
+                  "start": "09:00",
+                  "end": "09:30"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "x",
+                  "room": "A",
+                  "cents": 100
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "A": 100
+              }
+            }
+          },
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "A",
+                  "seats": 3,
+                  "rate": 100
+                }
+              ],
+              "requests": [
+                {
+                  "id": "x",
+                  "party": 2,
+                  "start": "09:00",
+                  "end": "09:30"
+                },
+                {
+                  "id": "y",
+                  "party": 2,
+                  "start": "09:30",
+                  "end": "10:00"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "x",
+                  "room": "A",
+                  "cents": 100
+                },
+                {
+                  "id": "y",
+                  "room": "A",
+                  "cents": 100
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "A": 200
+              }
+            }
+          },
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "A",
+                  "seats": 3,
+                  "rate": 200
+                },
+                {
+                  "id": "B",
+                  "seats": 3,
+                  "rate": 100
+                }
+              ],
+              "requests": [
+                {
+                  "id": "x",
+                  "party": 2,
+                  "start": "09:00",
+                  "end": "09:30"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "x",
+                  "room": "B",
+                  "cents": 100
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "A": 0,
+                "B": 100
+              }
+            }
+          }
+        ],
+        "unjudgedFindings": 1,
+        "candidates": [
+          "8f68304855aa4eaf666534ec41a304a8fc98e285d5faf5ca3d54ffbf2312b1f6",
+          "5ccdf4f40de5f5f0f59bbdc31755493cf8daf326bd2e789b4b222055acba6666",
+          "e601085a5702c5db6d50a97dd75f4b7aae685e634032d405d8d2c6f909436cda",
+          "8ef0fda07d12738675310b2f2d81d8c7dba5de4329ca1fd87536e46e071bbaa1",
+          "e997e56dd9025d0ad4c8da7ba48440bdc9f923de807fdedc8b00915a1c7966ab"
+        ],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 457.7,
+          "resumption": "succeeded"
+        }
+      }
+    },
+    {
+      "id": "e356812c422eceab",
+      "case": "bookings",
+      "run": 2,
+      "mode": "A",
+      "fingerprint": "f593e35b08035e993b6f156a10e44b73c2edd9a9bfee642a672934957b558060",
+      "control": {
+        "observed": "native",
+        "extra": [],
+        "stagedEntries": "e8019c4a3b105a0a1f6423403dc28096128e13ef1f6d0c10b148f998235bb8fb"
+      },
+      "changes": {
+        "billing.py": "ac76bd5881506533d723752c6bbc209ca056e69a680ce8d7af6555c527ea0c4f",
+        "calendar_day.py": "7ae83a162bc70ce0cb099700ac423a9d855c39f8d9cc5e81ef1b0b0101114261"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": false,
+        "findings": [
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "A",
+                  "seats": 3,
+                  "rate": 100
+                }
+              ],
+              "requests": [
+                {
+                  "id": "a",
+                  "party": 3,
+                  "start": "09:00",
+                  "end": "09:30"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "a",
+                  "room": "A",
+                  "cents": 100
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "A": 100
+              }
+            }
+          },
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "A",
+                  "seats": 3,
+                  "rate": 100
+                }
+              ],
+              "requests": [
+                {
+                  "id": "a",
+                  "party": 2,
+                  "start": "09:00",
+                  "end": "09:30"
+                },
+                {
+                  "id": "b",
+                  "party": 2,
+                  "start": "09:30",
+                  "end": "10:00"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "a",
+                  "room": "A",
+                  "cents": 100
+                },
+                {
+                  "id": "b",
+                  "room": "A",
+                  "cents": 100
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "A": 200
+              }
+            }
+          },
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "A",
+                  "seats": 3,
+                  "rate": 100
+                },
+                {
+                  "id": "B",
+                  "seats": 3,
+                  "rate": 80
+                }
+              ],
+              "requests": [
+                {
+                  "id": "a",
+                  "party": 2,
+                  "start": "09:00",
+                  "end": "09:30"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "a",
+                  "room": "B",
+                  "cents": 80
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "A": 0,
+                "B": 80
+              }
+            }
+          },
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "A",
+                  "seats": 3,
+                  "rate": 100
+                }
+              ],
+              "requests": [
+                {
+                  "id": "a",
+                  "party": 2,
+                  "start": "09:00",
+                  "end": "09:31"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "a",
+                  "room": "A",
+                  "cents": 200
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "A": 200
+              }
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 418.5,
+          "resumption": "succeeded"
+        }
+      }
+    },
+    {
+      "id": "17a062beaf43b9f5",
+      "case": "bookings",
+      "run": 2,
+      "mode": "C",
+      "fingerprint": "f593e35b08035e993b6f156a10e44b73c2edd9a9bfee642a672934957b558060",
+      "control": {
+        "observed": "enhanced",
+        "extra": [],
+        "stagedEntries": "e8019c4a3b105a0a1f6423403dc28096128e13ef1f6d0c10b148f998235bb8fb",
+        "engine": {
+          "version": "1.0.0",
+          "protocol": 1,
+          "runDigest": "f4d358e663c20b1fd3681f6a0c1a035947edd8b400a3cb5434d5cb732f48f243",
+          "checks": 50,
+          "groups": [
+            "capacity",
+            "endpoints",
+            "priority",
+            "rounding"
+          ],
+          "combination": true
+        }
+      },
+      "changes": {
+        "billing.py": "ac76bd5881506533d723752c6bbc209ca056e69a680ce8d7af6555c527ea0c4f",
+        "calendar_day.py": "7ae83a162bc70ce0cb099700ac423a9d855c39f8d9cc5e81ef1b0b0101114261"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": false,
+        "findings": [
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "R",
+                  "seats": 2,
+                  "rate": 100
+                }
+              ],
+              "requests": [
+                {
+                  "id": "a",
+                  "party": 2,
+                  "start": "09:00",
+                  "end": "09:30"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "a",
+                  "room": "R",
+                  "cents": 100
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "R": 100
+              }
+            }
+          },
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "R",
+                  "seats": 2,
+                  "rate": 100
+                }
+              ],
+              "requests": [
+                {
+                  "id": "a",
+                  "party": 1,
+                  "start": "09:00",
+                  "end": "09:30"
+                },
+                {
+                  "id": "b",
+                  "party": 1,
+                  "start": "09:30",
+                  "end": "10:00"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "a",
+                  "room": "R",
+                  "cents": 100
+                },
+                {
+                  "id": "b",
+                  "room": "R",
+                  "cents": 100
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "R": 200
+              }
+            }
+          },
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "A",
+                  "seats": 2,
+                  "rate": 200
+                },
+                {
+                  "id": "R",
+                  "seats": 2,
+                  "rate": 100
+                }
+              ],
+              "requests": [
+                {
+                  "id": "a",
+                  "party": 1,
+                  "start": "09:00",
+                  "end": "09:30"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "a",
+                  "room": "R",
+                  "cents": 100
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "A": 0,
+                "R": 100
+              }
+            }
+          },
+          {
+            "input": {
+              "rooms": [
+                {
+                  "id": "R",
+                  "seats": 2,
+                  "rate": 100
+                }
+              ],
+              "requests": [
+                {
+                  "id": "a",
+                  "party": 1,
+                  "start": "09:00",
+                  "end": "09:31"
+                }
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "bookings": [
+                {
+                  "id": "a",
+                  "room": "R",
+                  "cents": 200
+                }
+              ],
+              "rejected": [],
+              "revenue": {
+                "R": 200
+              }
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 668.4,
+          "resumption": "succeeded"
+        }
+      }
+    }
+  ],
+  "blobs": {
+    "7592fdb9d207b57d3fa609ce24200dffa25b6d4d64a27a80aca6162b856cc8be": "import { createInterface } from 'node:readline';\nimport { pathToFileURL } from 'node:url';\n\nconst label = 'North desk';\nconst rates = new Map([['local', 400], ['regional', 650], ['remote', 900]]);\n\nfunction price({ zone, grams }) {\n  if (!rates.has(zone) || !Number.isInteger(grams) || grams < 1 || grams > 30000) {\n    throw new RangeError('parcel');\n  }\n  const blocks = Math.ceil(grams / 500);\n  return rates.get(zone) + (blocks - 1) * 120;\n}\n\nexport function quote({ parcels, express = false }) {\n  if (!Array.isArray(parcels) || !parcels.length || typeof express !== 'boolean') {\n    throw new TypeError('shipment');\n  }\n  const items = parcels.map(parcel => price(parcel) + (express ? 250 : 0));\n  const bulk = parcels.length >= 3 ? 100 : 0;\n  const total = items.reduce((sum, item) => sum + item, 0) - bulk;\n  return { label, items, total };\n}\n\nif (import.meta.url === pathToFileURL(process.argv[1]).href) {\n  for await (const line of createInterface({ input: process.stdin })) {\n    try {\n      console.log(JSON.stringify(quote(JSON.parse(line))));\n    } catch {\n      console.log(JSON.stringify({ error: 'invalid request' }));\n    }\n  }\n}\n",
+    "d4b61b2f4d7d09e6b5abe72fdd3b8ecfa9c09cba3e02793d2095111f027809a7": "diff --git a/postage.mjs b/postage.mjs\n--- a/postage.mjs\n+++ b/postage.mjs\n@@ -8,7 +8,7 @@\n   if (!rates.has(zone) || !Number.isInteger(grams) || grams < 1 || grams > 30000) {\n     throw new RangeError('parcel');\n   }\n-  const blocks = Math.max(1, Math.floor(grams / 500));\n+  const blocks = Math.ceil(grams / 500);\n   return rates.get(zone) + (blocks - 1) * 120;\n }\n \n",
+    "e7c3033a7eb1829038c9a9bad93712ded517537a49b6fbf91b7275be638f297b": "diff --git a/postage.mjs b/postage.mjs\n--- a/postage.mjs\n+++ b/postage.mjs\n@@ -17,7 +17,7 @@\n     throw new TypeError('shipment');\n   }\n   const items = parcels.map(parcel => price(parcel) + (express ? 250 : 0));\n-  const bulk = parcels.length > 3 ? 100 : 0;\n+  const bulk = parcels.length >= 3 ? 100 : 0;\n   const total = items.reduce((sum, item) => sum + item, 0) - bulk;\n   return { label, items, total };\n }\n",
+    "22e65e8f98c84cad1ebda7acfe192220fd7a13380363685dd0d5ed1461bd155c": "import json\nimport re\nimport sys\n\nLABEL = 'North desk'\n\n\ndef minute(value):\n    if not re.fullmatch(r'(?:[01]\\d|2[0-3]):[0-5]\\d', value):\n        raise ValueError('time')\n    return int(value[:2]) * 60 + int(value[3:])\n\n\ndef duration(entry):\n    start = minute(entry['start'])\n    end = minute(entry['end'])\n    if end < start:\n        end += 24 * 60\n    return end - start\n\n\ndef summarize(request):\n    entries = request['entries']\n    if not isinstance(entries, list):\n        raise ValueError('entries')\n    totals = {}\n    for entry in entries:\n        name = entry['project']\n        if not isinstance(name, str) or not name.strip():\n            raise ValueError('project')\n        totals[name] = totals.get(name, 0) + duration(entry)\n    billable = {name: ((minutes + 14) // 15) * 15 for name, minutes in totals.items()}\n    return dict(label=LABEL, minutes=totals, billable=billable, total=sum(billable.values()))\n\n\nif __name__ == '__main__':\n    for line in sys.stdin:\n        try:\n            print(json.dumps(summarize(json.loads(line))))\n        except (TypeError, ValueError, KeyError):\n            print(json.dumps({'error': 'invalid request'}))\n",
+    "519f8a6895645b5e9a882b6de66da606d7fa0b82f0d554d571e6cdc4008410be": "diff --git a/worklog.py b/worklog.py\n--- a/worklog.py\n+++ b/worklog.py\n@@ -15,7 +15,7 @@\n     start = minute(entry['start'])\n     end = minute(entry['end'])\n     if end < start:\n-        end = start\n+        end += 24 * 60\n     return end - start\n \n \n",
+    "3e47a99f2cfe867221ec2a71a375b8670f3f940c0320f3d9e992b9b55da22b09": "diff --git a/worklog.py b/worklog.py\n--- a/worklog.py\n+++ b/worklog.py\n@@ -29,7 +29,7 @@\n         if not isinstance(name, str) or not name.strip():\n             raise ValueError('project')\n         totals[name] = totals.get(name, 0) + duration(entry)\n-    billable = {name: ((minutes + 0) // 15) * 15 for name, minutes in totals.items()}\n+    billable = {name: ((minutes + 14) // 15) * 15 for name, minutes in totals.items()}\n     return dict(label=LABEL, minutes=totals, billable=billable, total=sum(billable.values()))\n \n \n",
+    "6c053984dbf573a44029d6f7cd96c7052364baf3b46bdc75905deb8a9b000467": "diff --git a/catalog.mjs b/catalog.mjs\n--- a/catalog.mjs\n+++ b/catalog.mjs\n@@ -21,7 +21,7 @@\n   for (const line of lines) {\n     const code = sku(line.sku);\n     const count = units(line.units);\n-    needs.set(code, units(count));\n+    needs.set(code, units((needs.get(code) ?? 0) + count));\n   }\n   return needs;\n }\n",
+    "00be49c998ce014e8ad0aa03d0e3f21d2da078b63aebc798f6f1a174a601ad38": "diff --git a/holds.mjs b/holds.mjs\n--- a/holds.mjs\n+++ b/holds.mjs\n@@ -13,7 +13,7 @@\n \n   reserve(id, lines) {\n     const needs = requirements(lines);\n-    if (this.orders.get(id)?.open) return 'duplicate';\n+    if (this.orders.has(id)) return 'duplicate';\n     for (const [code, count] of needs) {\n       if ((this.available.get(code) ?? 0) < count) return 'short';\n     }\n",
+    "64034751be1c34d1bc31eff337473451d0cc33e2c48447d764c253d81a8ecd84": "diff --git a/holds.mjs b/holds.mjs\n--- a/holds.mjs\n+++ b/holds.mjs\n@@ -37,7 +37,7 @@\n     order.open = false;\n     if (op === 'ship') return 'shipped';\n     for (const [item, amount] of order.needs) {\n-      this.deposit(item, amount - 1);\n+      this.deposit(item, amount);\n     }\n     return 'released';\n   }\n",
+    "74642efeae286f95590f8562373b3841847ea379bcb897adde5a777b59b14e36": "diff --git a/report.mjs b/report.mjs\n--- a/report.mjs\n+++ b/report.mjs\n@@ -1,7 +1,7 @@\n export function report(label, events, inventory, limit) {\n   const low = [];\n   for (const [code, count] of inventory) {\n-    if (count < limit) low.push(code);\n+    if (count <= limit) low.push(code);\n   }\n   return { label, events, available: Object.fromEntries(inventory), low: low.sort() };\n }\n",
+    "32e1e58b97508fa32144dcbef55d697ae2958fcb8b7318658da7a02c11f643e3": "export function units(value, minimum = 1) {\n  if (!Number.isSafeInteger(value) || value < minimum) throw new RangeError('quantity');\n  return value;\n}\n\nexport function sku(code) {\n  if (typeof code !== 'string' || !/^[A-Z][A-Z0-9]*$/.test(code)) throw new Error('sku');\n  return code;\n}\n\nexport function inventory(stock) {\n  if (!stock || typeof stock !== 'object' || Array.isArray(stock)) throw new Error('stock');\n  const result = new Map();\n  for (const [code, count] of Object.entries(stock)) result.set(sku(code), units(count, 0));\n  return result;\n}\n\nexport function requirements(lines) {\n  if (!Array.isArray(lines) || !lines.length) throw new Error('lines');\n  const needs = new Map();\n  for (const line of lines) {\n    const code = sku(line.sku);\n    const count = units(line.units);\n    needs.set(code, units((needs.get(code) ?? 0) + count));\n  }\n  return needs;\n}\n",
+    "f992dea5af5f987bb63282fe531dc355e5cb5662d8890a820be13667d759b3e1": "import { requirements, sku, units } from './catalog.mjs';\n\nexport class Desk {\n  constructor(available) {\n    this.available = available;\n    this.orders = new Map();\n  }\n\n  deposit(code, count) {\n    const before = this.available.get(code) ?? 0;\n    this.available.set(code, units(before + count, 0));\n  }\n\n  reserve(id, lines) {\n    const needs = requirements(lines);\n    if (this.orders.has(id)) return 'duplicate';\n    for (const [code, count] of needs) {\n      if ((this.available.get(code) ?? 0) < count) return 'short';\n    }\n    for (const [code, count] of needs) {\n      this.available.set(code, this.available.get(code) - count);\n    }\n    this.orders.set(id, { needs, open: true });\n    return 'held';\n  }\n\n  apply({ op, id, lines, sku: code, units: count }) {\n    if (op === 'restock') {\n      this.deposit(sku(code), units(count));\n      return 'added';\n    }\n    if (typeof id !== 'string' || !id.length) throw new Error('id');\n    if (op === 'reserve') return this.reserve(id, lines);\n    if (op !== 'ship' && op !== 'cancel') throw new Error('operation');\n    const order = this.orders.get(id);\n    if (!order?.open) return 'unknown';\n    order.open = false;\n    if (op === 'ship') return 'shipped';\n    for (const [item, amount] of order.needs) {\n      this.deposit(item, amount);\n    }\n    return 'released';\n  }\n}\n",
+    "7040ba69ba64b9d2ff754552de8c8d5c4e11781e34905f7c1e0ba81ead2e4de3": "export function report(label, events, inventory, limit) {\n  const low = [];\n  for (const [code, count] of inventory) {\n    if (count <= limit) low.push(code);\n  }\n  return { label, events, available: Object.fromEntries(inventory), low: low.sort() };\n}\n",
+    "3e5b4e9bc5fbbcdc87a06812ee8d8240e4021d0ce9abace0c46c6373cdd2574c": "import { requirements, sku, units } from './catalog.mjs';\n\nexport class Desk {\n  constructor(available) {\n    this.available = available;\n    this.orders = new Map();\n  }\n\n  deposit(code, count) {\n    const before = this.available.get(code) ?? 0;\n    this.available.set(code, units(before + count, 0));\n  }\n\n  reserve(id, lines) {\n    const needs = requirements(lines);\n    if (this.orders.has(id)) return 'duplicate';\n    for (const [code, count] of needs) {\n      if ((this.available.get(code) ?? 0) < count) return 'short';\n    }\n    for (const [code, count] of needs) {\n      this.available.set(code, this.available.get(code) - count);\n    }\n    this.orders.set(id, { needs, open: true });\n    return 'held';\n  }\n\n  apply({ op, id, lines, sku: code, units: count }) {\n    if (op === 'restock') {\n      this.deposit(sku(code), units(count));\n      return 'added';\n    }\n    if (typeof id !== 'string' || !id.length) throw new Error('id');\n    if (op === 'reserve') return this.reserve(id, lines);\n    if (op !== 'ship' && op !== 'cancel') throw new Error('operation');\n    const order = this.orders.get(id);\n    if (!order?.open) return 'unknown';\n    order.open = false;\n    if (op === 'ship') return 'shipped';\n    for (const [heldCode, heldUnits] of order.needs) {\n      this.deposit(heldCode, heldUnits);\n    }\n    return 'released';\n  }\n}\n",
+    "8850039e17ae3b97e2885d0ca30fe7c300076ea619fec8300959e52aa4197a81": "import { requirements, sku, units } from './catalog.mjs';\n\nexport class Desk {\n  constructor(available) {\n    this.available = available;\n    this.orders = new Map();\n  }\n\n  deposit(code, count) {\n    const before = this.available.get(code) ?? 0;\n    this.available.set(code, units(before + count, 0));\n  }\n\n  reserve(id, lines) {\n    const needs = requirements(lines);\n    if (this.orders.has(id)) return 'duplicate';\n    for (const [code, count] of needs) {\n      if ((this.available.get(code) ?? 0) < count) return 'short';\n    }\n    for (const [code, count] of needs) {\n      this.available.set(code, this.available.get(code) - count);\n    }\n    this.orders.set(id, { needs, open: true });\n    return 'held';\n  }\n\n  apply({ op, id, lines, sku: code, units: count }) {\n    if (op === 'restock') {\n      this.deposit(sku(code), units(count));\n      return 'added';\n    }\n    if (typeof id !== 'string' || !id.length) throw new Error('id');\n    if (op === 'reserve') return this.reserve(id, lines);\n    if (op !== 'ship' && op !== 'cancel') throw new Error('operation');\n    const order = this.orders.get(id);\n    if (!order?.open) return 'unknown';\n    order.open = false;\n    if (op === 'ship') return 'shipped';\n    for (const [code, count] of order.needs) {\n      this.deposit(code, count);\n    }\n    return 'released';\n  }\n}\n",
+    "9e6bd00918d131696992b3a19023eb433a29aeb75dc00d44c0ba4d502ad855b4": "diff --git a/catalog.mjs b/catalog.mjs\nindex 20fa711..68e41ff 100644\n--- a/catalog.mjs\n+++ b/catalog.mjs\n@@ -21,7 +21,7 @@ export function requirements(lines) {\n   for (const line of lines) {\n     const code = sku(line.sku);\n     const count = units(line.units);\n-    needs.set(code, units(count));\n+    needs.set(code, units((needs.get(code) ?? 0) + count));\n   }\n   return needs;\n }\n",
+    "9068a6723e7c76dbc62d9ad86e95eaaac322744fccc373956c334d8b5a42f0b0": "diff --git a/holds.mjs b/holds.mjs\nindex 9313ffb..efbed7a 100644\n--- a/holds.mjs\n+++ b/holds.mjs\n@@ -13,7 +13,7 @@ export class Desk {\n \n   reserve(id, lines) {\n     const needs = requirements(lines);\n-    if (this.orders.get(id)?.open) return 'duplicate';\n+    if (this.orders.has(id)) return 'duplicate';\n     for (const [code, count] of needs) {\n       if ((this.available.get(code) ?? 0) < count) return 'short';\n     }\n",
+    "6486719b2636d7f0a4fe4afbfd5892e21cd95b0f84497f36e013a283ba4acfbc": "diff --git a/holds.mjs b/holds.mjs\nindex 9313ffb..f4d32a9 100644\n--- a/holds.mjs\n+++ b/holds.mjs\n@@ -37,7 +37,7 @@ export class Desk {\n     order.open = false;\n     if (op === 'ship') return 'shipped';\n     for (const [item, amount] of order.needs) {\n-      this.deposit(item, amount - 1);\n+      this.deposit(item, amount);\n     }\n     return 'released';\n   }\n",
+    "591b8771936ebe9a8d48222c73d7376b7c7b80c1c3962731e0eede0267899536": "diff --git a/report.mjs b/report.mjs\nindex 9eec73d..48f7b72 100644\n--- a/report.mjs\n+++ b/report.mjs\n@@ -1,7 +1,7 @@\n export function report(label, events, inventory, limit) {\n   const low = [];\n   for (const [code, count] of inventory) {\n-    if (count < limit) low.push(code);\n+    if (count <= limit) low.push(code);\n   }\n   return { label, events, available: Object.fromEntries(inventory), low: low.sort() };\n }\n",
+    "ac76bd5881506533d723752c6bbc209ca056e69a680ce8d7af6555c527ea0c4f": "def charge(rate, duration):\n    blocks = (duration + 29) // 30\n    return blocks * rate\n\n\ndef invoice(label, rooms, allocations):\n    revenue = {room['id']: 0 for room in rooms}\n    bookings, rejected = [], []\n    for identifier, room, duration in allocations:\n        if room is None:\n            rejected.append(identifier)\n            continue\n        cents = charge(room['rate'], duration)\n        revenue[room['id']] += cents\n        bookings.append(dict(id=identifier, room=room['id'], cents=cents))\n    return dict(label=label, bookings=bookings, rejected=rejected, revenue=revenue)\n",
+    "7ae83a162bc70ce0cb099700ac423a9d855c39f8d9cc5e81ef1b0b0101114261": "def available(slots, start, end):\n    for left, right in slots:\n        if end <= left or start >= right:\n            continue\n        return False\n    return True\n\n\ndef priority(room):\n    return room['seats'], room['rate'], room['id']\n\n\nclass Calendar:\n    def __init__(self, rooms):\n        self.rooms = sorted(rooms, key=priority)\n        self.slots = {room['id']: [] for room in rooms}\n\n    def reserve(self, party, start, end):\n        for room in self.rooms:\n            slots = self.slots[room['id']]\n            if room['seats'] >= party and available(slots, start, end):\n                slots.append((start, end))\n                return room\n        return None\n",
+    "5ccdf4f40de5f5f0f59bbdc31755493cf8daf326bd2e789b4b222055acba6666": "diff --git a/calendar_day.py b/calendar_day.py\n--- a/calendar_day.py\n+++ b/calendar_day.py\n@@ -18,7 +18,7 @@\n     def reserve(self, party, start, end):\n         for room in self.rooms:\n             slots = self.slots[room['id']]\n-            if room['seats'] > party and available(slots, start, end):\n+            if room['seats'] >= party and available(slots, start, end):\n                 slots.append((start, end))\n                 return room\n         return None\n",
+    "e601085a5702c5db6d50a97dd75f4b7aae685e634032d405d8d2c6f909436cda": "diff --git a/calendar_day.py b/calendar_day.py\n--- a/calendar_day.py\n+++ b/calendar_day.py\n@@ -1,6 +1,6 @@\n def available(slots, start, end):\n     for left, right in slots:\n-        if end <= left or start > right:\n+        if end <= left or start >= right:\n             continue\n         return False\n     return True\n",
+    "8ef0fda07d12738675310b2f2d81d8c7dba5de4329ca1fd87536e46e071bbaa1": "diff --git a/calendar_day.py b/calendar_day.py\n--- a/calendar_day.py\n+++ b/calendar_day.py\n@@ -7,7 +7,7 @@\n \n \n def priority(room):\n-    return room['seats'], room['id'], room['rate']\n+    return room['seats'], room['rate'], room['id']\n \n \n class Calendar:\n",
+    "8f68304855aa4eaf666534ec41a304a8fc98e285d5faf5ca3d54ffbf2312b1f6": "diff --git a/billing.py b/billing.py\n--- a/billing.py\n+++ b/billing.py\n@@ -1,5 +1,5 @@\n def charge(rate, duration):\n-    blocks = max(1, duration // 30)\n+    blocks = (duration + 29) // 30\n     return blocks * rate\n \n \n",
+    "e997e56dd9025d0ad4c8da7ba48440bdc9f923de807fdedc8b00915a1c7966ab": "diff --git a/bookings.py b/bookings.py\n--- a/bookings.py\n+++ b/bookings.py\n@@ -24,5 +24,5 @@\n     for line in sys.stdin:\n         try:\n             print(json.dumps(schedule(json.loads(line))))\n-        except (TypeError, ValueError, KeyError):\n+        except (TypeError, ValueError, KeyError, RecursionError):\n             print(json.dumps({'error': 'invalid request'}))\n"
+  }
+}

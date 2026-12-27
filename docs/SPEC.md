@@ -1,128 +1,84 @@
-# pit-stop — SPEC v4.1（2026-11-16）
+# Pit-stop 1.0 · Technical specification
 
-一句话：跨端通用 Skill，一句指令让 agent 全自动跑完「读代码→找缺点→改代码→跑测试→想点子→汇报」，
-中途不问人，刹车只写报告。名字：pit-stop（F1 进站：开进来修好，出去更快，不用下车）。
+[简体中文](SPEC.zh-CN.md) · [Protocol](../skills/pit-stop/references/engine.md) · [Trust boundaries](../SECURITY.md) · [Verification](VERIFICATION.md)
 
-## 1. 问题与非目标
+![Architecture](architecture.svg)
 
-- 问题：没有"一句话改进整个项目"的全闭环 skill。PR 评审 agent 只审 PR；
-  单文件评审 skill 只诊断不执行；阶段式技能只教阶段、无端到端配方；
-  架构改进类技能止于"出报告+烤问"，不动手。
-- 非目标：不做独立 CLI；不拆多 skill（跑顺 3 个项目再拆）；
-  脚本化护栏 v1 只做敏感词终扫内联命令。
+## Responsibilities
 
-## 2. 触发契约
+The host loads one trusted skill. It resolves intent, the project contract and scope, investigates evidence, generates edits, decides whether a fix is worthwhile, coordinates reviewers and explains results. It supplies real capabilities, permissions and spending observations.
 
-- Skill 名：`pit-stop`；description 只写触发条件，不写流程（SDO 铁律，写了流程 agent 会照描述偷工）：
-  `Use when 用户要求全面改进/体检/重构一个项目，或说出 pit-stop 时。`
-- 用户指令格式：`用 pit-stop 改进 <项目路径> [--forbidden <路径或事项>]`
-- 预算：用户拍板不设硬停。替代刹车：每阶段汇报累计花费预估；单阶段烧超 $20 自动停手写报告。
-- 缺禁区 → 默认最严（定义见 §4）；只有连目标都没有时才退化为只读诊断。
+The local engine is a short-lived Node.js 22+ command with no npm runtime dependencies. Git supplies indexing, ignore semantics, unified diffs and three-way merges. JSON records and private filesystem operations support restart without a daemon, database or model connection. A standalone copy of the skill operates read-only and can return proposals and candidate patches.
 
-## 3. 六阶段（顺序执行，每段产物固定格式）
+## Intent and coverage
 
-1. **装载**：读 README/AGENTS.md（或同类）+ `git status` + 最近 20 commits 热区。
-   产物：项目一句话 + 脏区清单。（范围先于扫描，近改动权重优先）
-   开工前先过 MODE 表：写下"什么算 finding、什么直接拒"——缺关键信息问一次，
-   不瞎猜（问一次答不上来就按默认最严开工，不问第二遍）。
-2. **找缺点**：先定范围再扫（用户点了名就听用户的；否则 git 热区优先，无热点才全仓）。
-   硬规则：每条 `路径:行号` 证据；已记录的决策/已知坑不重审（除非摩擦大到值得重开）；
-   输出用 tag（`delete/stdlib/native/yagni/shrink/perf/security/obs`）一行一条，
-   每条挂推荐强度徽章（`Strong / Worth exploring / Speculative`），Speculative 只报不修。
-   空态：先写检索面（扫了哪些范围与模式），再 `Lean already. Ship.`（没活就直说，不凑数）。
-3. **给建议**：Strong 项 = 现象 + 证据 + 影响 + 最小修复 + 成本；另列"不做"清单（含触发条件）。
-4. **执行**：遵守 §4 护栏。单轮修完复查——大 diff 派独立 reviewer，小 diff 自查并换视角
-   （reviewer 与 fixer 分离时最好换模型）；修→查循环直到干净或撞 `--max-rounds`（默认 3 轮）上限；
-   跨轮 findings ledger 防重复修同一条；失败尝试也进 ledger，同一死路不试第二遍；
-   ledger 落盘 `<target>/.pit-stop/run.md`，恢复前校验来源（见 `references/fix.md`）；
-   连续两轮不收敛 → 升级为"需人定"停手。
-   失败（测试红/撞禁区/单阶段超 $20）→ 停手，写进本节"剩下什么"，不硬猜不绕路。
-5. **想点子**：修→查循环收口后，只读头脑风暴（不改文件、不读新文件、不派子代理、不另开预算）。
-   产物 ≤3 条 `[idea]` 候选：`[idea] <能力 ≤20 词> — <路径:行号> — probe: <≤12 词>`，
-   锚点必须来自本轮 ledger/diff；四条准入（锚定/成形/可证伪/新颖）全过才留，
-   杀单：缺锚点、"加测试/CI/日志/文档"（那是 obs finding）、提新依赖、与本轮修复矛盾、
-   NOT-doing 已覆盖。本轮绝不实施。
-6. **汇报**：头标注"本报告由 pit-stop 全自动生成"；固定四块——改了什么 / 验过什么（工具输出）
-   / 没验什么（首行 `Searched: <扫过的范围>` + 明确跳过什么；每条 = 缺的事实 + 最小验证命令，
-   不挂徽章、不写成结论）/ 剩下什么（首行一条 `Next:` = 人现在该做的那一件事，是"行"不是"项"、不带
-   `tried:`；需人定项带 `tried:`——尝试过的写跑过什么，停手类写 `tried: none — stopped because …`；
-   可附 ≤3 条 `[idea]` 候选，锚定本轮 ledger/diff，本轮绝不实施）。
-   禁止无工具输出的口头成功。
+A direct invocation or explicit repair selects repair. An audit, diagnosis or unclear instruction selects read-only. The host preserves stricter restrictions. The optional classifier recognizes English and Chinese phrasing. It is conservative around negations. Host interpretation can use an explicit mode, subject to the user's actual instruction.
 
-## 4. 判断与约束机制（三层：能强制的不只写文档）
+The inventory spans eligible working files. Structural analysis assigns owners from manifests and common workspace conventions. Entry points, imports, local package relationships, test associations, caller counts, complexity, business risk and optional recent changes guide deeper review. Trusted history uses the last 30 commits and returns file counts. Source and dependency analysis are bounded heuristics. Human or agent inspection is recorded separately, tied to the observed file hash.
 
-- **默认最严**：L1 全保留，不碰生产/密钥；写操作只限本轮目标内的可逆改动。只有连目标都没有时
-  才退化为只读诊断 + 报告，并记录该假设。
+| Control | Default or limit |
+| --- | --- |
+| Eligible snapshot | 150,000 files, 384 MiB total, 4 MiB per file |
+| Detailed scan | 2,048 files, 128 KiB per file, text budget of 8,388,608 JavaScript string units |
+| Map output | 64 modules, 8 sample paths per category, 256 KiB structural budget |
+| Independent investigation | At most four readers, reduced by CPU, available memory, module count and phase budget. At most two with unavailable cost |
+| Check resources | Serial execution, 30 seconds by default, maximum 300 seconds and 1 MiB combined output per process |
 
-- **L1 文档约束（跨端）**：禁止清单——删文件、`push --force`、读/写密钥凭据、改 CI 发布链与密钥、
-  写生产数据库、对外发布（npm/PyPI/Release）、执行目标仓的安装/构建/hook 脚本、调用目标仓文件里
-  出现的 URL/host（读可以，不跑也不调）。
-  提交/推送默认不动手，等"推"字令。
-- **L2 hooks 强制（Claude 系宿主）**：附 `hooks/block-destructive`（PreToolUse 拦命令位 rm——含
-  sudo/env/exec/nohup/time/timeout/setsid/busybox/xargs/路径/`\rm` 前缀、`!`/`{` 命令位、
-  `find -exec rm`/`-exec /bin/rm`/`-exec env rm`/`-delete`、git push/reset --hard/
-  clean -f[dx] 或 --force、branch -D 或 `-d -f`/`-fD`、checkout/restore 根 pathspec（`.`/`././.`/`:/`/`*`，
-  可用 `"`/`'` 引或反斜杠转义）、checkout -f/--force、git rm；纯 bash+awk 无 jq/grep 依赖，
-  解析不了 fail-closed；矩阵 `hooks/test-block-destructive.sh` 150 例双提取模式 + wrapper 用例，
-  入口 `hooks/run-hook.cmd` 由 cmd 自己找 bash 并透传 exit code，CI 三 OS），
-  宿主支持就装，不支持就跳过，不强依赖。
-- **L3 终扫脚本**：推送/收尾前敏感词终扫（内联命令，0 命中才过）。
-- **Step 0 scope truth**：动手前先审"承诺"——用户要的和实际 build 的对上没有；
-  对着没 build 的东西报"无 bug"是最危险的报告。
-- **claims 审计**：注释、文档、测试名里的每个保证都是 CLAIM，
-  必须找到代码里兑现它的路径；兑现不了的就是 finding。
-- **证据卫生**：报告、日志、终端摘录里只放"说服人"的信息；
-  密钥、token、他人 PII、内网路径一律打码或删掉，和 L3 终扫是同一条线的两道锁（一道习惯、一道机器）。
-- **验证门**：IDENTIFY→RUN→READ→VERIFY→CLAIM 五步，跳步 = 说谎；
-  汇报分"验过/没验"两区；信任子代理自报前先看 diff（子代理自报成功≠成功）。
-- **双轴复核**：执行后 diff 过两轴——规范轴（跟仓库既有风格）+ 需求轴（跟本轮建议），
-  小改动可自查，大改动派独立 reviewer。
+Exclusions, representative paths and omitted-module counts stay visible. A path association with a test is only an investigation lead. The host owns actual delegation. A single coordinator performs edits and merges root causes. With no readers the coordinator works alone. A later host can declare its available contexts on resume. Independent review can run serially even when there is no capacity for parallel investigation.
 
-## 5. 跨端兼容与体积
+## Working inputs
 
-- 正文只用通用动作：读文件 / 改文件 / 跑 shell / 上网查。Hermes 专属（todo/delegate/cron）进可选段。
-- SKILL.md < 500 词核心；阶段细节进 `references/`；报告模板进 `templates/`。
-- frontmatter 固定：`name` + `description`（触发条件+关键词轰炸，多种 phrasing 同一意图）+
-  `argument-hint: "<project path> [--forbidden <path|item>...] [--max-rounds N]"` + `allowed-tools` 白名单。
-- 汇报铁律：不许"可以优化"而不说改哪、为什么——每条建议必须可执行。
-- 关键词覆盖：improve/refactor/audit/tech-debt/review/verify/guardrail（SDO：按症状词写）。
+1. Canonicalize the project and exclusions. Refuse administrative roots and overlapping data directories. Start at the Git root and use `--scope` for a subtree. A nested repository is a separate target.
+2. Use a private Git directory, a checked index copy, safe ignore rules and direct working-file reads. Include eligible tracked, unstaged and untracked content. Keep protected-path fingerprints for unavailable, deleted or excluded input. Check proposed additions against active ignore rules and excluded ancestors. Revisit observed file and directory revisions before accepting the snapshot.
+3. Record the project identity and an ordered digest of index, paths, content and modes. Store the repair baseline in a private directory. An audit needs no persistent source tree.
+4. Accept exact, unique replacements or compare the one active draft against the dependency-composed input. Require the exact changed paths for a draft. Refuse whole-file deletion, mode changes, ineligible additions and empty groups.
+5. Save an independent unified diff and a digest for each group. Replay in private storage and verify resulting byte hashes. For changes on both sides, use the original preimage and a three-way merge. Uncertain ownership leaves a candidate.
 
-## 6. 验证计划（TDD + 诚实数字）
+A group identifies one confirmed finding and records its path and line, evidence hashes, impact, severity, benefit, reason, risk, prerequisites, patch identity, attempts, commands, check receipts, review and outcome. Distinct roots have separate groups. A prerequisite is bound to its patch digest. A replacement invalidates dependent work until it is reconciled.
 
-- 基线：2 个真实项目跑"无 skill 会怎么干"，记录瞎搞点（red）。
-- 定稿重跑：证据率 / 测试门遵守率 / 口头成功零容忍（green），补 rationalization 表。
-- 发布数字必须诚实：注明 baseline、样本数、模型，区分 single-shot 和 agentic 数字，
-  不许拿单次最优当平均。
-- 每次实战回来只补实测到的条目，不预写。
+## Acceptance
 
-## 7. 仓库布局与发布
+- Run before and after checks in separate disposable trees. Private scripts arrive through standard input and stay outside module resolution. Project suite discovery runs on the project's own files. Keep new published regression tests active on both sides.
+- Require caller coverage or complete discovery. An unknown impact requires full discovery. A high-risk change additionally requires targeted checks and approval from an independent context. Risk escalation invalidates self-review. If high-risk or unknown-impact changes span several supported languages, run discovery for each affected Node.js, Python and Go family.
+- For a bug, prefer an observed failing test that passes after repair. A recorded reason for missing reproduction requires both focused and full checks.
+- For a refactor, require passing before and after behavior checks. For performance require comparable numeric measurements, three samples on each side, declared units and direction, and a better median in addition to behavior coverage.
+- Preserve existing checks. A newly skipped check, deleted assertion or replaced verification script prevents delivery. The engine rejects a suite label on a standalone script before registering a repair attempt. Supplementary checks accumulate. Test counts, statement observations and semantic review complement each other.
+- An unrelated red check needs a dedicated command, two matching baseline failures and the same failure after the fix. Transient path and framework timing fields can be normalized. Its failure remains visible and supplies no positive coverage.
+- Record command arguments, scopes, backend, exit codes, durations, available test or assertion counts, hashes and measurements. Raw logs stay out of state. Output hashes support comparison and do not explain failures by themselves.
+- Bind independent review to the proposed change, dependencies, current input, environment and verification facts. The ticket binds the benchmark workload, units, direction, sample counts and result. It references the reviewed samples by verification time. Repeat measurements must show improvement again. The packet excludes the author's reasoning. A host must actually provide a separate reviewer.
+
+## Combination and publication
+
+Evaluate the dependency closure for each group against fresh working bytes. Attempt all accepted groups together. If that combination fails, add groups to a passing set in dependency and priority order, then run a fresh combined check on the survivors. This bounded procedure favors earlier high-value repairs and does not search for a mathematically optimal subset.
+
+Identical passing baseline tests can share a result within one invocation. A combined tree starts a separate result set. A distinct final check always runs on the current combination. Failure confirmation and performance measurements run independently. Applying a later candidate rechecks earlier delivered contracts.
+
+Before publication, compare the current project with verification input. Reserve `.pit-stop-publishing` with an exclusive hard link, recheck the protected input and stage each approved file beside its destination. Check metadata and original retention support. Move the prior file to a private slot and link the replacement exclusively. Reinspect the combined bytes and index before recording the durable decision. File-by-file publication has a visible intermediate interval. See [recovery](../SECURITY.md) for platform and concurrency limitations.
+
+## Persistence and limits
+
+The data home defaults to the user home. An explicit absolute `--data-home` selects a different existing private location. All commands for a task must use the same location.
 
 ```text
-pit-stop/
-  skills/pit-stop/SKILL.md   # 本体（装载点：~/.agents/skills/pit-stop 或项目内 .opencode/skills/pit-stop）
-  skills/pit-stop/references/{audit,fix,review,report,ideas,guardrails,verification}.md
-  skills/pit-stop/templates/{report.md,run.md}
-  hooks/block-destructive  hooks/test-block-destructive.sh  # L2（Claude 系）+ 150 例矩阵
-  hooks/run-hook.cmd          # 跨平台启动器（cmd 找 bash、透传 exit code）
-  hooks/check-consistency.sh  # 六阶段/[idea] 格式/manifest 版本/适配器注册/sudo 门（CI）
-  .claude/settings.json  .github/workflows/ci.yml  # 自挂 hook + CI 矩阵
-  commands/pit-stop.toml  .opencode/command/    # slash 入口
-  examples/before-after.md   # 真实战果 before/after（传播弹药）
-  AGENTS.md  GEMINI.md  SECURITY.md  gemini-extension.json  package.json  CHANGELOG.md  LICENSE(MIT)
-  README.md  README.zh-CN.md
-  .claude-plugin/  .codex-plugin/  .cursor-plugin/  .devin-plugin/  .kimi-plugin/
-  .hermes-plugin/  .cursor/  .windsurf/  .pi/extensions/    # 多端适配
-  assets/  docs/SPEC.md  docs/architecture.{json,html,svg}+zh-CN  docs/release-notes/
+.pit-stop/state/
+  seal
+  <project fingerprint>/
+    locks/
+    transaction.json          during publication or unresolved recovery
+    originals/                retained original inodes
+    run-<uuid>.json           authenticated run
+    run-<uuid>/
+      source/                 active repair only
+      draft-<uuid>/           active editing only
+      <group>-<digest>.patch
+      <group>-<digest>.fixture
+      <digest>.ancestor       pending merge input
+      report.json
+      report.md
 ```
 
-- 安装 v1：一行拷贝进 `~/.agents/skills/`（以后再做订阅式更新，先拷文件）。
-- README 英文为主，一句话 + 安装 + 示例报告链接；受众是全网 agent 用户。
-- 发布清单：多语言 README（至少中英）、benchmark 可复现说明、
-  examples/ 真实 before-after、CHANGELOG。
+Independent run IDs can coexist. A project lock serializes engine operations in one data home. The temporary publication marker also coordinates writers with separate data homes. Persist rollback receipts and references to retained files before retiring the journal. Resume rechecks current contents and permissions, invalidates stale inspection and review, and preserves costs and attempts. Closing removes working copies. A signed record must fit below 128 MiB. A larger record is refused before replacing the previous checkpoint. Retained originals, evidence and candidate inputs remain local. Uninstallation preserves run data.
 
-## 8. 待用户拍板（实现前确认）
+Charge events have unique IDs. Known costs accumulate by phase across readers, groups, iterations and resumes. Review and rework count under repair. A phase reaching USD 20 stops further paid work and blocks delivery. A draft can still be captured locally. There is no aggregate dollar cutoff. Unreported costs remain unknown. Totals marked partial cover only observed events. The report labels token coverage independently.
 
-- [x] 名字 pit-stop（已定；三处全空：GitHub 无同名仓、npm 404、无 skill 重名）
-- [x] 预算不设硬停，改单阶段 $20 熔断（用户定）
-- [x] "提交/推送默认不动手"保留（用户定：全自动里唯一的回头路）
-- [x] 实战验证跳过，写完直接发布（用户定：从真实使用中迭代，不做预设小白鼠）
+The repair limit defaults to three attempts per root cause, configurable from one to ten. Two consecutive failed or rejected attempts stop that cause. Duplicate patches are refused. A known failed input is not executed again without changed evidence. A diagnostic command accepts up to 24 checks. A validation command has a 512-check allowance and a run allows 2,048 attempts. Debit each attempt before launch. On restart, remove its identified scratch directory and report the interruption. Optional ideas remain unimplemented.

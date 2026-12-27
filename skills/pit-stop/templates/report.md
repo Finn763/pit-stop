@@ -1,24 +1,22 @@
-# pit-stop report
+# Pit-stop report
 
-> Generated fully automatically by pit-stop
+<Mode, target, coverage and one-sentence result>
 
-The Unverified section needs human eyes.
+| Outcome | Groups and evidence |
+| --- | --- |
+| Delivered | <IDs, effect, final combined check> |
+| Candidates | <IDs, reasons, next checks> |
+| Unresolved | <finding anchors, severity, risks> |
 
-## Changed
+## Verification
 
-- <file>: <one line each>
+- <Command, scope, exit, counts and evidence reference>
+- <Failure, unavailable check or uncovered area>
 
-## Verified (tool output)
+## Resources
 
-- <claim>: `<command>` → exit <N>, <evidence>
+<Run ID, time, tokens, cost source, phase totals and limits>
 
-## Unverified
+## Decision
 
-- Searched: <scope + patterns the run covered>; not covered: <what it skipped>
-- <thing not yet proven> — blocked by: <missing fact> — verify with: <smallest command>
-
-## Remaining (needs human)
-
-- Next: <the one thing the human should do now — a command or a decision>
-- <item> — <what decision/input is needed> — tried: <what you already ran>
-- [idea] <capability ≤20 words> — <path:line> — probe: <≤12 words>
+<One action or decision and why it matters>

@@ -1,6 +1,6 @@
-# Hook/test scripts must stay LF on every OS: CRLF line endings put \r inside
-# bash case patterns and awk programs, silently breaking the guardrail.
-*.sh text eol=lf
+# Reproducible patch fixtures, package hashes and launchers on each platform.
+* text=auto eol=lf
+*.png binary
 *.cmd text eol=lf
-# Extensionless hook scripts carry the rule in their own name.
+*.sh text eol=lf
 hooks/block-destructive text eol=lf

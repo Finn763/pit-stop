@@ -1,1 +1,6 @@
-{"contextFileName": "GEMINI.md", "description": "F1 pit-stop for codebases: load, find, propose, fix, ideas, report with no mid-run questions", "name": "pit-stop", "version": "0.4.0"}
+{
+  "name": "pit-stop",
+  "version": "1.0.0",
+  "description": "Audit a project read-only or request repairs. Keep candidate patches when safe write-back is unavailable.",
+  "contextFileName": "GEMINI.md"
+}

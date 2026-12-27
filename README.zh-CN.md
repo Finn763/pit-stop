@@ -1,191 +1,89 @@
-<div align="center">
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
-    <img src="assets/logo.png" width="200" alt="Pit-stop logo">
+    <img src="assets/logo.png" width="176" alt="Pit-stop">
   </picture>
 </p>
 
-# Pit-Stop
+# Pit-stop 1.0
 
-*开进来，修好，出去更快。你不用下车。*
+[English](README.md) · 简体中文 · [安装指南](docs/INSTALL.zh-CN.md) · [安全说明](docs/SECURITY.zh-CN.md)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-3fb950?style=flat-square&labelColor=black)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/Finn763/pit-stop?style=flat-square&logo=github&labelColor=black)](https://github.com/Finn763/pit-stop/stargazers)
-[![Skills](https://img.shields.io/badge/skills-1-8957e5?style=flat-square&labelColor=black)]
+告诉编码助手你想体检还是改进项目。Pit-stop 会区分**已经写回工作区的修复**和**留待处理的候选补丁**。暂存内容保留在索引里，默认不提交、不推送、不发布。
 
-[English](README.md) | 中文
+> 用 pit-stop 修复这个项目里可以复现的问题，别动 billing 目录。
 
-</div>
+如果只想了解现状，可以说「用 pit-stop 体检这个项目」。直接调用 pit-stop 或明确要求改进、修复、重构时进入修复模式。用户明确只读时，优先遵守只读限制。宿主负责理解代码、判断问题和生成修改。本地引擎按需启动，无需另开模型账号或常驻服务。
 
-> 评审 agent 停在"指出问题"。Pit-stop 把活干完。
+## 开始使用
 
-别的 agent 工具都差一口气：PR 评审只读 PR；单文件评审 skill 只诊断不动手；阶段式技能
-教流程却不端到端跑；架构类技能交份报告就走。Pit-stop 是陪你跑完全程的那个：
-读、修、验、报，一句话，不用下车。
+准备好 Node.js 22 以上版本和 Git。在可信的发行包或源码目录运行一条命令。
 
-Pit-stop 是一个跨端 agent skill：**一句话跑完整个改进闭环——装载→找缺点→给建议→改→想点子→汇报，
-装载前最多问一次。**
-
-```
-用 pit-stop 改进 <项目路径> [--forbidden <路径或事项>...] [--max-rounds N]
+```sh
+node bin/pit-stop.mjs install
 ```
 
-`--forbidden`（禁区）可重复；`--max-rounds` 限制修复轮数（默认 3）。没给禁区是常态，L1 照常生效；
-只有连目标都没有才退化为只读诊断。
+引擎安装到 `~/.pit-stop/engine`，Skill 安装到 `~/.agents/skills/pit-stop`。安装器会保护已有的非托管副本。刷新宿主的技能列表或重启宿主后即可使用。其他目录与各宿主实测情况见[安装和兼容性矩阵](docs/INSTALL.zh-CN.md)。v1 包已进入发布准备，使用本地命令无需等待上架。
 
-你只说一句。agent 装载上下文，找缺点（每条带 `路径:行号` 证据），
-修→复查循环里改完，用真实工具输出验证，最后一次性给报告
-（分已验证/未验证/待定）。推送和发布永远要你亲口说才动手。
+**基础模式**只需将 [skills/pit-stop](skills/pit-stop/) 复制到宿主的技能目录。没有引擎也可以诊断项目、整理问题优先级、设计修复方案并提供独立的统一差异补丁。项目文件保持不变。
 
----
+Git 项目请从仓库根目录启动，告诉助手哪些路径可以改。项目和主目录不在同一磁盘卷时，先在项目所在卷选择一个位于项目以外的私有目录，整个任务都用 `--data-home` 指定它。
 
-## 为什么做 pit-stop
+**增强模式**先核对引擎完整性和协议版本，再创建私有快照，逐组验收，高风险修改还要经过独立复审。最终组合复验通过后才集中写回。授权、保护条件、复审或证据不足时保留候选。恢复任务时可以追加禁区。
 
-为修三个每个 agent 用户都见过的毛病：
+| 在可信的发行目录中运行 | 作用 |
+| --- | --- |
+| `node bin/pit-stop.mjs doctor` | 查看本机执行和受限工具能力 |
+| `node bin/pit-stop.mjs update` | 从当前发行目录更新托管安装 |
+| `node bin/pit-stop.mjs uninstall` | 卸载托管代码，保留运行数据 |
+| `npm run smoke:package` | 在源码仓库中打包、离线安装、修复临时项目并验证清理 |
 
-- **#1：只说不干。** 评审以"你应该……"结尾，diff 永远没来。**修法：** 循环不停在
-  finding——改完复查（最多 3 轮，跨轮台账，不收敛升级），然后才汇报。
-- **#2："好了"但没证据。** "修好了！"、"测试过了！"——背后没有一条命令输出。
-  **修法：** 先证据后结论。本轮没跑验证命令，就不许说成功。报告里只放工具输出。
-- **#3：越改越臃肿。** 建议全是没人要的抽象。**修法：** 每条发现打 tag
- （`delete/stdlib/native/yagni/shrink/perf/security/obs`），Speculative 只报不修。
-  没活就直说：`Lean already. Ship.`。
+命令行提供宿主调用协议。单独运行 `start` 会盘点项目，后续由宿主提出修改。可以查看[操作示例](examples/before-after.md)与[完整协议](skills/pit-stop/references/engine.md)。
 
-> 一次真实战果：发现带 `文件:行号` 证据 8/8（手搓流程只有 5/8），两条口头"成功"被拦下、逼出工具回执。
-> [看完整 before/after →](examples/before-after.md) 诚实基线：n=1 仓库，欢迎独立复跑。
+## 如何保护我已有的代码
 
----
+![宿主、本地执行引擎、验收交付和候选补丁](docs/architecture.zh-CN.svg)
 
-## 运行环
+[打开交互图](docs/architecture.zh-CN.html) · [技术规格](docs/SPEC.zh-CN.md)
 
-![pit-stop 运行环](docs/architecture.zh-CN.svg)
+- 基线记录符合条件的实际工作文件内容、已跟踪和未跟踪输入、索引指纹。已有删除也会受到保护。
+- 在独立草稿里修改，或提交精确文本替换。每次检查使用一次性副本。同一文件的独立改动可以合并，冲突则保留候选。
+- 验收记录包含实际退出码、检查范围、可获取的断言或测试数量、耗时和输出摘要指纹。局部通过只说明相应范围通过。
+- 写回前按当前工作区复验最终组合。组合失败时按优先级和依赖关系尝试较小组合。之后应用单个候选还要复查先前已经交付的修改。
+- 写回日志支持进程中断后的恢复。旧编辑器通过已有句柄继续写入时，归档原件可保留这些内容。归属不明时需要人工核对。
 
-六阶段一遍过，中途零打扰——护栏在上，升级出口在下。
-[▶ 交互版](https://finn763.github.io/pit-stop/architecture.zh-CN.html)
+**复制目录本身无法限制宿主直接修改项目，也无法约束任意代码。** 源码写入、执行、安装、构建和联网能力分别授权。陌生项目必须具备真正的受限执行条件。内置受限后端面向可运行无特权 runc 的 Linux 环境。其他环境执行可信本地测试时，需要明确权限并依靠宿主提供保护。具体边界见[安全说明](docs/SECURITY.zh-CN.md)。
 
-1. **装载** — 读项目自己的说明 + `git status` + 最近提交热区，先写一行 MODE：什么算发现、什么直接拒。
-2. **找缺点** — 先定范围再扫；每条发现带 `路径:行号` 证据、tag 和强度。
-3. **给建议** — 只列 Strong 项：现象、证据、影响、最小修复、成本——另附"不做"清单。
-4. **改** — 修→复查循环，大 diff 派独立 reviewer（小 diff 自查），最多 3 轮；不收敛升级给你。
-5. **想点子** — 循环收口后只读头脑风暴：最多 3 条有锚点的 `[idea]` 候选，各带 kill-probe，本轮绝不实施。
-6. **汇报** — 改了/验过（工具输出）/没验/剩下（idea 跟在 needs-human 项之后）；本轮没跑验证命令就不许说成功。
+## 查看和续跑
 
----
+从可信目录执行，把 `PROJECT`、`RUN` 和 `GROUP` 换成项目路径、运行编号和修改组编号。使用与启动时相同的数据目录。也可以让宿主代为执行。
 
-## 护栏
-
-L2 hook（`hooks/block-destructive`）可跑在 Claude 系宿主里（装法见下），fail-closed——解析不出的命令一律拦。喂它一条它认得出的破坏性命令，exit 2 并给出原因：
-
-```
-$ printf '{"tool_input":{"command":"rm -rf ~/projects"}}' | bash hooks/block-destructive
-BLOCKED by pit-stop: 'rm -rf ~/projects' matches file deletion (rm). Destructive ops need the human's explicit word.
-$ echo $?
-2
+```sh
+node bin/pit-stop.mjs list --project PROJECT
+node bin/pit-stop.mjs resume RUN --project PROJECT
+node bin/pit-stop.mjs report RUN --project PROJECT --summary
+node bin/pit-stop.mjs report RUN --project PROJECT --markdown
+node bin/pit-stop.mjs show RUN GROUP --project PROJECT
+node bin/pit-stop.mjs patch RUN GROUP --project PROJECT
 ```
 
-安全命令原样放行（`grep`、`man rm`、`git commit -m "... rm ..."`）。
-覆盖命令位 `rm`（含 `sudo`/`do`/`command`/`env`/`exec`/`nohup`/`time`/`timeout`/`setsid`/
-`busybox`/`xargs`/`\rm` 变体、`!`/`{` 命令位、`sudo -u root rm` 这类带 flag 值、路径式
-`/bin/rm`、多行命令后续行）、`find -exec rm`/`-exec /bin/rm`/`-exec env rm`/`-delete`、
-非 git VCS 强推、破坏性 git 子命令（`push`、`reset --hard`、`clean -f[dx]`/`--force`、`branch -D`/
-`-d -f`/`-fD`、`checkout`/`restore` 根 pathspec——`.`、`././.`、`:/`、`*`，带引号或反斜杠也算、
-`checkout <ref> -- .`、`checkout -f`、`git rm`）。模式匹配是绊线不是沙箱——`sh -c 'rm …'` 这类向量留给
-L1 禁令。150 例核心矩阵加 wrapper 用例在 `hooks/test-block-destructive.sh`。
+可以让助手单独复验、应用或放弃某个候选。应用时重新验收。历史报告无法授予执行或写入权限。会话切换后凭运行编号继续。宿主能力发生变化时，用 `resume RUN --agents N` 指定当前可用的独立上下文数量。写回中断时按[恢复说明](docs/SECURITY.zh-CN.md#写回与恢复)处理。
 
-<details>
-<summary><strong>安装（Claude Code——一个文件）</strong></summary>
+## 验证与开发
 
-```jsonc
-// .claude/settings.json
-{
-  "hooks": {
-    "PreToolUse": [
-      { "matcher": "Bash", "hooks": [{ "type": "command", "command": "\"$CLAUDE_PROJECT_DIR/hooks/run-hook.cmd\" block-destructive" }] } // 10s 超时
-    ]
-  }
-}
+- [测试场景和发布检查](docs/VERIFICATION.zh-CN.md)
+- [三组对照评测方法](benchmark/README.zh-CN.md)与[受控结果](benchmark/results/README.zh-CN.md)
+- [变更记录](CHANGELOG.md) · [贡献规则](AGENTS.md) · [MIT 许可证](LICENSE)
+
+仓库开发检查需要 Node.js 22 以上版本、Git 和 Python 3.11 以上版本。运行包无需第三方 npm 依赖。
+
+```sh
+npm run check
+npm test
+npm run smoke:package
+npm run build
 ```
 
-Windows 上这条命令跑的是 `hooks/run-hook.cmd`，它自己去找 bash（先 Git for Windows，再 `PATH`，
-跳过 WSL 启动器）。机器上没有 bash 就没护栏：wrapper 在 stderr 明说一句然后放行，而不是把每个
-Bash 调用都拦下。
+### 简单来说
 
-</details>
-
----
-
-## 安装
-
-```bash
-npx skills add Finn763/pit-stop
-```
-
-两条路，同一个 skill：插件/registry 是订阅（更新自动来），拷 `skills/` 是拥有（文件归你、随你改）。
-
-按提示选 agent，以后 `npx skills update` 更新。分端：
-
-| 端 | 装法 |
-|---|---|
-| Claude Code | `/plugin marketplace add Finn763/pit-stop`，再 `/plugin install pit-stop@pit-stop` |
-| Codex | `.codex-plugin/` 兼容清单（本仓无 marketplace 目录）：拷 `skills/pit-stop` 或走上面 `npx skills` |
-| Cursor | `.cursor/rules/` 规则（自动加载）；`.cursor-plugin/` 为 Cursor Plugins 格式清单 |
-| Gemini CLI | `gemini extensions install https://github.com/Finn763/pit-stop` |
-| Pi | `pi install npm:@finn763/pit-stop`（或拷 `skills/`） |
-| OpenCode | `.opencode/command/` 命令入口；把 `skills/pit-stop` 拷到 `<项目>/.opencode/skills/pit-stop/`（或 `~/.agents/skills/pit-stop/`） |
-| Hermes | `.hermes-plugin` 插件，或拷 `skills/` |
-| Devin | `.devin-plugin/` 插件清单（见仓库）；兜底走下面最后一行 |
-| Kimi | `.kimi-plugin/` 插件清单（见仓库）；兜底走下面最后一行 |
-| Windsurf | `.windsurf/rules/` 规则 |
-| 其他 | `cp -r skills/pit-stop ~/.agents/skills/` |
-
-无需每仓配置——skill 本身零配置。hook 是唯一可选附加（按上面说明装到本仓）；别的没东西可配。
-
----
-
-## pit-stop 钉死的东西
-
-| 领域 | 钉死的内容 |
-|---|---|
-| 运行 | 六阶段一遍过：装载 → 找 → 给建议 → 改 → 想点子 → 汇报（验证是硬门，不算阶段）。装载前最多一问，之后零打扰 |
-| 发现 | 每条带 `路径:行号` 证据、tag 和强度——Speculative 只报不修 |
-| 修复环 | 修→复查，大 diff 派独立 reviewer（小 diff 自查），最多 3 轮，跨轮台账落盘（`.pit-stop/run.md`）——续跑读它而不是重来，不收敛升级给人 |
-| 想点子 | 阶段 5 只读：≤3 条锚定本轮 ledger/diff 的 `[idea]` 候选，各带 kill-probe——本轮绝不实施 |
-| 验证 | 本轮没跑验证命令就不许说成功。报告只放工具输出 |
-| 花费 | 每阶段报花费，单阶段超 $20 自己停手 |
-| 推送/发布 | 永不自动。一切改动留在工作区等你一句明确的话 |
-
----
-
-<details>
-<summary><strong>仓库结构</strong></summary>
-
-```
-skills/pit-stop/SKILL.md          # skill 本体（<500 词核心）
-skills/pit-stop/references/       # 阶段规则（audit/fix/review/report/ideas）+ 护栏、验证
-skills/pit-stop/templates/        # 报告模板 + 运行台账模板
-hooks/block-destructive           # L2 护栏（Claude 系 hooks）
-hooks/run-hook.cmd                # 跨平台启动器（cmd 自己找 bash，透传 exit code）
-hooks/test-block-destructive.sh   # 150 例 + wrapper 护栏矩阵（CI 三 OS）
-hooks/check-consistency.sh        # 六阶段/[idea] 格式/manifest 版本/适配器注册/sudo 门（CI）
-commands/ .opencode/              # slash 命令入口
-.claude-plugin/ .codex-plugin/ .cursor-plugin/ .devin-plugin/
-.kimi-plugin/ .hermes-plugin/ .pi/ .cursor/ .windsurf/  # 各端适配
-.claude/settings.json  .github/workflows/ci.yml  # 自挂 hook + CI 矩阵
-gemini-extension.json  GEMINI.md  SECURITY.md  package.json
-examples/before-after.md          # 真实战果
-docs/SPEC.md                      # 完整 spec（v4）
-```
-
-</details>
-
-## 参与贡献
-
-本仓库施工规则在 [AGENTS.md](AGENTS.md)；欢迎修。
-
-## 协议
-
-[MIT](LICENSE)
-
-*Lean already. Ship.*
+想了解问题就说「体检」，允许修改就说「修复」。增强版只交付验收通过的组合，剩下的修改保留成可以单独处理的候选。

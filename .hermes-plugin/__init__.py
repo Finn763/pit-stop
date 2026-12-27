@@ -1,31 +1,16 @@
-"""Register the pit-stop skill with Hermes' native skill loader.
+"""Register the bundled pit-stop skill with Hermes."""
 
-Without this module Hermes discovers `.hermes-plugin/plugin.yaml` but fails to
-load the plugin ("No __init__.py"), so the skill never registers. Verified with
-`hermes plugins doctor . --ci`.
-"""
-import os
 from pathlib import Path
 
 
 def _skill_md() -> Path:
-    """Locate skills/pit-stop/SKILL.md for both supported install layouts.
-
-    - git-clone install (`hermes plugins install Finn763/pit-stop`): the plugin
-      dir is the repo root, so `.hermes-plugin/` and `skills/` are siblings.
-    - flattened install (plugin files copied to the plugin dir root): `skills/`
-      sits next to this module.
-    """
-    here = os.path.dirname(os.path.realpath(__file__))
-    for cand in (os.path.join(here, "..", "skills", "pit-stop"),
-                 os.path.join(here, "skills", "pit-stop")):
-        skill_md = os.path.join(cand, "SKILL.md")
-        if os.path.isfile(skill_md):
-            return Path(skill_md)
-    raise RuntimeError(
-        "pit-stop plugin: cannot find skills/pit-stop/SKILL.md. Reinstall so "
-        "that .hermes-plugin/ and skills/ sit in the same plugin directory."
-    )
+    """Resolve a repository plugin or a flattened bundle within its own root."""
+    here = Path(__file__).resolve().parent
+    root = here.parent if here.name == ".hermes-plugin" else here
+    skill = root / "skills" / "pit-stop" / "SKILL.md"
+    if not skill.is_file() or skill.resolve() != skill:
+        raise RuntimeError("Install pit-stop with its bundled skills/pit-stop/SKILL.md.")
+    return skill
 
 
 def register(ctx):

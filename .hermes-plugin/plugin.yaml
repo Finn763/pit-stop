@@ -1,4 +1,4 @@
 name: pit-stop
-version: 0.4.0
-description: F1 pit-stop for codebases on Hermes Agent
+version: 1.0.0
+description: Audit a project read-only or request repairs. Keep candidate patches when safe write-back is unavailable.
 author: Finn763

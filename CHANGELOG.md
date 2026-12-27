@@ -1,13 +1,17 @@
 # CHANGELOG
 
-## Unreleased
+## v1.0.0 · Prepared for release
 
-Guardrail hardening: quoted/glob root pathspecs (`git checkout -- '*'`), `exec`/`!`/`{` command
-positions, path-qualified and `env`-wrapped `find -exec`, `timeout`/`setsid`/`busybox` prefixes,
-and fused `branch -fD`. The matrix grows 129→150 cases; CI requires the jq extraction mode
-instead of skipping it silently. The default run no longer degrades to read-only when no
-forbidden zone is supplied, the run ledger is corroborated before resume, and the credential
-sweep is labelled agent-run rather than host-enforced.
+- Added the on-demand local engine, standalone basic mode, verified installation, update and removal.
+- Made diagnosis read-only and organized investigation by project structure, scope, risk and evidence.
+- Added private working baselines, isolated drafts, dependency-aware patches and resumable run records.
+- Added before/after validation, explicit authority, high-risk review tickets, final combination checks and recoverable delivery.
+- Added individual candidate inspection, revalidation, application and discard, with Markdown and JSON reports.
+- Added phase accounting across attempts, stronger cross-platform command guards and controlled A/B/C evaluation.
+
+[Migration notes](docs/release-notes/v1.0.0.md) · [中文](docs/release-notes/v1.0.0-zh-CN.md)
+
+The optional guard retains the original command cases and adds PowerShell and nested command coverage. It uses Node.js 22+ and the legacy launcher names. The current matrix covers 314 command and JSON inputs.
 
 ## v0.4.0
 

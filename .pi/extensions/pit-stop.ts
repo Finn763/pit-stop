@@ -1,12 +1,2 @@
-import { dirname, resolve } from "node:path";
-import { fileURLToPath } from "node:url";
-import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
-
-const extensionDir = dirname(fileURLToPath(import.meta.url));
-const skillsDir = resolve(extensionDir, "../../skills");
-
-export default function pitStopPiExtension(pi: ExtensionAPI) {
-	pi.on("resources_discover", async () => ({
-		skillPaths: [skillsDir],
-	}));
-}
+// Pi discovers .ts and .js files in this directory.
+export { default } from '../pit-stop.mjs';

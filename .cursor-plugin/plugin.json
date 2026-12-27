@@ -1,1 +1,20 @@
-{"author": {"name": "Finn763"}, "description": "F1 pit-stop for codebases: load, find, propose, fix, ideas, report with no mid-run questions", "displayName": "Pit-Stop", "homepage": "https://github.com/Finn763/pit-stop", "keywords": ["skills", "code-review", "refactoring", "tech-debt", "productivity"], "license": "MIT", "name": "pit-stop", "repository": "https://github.com/Finn763/pit-stop", "skills": "./skills/", "version": "0.4.0"}
+{
+  "author": {
+    "name": "Finn763"
+  },
+  "description": "Audit a project read-only or request repairs. Keep candidate patches when safe write-back is unavailable.",
+  "displayName": "Pit-Stop",
+  "homepage": "https://github.com/Finn763/pit-stop",
+  "keywords": [
+    "skills",
+    "code-review",
+    "refactoring",
+    "tech-debt",
+    "productivity"
+  ],
+  "license": "MIT",
+  "name": "pit-stop",
+  "repository": "https://github.com/Finn763/pit-stop",
+  "skills": "./skills/",
+  "version": "1.0.0"
+}

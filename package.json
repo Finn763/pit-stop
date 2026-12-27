@@ -1,1 +1,27 @@
-{"description": "F1 pit-stop for codebases: load, find, propose, fix, ideas, report", "keywords": ["pi-package"], "license": "MIT", "name": "@finn763/pit-stop", "pi": {"extensions": ["./.pi/extensions/pit-stop.ts"], "skills": ["./skills"]}, "type": "module", "version": "0.4.0"}
+{
+  "name": "@finn763/pit-stop",
+  "version": "1.0.0",
+  "description": "Cross-agent project diagnostics, isolated repairs and evidence-based delivery",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["pi-package", "agent-skills", "code-review", "refactoring"],
+  "repository": { "type": "git", "url": "git+https://github.com/Finn763/pit-stop.git" },
+  "engines": { "node": ">=22" },
+  "bin": { "pit-stop": "bin/pit-stop.mjs" },
+  "pi": {
+    "extensions": ["./.pi/extensions/pit-stop.ts"],
+    "skills": ["./skills"]
+  },
+  "files": [
+    "bin/", "engine/", "skills/", ".pi/pit-stop.mjs", ".pi/extensions/pit-stop.ts",
+    "hooks/block-destructive", "hooks/run-hook.cmd", "hooks/block-destructive.mjs",
+    "hooks/guard.mjs", "SECURITY.md", "README.zh-CN.md", "CHANGELOG.md", "LICENSE"
+  ],
+  "scripts": {
+    "smoke:package": "node scripts/smoke-package.mjs",
+    "test": "node --test --test-concurrency=3 \"test/*.test.mjs\"",
+    "diagrams": "node scripts/architecture.mjs",
+    "check": "node scripts/check.mjs",
+    "build": "npm pack --dry-run --ignore-scripts"
+  }
+}

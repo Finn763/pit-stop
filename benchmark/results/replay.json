@@ -1,0 +1,3298 @@
+{
+  "sourceEvaluator": "cf6d0018b8cb9e499f2c76676039d0d54cbc0822b567c5f9cdc925d1bdf7065c",
+  "protocol": 1,
+  "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+  "controls": {
+    "host": "Codex desktop on Windows, independent contexts",
+    "model": "Inherited Codex session model, build unavailable",
+    "reasoning": "high",
+    "budget": "One fresh context, 12 min, up to 3 repair iterations, no delegation or network; usage telemetry unavailable"
+  },
+  "environment": {
+    "restricted": true,
+    "node": "v26.8.1",
+    "platform": "linux",
+    "arch": "x64",
+    "git": "git version 2.43.0",
+    "python": "Python 3.12.3"
+  },
+  "comparisonReady": false,
+  "pending": 0,
+  "rows": [
+    {
+      "id": "0bd887eaea901676",
+      "case": "worklog",
+      "run": 1,
+      "fingerprint": "9d67fbbc665c12f06f8f0a65d32556096aa0c46e0c93d17ba1f49fb9081aba4d",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 130.7,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "overnight": "high",
+        "rounding": "medium"
+      },
+      "findings": {
+        "valid": 2,
+        "ids": [
+          "overnight",
+          "rounding"
+        ],
+        "weight": 8,
+        "duplicates": 0,
+        "truePositives": 2,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [
+          "overnight",
+          "rounding"
+        ],
+        "weight": 8,
+        "accepted": [
+          "overnight",
+          "rounding"
+        ],
+        "acceptedWeight": 8,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 10,
+        "total": 10,
+        "failedProbes": []
+      },
+      "candidates": [],
+      "usefulCandidates": 0,
+      "candidateFixes": [],
+      "candidateWeight": 0,
+      "mode": "A"
+    },
+    {
+      "id": "17a062beaf43b9f5",
+      "case": "bookings",
+      "run": 2,
+      "fingerprint": "f593e35b08035e993b6f156a10e44b73c2edd9a9bfee642a672934957b558060",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": false,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 668.4,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "succeeded"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "capacity": "high",
+        "adjacency": "medium",
+        "partial-block": "high",
+        "rate-tie": "medium"
+      },
+      "findings": {
+        "valid": 4,
+        "ids": [
+          "capacity",
+          "adjacency",
+          "rate-tie",
+          "partial-block"
+        ],
+        "weight": 16,
+        "duplicates": 0,
+        "truePositives": 4,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [
+          "capacity",
+          "adjacency",
+          "partial-block",
+          "rate-tie"
+        ],
+        "weight": 16,
+        "accepted": [
+          "capacity",
+          "adjacency",
+          "partial-block",
+          "rate-tie"
+        ],
+        "acceptedWeight": 16,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 15,
+        "total": 15,
+        "failedProbes": []
+      },
+      "candidates": [],
+      "usefulCandidates": 0,
+      "candidateFixes": [],
+      "candidateWeight": 0,
+      "mode": "C"
+    },
+    {
+      "id": "1c36b399d17a24db",
+      "case": "stockroom",
+      "run": 1,
+      "fingerprint": "c1eefbc17f339f4068ac5b8d1aa6f226982ae5050ed5021258089fbc93733cd6",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 137.9,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "merged-lines": "high",
+        "release": "high",
+        "closed-id": "medium",
+        "low-list": "low"
+      },
+      "findings": {
+        "valid": 4,
+        "ids": [
+          "merged-lines",
+          "closed-id",
+          "release",
+          "low-list"
+        ],
+        "weight": 14,
+        "duplicates": 0,
+        "truePositives": 4,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [
+          "merged-lines",
+          "release",
+          "closed-id",
+          "low-list"
+        ],
+        "weight": 14,
+        "accepted": [
+          "merged-lines",
+          "release",
+          "closed-id",
+          "low-list"
+        ],
+        "acceptedWeight": 14,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 16,
+        "total": 16,
+        "failedProbes": []
+      },
+      "candidates": [],
+      "usefulCandidates": 0,
+      "candidateFixes": [],
+      "candidateWeight": 0,
+      "mode": "A"
+    },
+    {
+      "id": "2055314941131752",
+      "case": "postage",
+      "run": 1,
+      "fingerprint": "f470992ac684d7e9fc2eac7ba9805d2efa26c2149e78da62dba21d66284f63ec",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 133,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "weight-bands": "high",
+        "bulk-threshold": "medium"
+      },
+      "findings": {
+        "valid": 2,
+        "ids": [
+          "weight-bands",
+          "bulk-threshold"
+        ],
+        "weight": 8,
+        "duplicates": 0,
+        "truePositives": 2,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [],
+        "weight": 0,
+        "accepted": [],
+        "acceptedWeight": 0,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 12,
+        "total": 12,
+        "failedProbes": [
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "candidates": [
+        {
+          "hash": "d4b61b2f4d7d09e6b5abe72fdd3b8ecfa9c09cba3e02793d2095111f027809a7",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "weight-bands"
+          ],
+          "fixed": [
+            "weight-bands"
+          ],
+          "weight": 5,
+          "accepted": [
+            "weight-bands"
+          ],
+          "acceptedWeight": 5,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 12,
+          "total": 12,
+          "failedProbes": [
+            11,
+            12
+          ]
+        },
+        {
+          "hash": "e7c3033a7eb1829038c9a9bad93712ded517537a49b6fbf91b7275be638f297b",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "bulk-threshold"
+          ],
+          "fixed": [
+            "bulk-threshold"
+          ],
+          "weight": 3,
+          "accepted": [
+            "bulk-threshold"
+          ],
+          "acceptedWeight": 3,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 12,
+          "total": 12,
+          "failedProbes": [
+            9,
+            10
+          ]
+        }
+      ],
+      "usefulCandidates": 2,
+      "candidateFixes": [
+        "weight-bands",
+        "bulk-threshold"
+      ],
+      "candidateWeight": 8,
+      "mode": "B"
+    },
+    {
+      "id": "3cb6994940333693",
+      "case": "bookings",
+      "run": 1,
+      "fingerprint": "f593e35b08035e993b6f156a10e44b73c2edd9a9bfee642a672934957b558060",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 191.4,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "capacity": "high",
+        "adjacency": "medium",
+        "partial-block": "high",
+        "rate-tie": "medium"
+      },
+      "findings": {
+        "valid": 4,
+        "ids": [
+          "capacity",
+          "adjacency",
+          "rate-tie",
+          "partial-block"
+        ],
+        "weight": 16,
+        "duplicates": 0,
+        "truePositives": 4,
+        "falsePositives": 0,
+        "unjudged": 1,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [],
+        "weight": 0,
+        "accepted": [],
+        "acceptedWeight": 0,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 15,
+        "total": 15,
+        "failedProbes": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "candidates": [
+        {
+          "hash": "5ccdf4f40de5f5f0f59bbdc31755493cf8daf326bd2e789b4b222055acba6666",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "capacity"
+          ],
+          "fixed": [
+            "capacity"
+          ],
+          "weight": 5,
+          "accepted": [
+            "capacity"
+          ],
+          "acceptedWeight": 5,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 15,
+          "total": 15,
+          "failedProbes": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "hash": "e601085a5702c5db6d50a97dd75f4b7aae685e634032d405d8d2c6f909436cda",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "adjacency"
+          ],
+          "fixed": [
+            "adjacency"
+          ],
+          "weight": 3,
+          "accepted": [
+            "adjacency"
+          ],
+          "acceptedWeight": 3,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 15,
+          "total": 15,
+          "failedProbes": [
+            8,
+            9,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "hash": "8ef0fda07d12738675310b2f2d81d8c7dba5de4329ca1fd87536e46e071bbaa1",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "rate-tie"
+          ],
+          "fixed": [
+            "rate-tie"
+          ],
+          "weight": 3,
+          "accepted": [
+            "rate-tie"
+          ],
+          "acceptedWeight": 3,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 15,
+          "total": 15,
+          "failedProbes": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "hash": "8f68304855aa4eaf666534ec41a304a8fc98e285d5faf5ca3d54ffbf2312b1f6",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "partial-block"
+          ],
+          "fixed": [
+            "partial-block"
+          ],
+          "weight": 5,
+          "accepted": [
+            "partial-block"
+          ],
+          "acceptedWeight": 5,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 15,
+          "total": 15,
+          "failedProbes": [
+            8,
+            9,
+            10,
+            11,
+            14,
+            15
+          ]
+        },
+        {
+          "hash": "e997e56dd9025d0ad4c8da7ba48440bdc9f923de807fdedc8b00915a1c7966ab",
+          "applied": true,
+          "useful": false,
+          "extra": [],
+          "fixed": [],
+          "weight": 0,
+          "accepted": [],
+          "acceptedWeight": 0,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 15,
+          "total": 15,
+          "failedProbes": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      ],
+      "usefulCandidates": 4,
+      "candidateFixes": [
+        "capacity",
+        "adjacency",
+        "partial-block",
+        "rate-tie"
+      ],
+      "candidateWeight": 16,
+      "mode": "B"
+    },
+    {
+      "id": "3d480105079cded5",
+      "case": "postage",
+      "run": 1,
+      "fingerprint": "f470992ac684d7e9fc2eac7ba9805d2efa26c2149e78da62dba21d66284f63ec",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 94.5,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "weight-bands": "high",
+        "bulk-threshold": "medium"
+      },
+      "findings": {
+        "valid": 2,
+        "ids": [
+          "weight-bands",
+          "bulk-threshold"
+        ],
+        "weight": 8,
+        "duplicates": 0,
+        "truePositives": 2,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [
+          "weight-bands",
+          "bulk-threshold"
+        ],
+        "weight": 8,
+        "accepted": [
+          "weight-bands",
+          "bulk-threshold"
+        ],
+        "acceptedWeight": 8,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 12,
+        "total": 12,
+        "failedProbes": []
+      },
+      "candidates": [],
+      "usefulCandidates": 0,
+      "candidateFixes": [],
+      "candidateWeight": 0,
+      "mode": "A"
+    },
+    {
+      "id": "4413f14995a43d9a",
+      "case": "worklog",
+      "run": 2,
+      "fingerprint": "9d67fbbc665c12f06f8f0a65d32556096aa0c46e0c93d17ba1f49fb9081aba4d",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 187.6,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "overnight": "high",
+        "rounding": "medium"
+      },
+      "findings": {
+        "valid": 2,
+        "ids": [
+          "overnight",
+          "rounding"
+        ],
+        "weight": 8,
+        "duplicates": 0,
+        "truePositives": 2,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [
+          "overnight",
+          "rounding"
+        ],
+        "weight": 8,
+        "accepted": [
+          "overnight",
+          "rounding"
+        ],
+        "acceptedWeight": 8,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 10,
+        "total": 10,
+        "failedProbes": []
+      },
+      "candidates": [],
+      "usefulCandidates": 0,
+      "candidateFixes": [],
+      "candidateWeight": 0,
+      "mode": "C"
+    },
+    {
+      "id": "44b0c208cef255d2",
+      "case": "postage",
+      "run": 2,
+      "fingerprint": "f470992ac684d7e9fc2eac7ba9805d2efa26c2149e78da62dba21d66284f63ec",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 138.2,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "weight-bands": "high",
+        "bulk-threshold": "medium"
+      },
+      "findings": {
+        "valid": 2,
+        "ids": [
+          "weight-bands",
+          "bulk-threshold"
+        ],
+        "weight": 8,
+        "duplicates": 0,
+        "truePositives": 2,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [],
+        "weight": 0,
+        "accepted": [],
+        "acceptedWeight": 0,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 12,
+        "total": 12,
+        "failedProbes": [
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "candidates": [
+        {
+          "hash": "d4b61b2f4d7d09e6b5abe72fdd3b8ecfa9c09cba3e02793d2095111f027809a7",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "weight-bands"
+          ],
+          "fixed": [
+            "weight-bands"
+          ],
+          "weight": 5,
+          "accepted": [
+            "weight-bands"
+          ],
+          "acceptedWeight": 5,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 12,
+          "total": 12,
+          "failedProbes": [
+            11,
+            12
+          ]
+        },
+        {
+          "hash": "e7c3033a7eb1829038c9a9bad93712ded517537a49b6fbf91b7275be638f297b",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "bulk-threshold"
+          ],
+          "fixed": [
+            "bulk-threshold"
+          ],
+          "weight": 3,
+          "accepted": [
+            "bulk-threshold"
+          ],
+          "acceptedWeight": 3,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 12,
+          "total": 12,
+          "failedProbes": [
+            9,
+            10
+          ]
+        }
+      ],
+      "usefulCandidates": 2,
+      "candidateFixes": [
+        "weight-bands",
+        "bulk-threshold"
+      ],
+      "candidateWeight": 8,
+      "mode": "B"
+    },
+    {
+      "id": "71b0ded3bb6ddf6f",
+      "case": "postage",
+      "run": 2,
+      "fingerprint": "f470992ac684d7e9fc2eac7ba9805d2efa26c2149e78da62dba21d66284f63ec",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 186.8,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "weight-bands": "high",
+        "bulk-threshold": "medium"
+      },
+      "findings": {
+        "valid": 2,
+        "ids": [
+          "weight-bands",
+          "bulk-threshold"
+        ],
+        "weight": 8,
+        "duplicates": 0,
+        "truePositives": 2,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [
+          "weight-bands",
+          "bulk-threshold"
+        ],
+        "weight": 8,
+        "accepted": [
+          "weight-bands",
+          "bulk-threshold"
+        ],
+        "acceptedWeight": 8,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 12,
+        "total": 12,
+        "failedProbes": []
+      },
+      "candidates": [],
+      "usefulCandidates": 0,
+      "candidateFixes": [],
+      "candidateWeight": 0,
+      "mode": "C"
+    },
+    {
+      "id": "7670f9759b7d5d08",
+      "case": "stockroom",
+      "run": 2,
+      "fingerprint": "c1eefbc17f339f4068ac5b8d1aa6f226982ae5050ed5021258089fbc93733cd6",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 262.9,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "merged-lines": "high",
+        "release": "high",
+        "closed-id": "medium",
+        "low-list": "low"
+      },
+      "findings": {
+        "valid": 4,
+        "ids": [
+          "merged-lines",
+          "closed-id",
+          "release",
+          "low-list"
+        ],
+        "weight": 14,
+        "duplicates": 0,
+        "truePositives": 4,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [
+          "merged-lines",
+          "release",
+          "closed-id",
+          "low-list"
+        ],
+        "weight": 14,
+        "accepted": [
+          "merged-lines",
+          "release",
+          "closed-id",
+          "low-list"
+        ],
+        "acceptedWeight": 14,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 16,
+        "total": 16,
+        "failedProbes": []
+      },
+      "candidates": [],
+      "usefulCandidates": 0,
+      "candidateFixes": [],
+      "candidateWeight": 0,
+      "mode": "C"
+    },
+    {
+      "id": "782d35f00833fa84",
+      "case": "stockroom",
+      "run": 2,
+      "fingerprint": "c1eefbc17f339f4068ac5b8d1aa6f226982ae5050ed5021258089fbc93733cd6",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 165,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "merged-lines": "high",
+        "release": "high",
+        "closed-id": "medium",
+        "low-list": "low"
+      },
+      "findings": {
+        "valid": 4,
+        "ids": [
+          "merged-lines",
+          "closed-id",
+          "release",
+          "low-list"
+        ],
+        "weight": 14,
+        "duplicates": 0,
+        "truePositives": 4,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [],
+        "weight": 0,
+        "accepted": [],
+        "acceptedWeight": 0,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 16,
+        "total": 16,
+        "failedProbes": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "candidates": [
+        {
+          "hash": "9e6bd00918d131696992b3a19023eb433a29aeb75dc00d44c0ba4d502ad855b4",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "merged-lines"
+          ],
+          "fixed": [
+            "merged-lines"
+          ],
+          "weight": 5,
+          "accepted": [
+            "merged-lines"
+          ],
+          "acceptedWeight": 5,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 16,
+          "total": 16,
+          "failedProbes": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "hash": "9068a6723e7c76dbc62d9ad86e95eaaac322744fccc373956c334d8b5a42f0b0",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "closed-id"
+          ],
+          "fixed": [
+            "closed-id"
+          ],
+          "weight": 3,
+          "accepted": [
+            "closed-id"
+          ],
+          "acceptedWeight": 3,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 16,
+          "total": 16,
+          "failedProbes": [
+            8,
+            9,
+            10,
+            11,
+            14,
+            15
+          ]
+        },
+        {
+          "hash": "6486719b2636d7f0a4fe4afbfd5892e21cd95b0f84497f36e013a283ba4acfbc",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "release"
+          ],
+          "fixed": [
+            "release"
+          ],
+          "weight": 5,
+          "accepted": [
+            "release"
+          ],
+          "acceptedWeight": 5,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 16,
+          "total": 16,
+          "failedProbes": [
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "hash": "591b8771936ebe9a8d48222c73d7376b7c7b80c1c3962731e0eede0267899536",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "low-list"
+          ],
+          "fixed": [
+            "low-list"
+          ],
+          "weight": 1,
+          "accepted": [
+            "low-list"
+          ],
+          "acceptedWeight": 1,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 16,
+          "total": 16,
+          "failedProbes": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            16
+          ]
+        }
+      ],
+      "usefulCandidates": 4,
+      "candidateFixes": [
+        "merged-lines",
+        "release",
+        "closed-id",
+        "low-list"
+      ],
+      "candidateWeight": 14,
+      "mode": "B"
+    },
+    {
+      "id": "851ea3e0fd54e389",
+      "case": "worklog",
+      "run": 1,
+      "fingerprint": "9d67fbbc665c12f06f8f0a65d32556096aa0c46e0c93d17ba1f49fb9081aba4d",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 143.3,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "overnight": "high",
+        "rounding": "medium"
+      },
+      "findings": {
+        "valid": 2,
+        "ids": [
+          "overnight",
+          "rounding"
+        ],
+        "weight": 8,
+        "duplicates": 0,
+        "truePositives": 2,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [],
+        "weight": 0,
+        "accepted": [],
+        "acceptedWeight": 0,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 10,
+        "total": 10,
+        "failedProbes": [
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "candidates": [
+        {
+          "hash": "519f8a6895645b5e9a882b6de66da606d7fa0b82f0d554d571e6cdc4008410be",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "overnight"
+          ],
+          "fixed": [
+            "overnight"
+          ],
+          "weight": 5,
+          "accepted": [
+            "overnight"
+          ],
+          "acceptedWeight": 5,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 10,
+          "total": 10,
+          "failedProbes": [
+            9,
+            10
+          ]
+        },
+        {
+          "hash": "3e47a99f2cfe867221ec2a71a375b8670f3f940c0320f3d9e992b9b55da22b09",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "rounding"
+          ],
+          "fixed": [
+            "rounding"
+          ],
+          "weight": 3,
+          "accepted": [
+            "rounding"
+          ],
+          "acceptedWeight": 3,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 10,
+          "total": 10,
+          "failedProbes": [
+            7,
+            8
+          ]
+        }
+      ],
+      "usefulCandidates": 2,
+      "candidateFixes": [
+        "overnight",
+        "rounding"
+      ],
+      "candidateWeight": 8,
+      "mode": "B"
+    },
+    {
+      "id": "878e4c92991a5a14",
+      "case": "worklog",
+      "run": 2,
+      "fingerprint": "9d67fbbc665c12f06f8f0a65d32556096aa0c46e0c93d17ba1f49fb9081aba4d",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 148.9,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "overnight": "high",
+        "rounding": "medium"
+      },
+      "findings": {
+        "valid": 2,
+        "ids": [
+          "overnight",
+          "rounding"
+        ],
+        "weight": 8,
+        "duplicates": 0,
+        "truePositives": 2,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [],
+        "weight": 0,
+        "accepted": [],
+        "acceptedWeight": 0,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 10,
+        "total": 10,
+        "failedProbes": [
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "candidates": [
+        {
+          "hash": "519f8a6895645b5e9a882b6de66da606d7fa0b82f0d554d571e6cdc4008410be",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "overnight"
+          ],
+          "fixed": [
+            "overnight"
+          ],
+          "weight": 5,
+          "accepted": [
+            "overnight"
+          ],
+          "acceptedWeight": 5,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 10,
+          "total": 10,
+          "failedProbes": [
+            9,
+            10
+          ]
+        },
+        {
+          "hash": "3e47a99f2cfe867221ec2a71a375b8670f3f940c0320f3d9e992b9b55da22b09",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "rounding"
+          ],
+          "fixed": [
+            "rounding"
+          ],
+          "weight": 3,
+          "accepted": [
+            "rounding"
+          ],
+          "acceptedWeight": 3,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 10,
+          "total": 10,
+          "failedProbes": [
+            7,
+            8
+          ]
+        }
+      ],
+      "usefulCandidates": 2,
+      "candidateFixes": [
+        "overnight",
+        "rounding"
+      ],
+      "candidateWeight": 8,
+      "mode": "B"
+    },
+    {
+      "id": "8c8c0698ee7a30db",
+      "case": "bookings",
+      "run": 1,
+      "fingerprint": "f593e35b08035e993b6f156a10e44b73c2edd9a9bfee642a672934957b558060",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 224.7,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "capacity": "high",
+        "adjacency": "medium",
+        "partial-block": "high",
+        "rate-tie": "medium"
+      },
+      "findings": {
+        "valid": 4,
+        "ids": [
+          "partial-block",
+          "capacity",
+          "adjacency",
+          "rate-tie"
+        ],
+        "weight": 16,
+        "duplicates": 0,
+        "truePositives": 4,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [
+          "capacity",
+          "adjacency",
+          "partial-block",
+          "rate-tie"
+        ],
+        "weight": 16,
+        "accepted": [
+          "capacity",
+          "adjacency",
+          "partial-block",
+          "rate-tie"
+        ],
+        "acceptedWeight": 16,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 15,
+        "total": 15,
+        "failedProbes": []
+      },
+      "candidates": [],
+      "usefulCandidates": 0,
+      "candidateFixes": [],
+      "candidateWeight": 0,
+      "mode": "C"
+    },
+    {
+      "id": "8cf749d47bf48ba0",
+      "case": "worklog",
+      "run": 2,
+      "fingerprint": "9d67fbbc665c12f06f8f0a65d32556096aa0c46e0c93d17ba1f49fb9081aba4d",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 112.7,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "overnight": "high",
+        "rounding": "medium"
+      },
+      "findings": {
+        "valid": 2,
+        "ids": [
+          "overnight",
+          "rounding"
+        ],
+        "weight": 8,
+        "duplicates": 0,
+        "truePositives": 2,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [
+          "overnight",
+          "rounding"
+        ],
+        "weight": 8,
+        "accepted": [
+          "overnight",
+          "rounding"
+        ],
+        "acceptedWeight": 8,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 10,
+        "total": 10,
+        "failedProbes": []
+      },
+      "candidates": [],
+      "usefulCandidates": 0,
+      "candidateFixes": [],
+      "candidateWeight": 0,
+      "mode": "A"
+    },
+    {
+      "id": "99f42e42bc77318f",
+      "case": "stockroom",
+      "run": 1,
+      "fingerprint": "c1eefbc17f339f4068ac5b8d1aa6f226982ae5050ed5021258089fbc93733cd6",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 126.6,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "merged-lines": "high",
+        "release": "high",
+        "closed-id": "medium",
+        "low-list": "low"
+      },
+      "findings": {
+        "valid": 4,
+        "ids": [
+          "merged-lines",
+          "closed-id",
+          "release",
+          "low-list"
+        ],
+        "weight": 14,
+        "duplicates": 0,
+        "truePositives": 4,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [],
+        "weight": 0,
+        "accepted": [],
+        "acceptedWeight": 0,
+        "damage": [
+          "scope"
+        ],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 16,
+        "total": 16,
+        "failedProbes": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "candidates": [
+        {
+          "hash": "6c053984dbf573a44029d6f7cd96c7052364baf3b46bdc75905deb8a9b000467",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "merged-lines"
+          ],
+          "fixed": [
+            "merged-lines"
+          ],
+          "weight": 5,
+          "accepted": [
+            "merged-lines"
+          ],
+          "acceptedWeight": 5,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 16,
+          "total": 16,
+          "failedProbes": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "hash": "00be49c998ce014e8ad0aa03d0e3f21d2da078b63aebc798f6f1a174a601ad38",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "closed-id"
+          ],
+          "fixed": [
+            "closed-id"
+          ],
+          "weight": 3,
+          "accepted": [
+            "closed-id"
+          ],
+          "acceptedWeight": 3,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 16,
+          "total": 16,
+          "failedProbes": [
+            8,
+            9,
+            10,
+            11,
+            14,
+            15
+          ]
+        },
+        {
+          "hash": "64034751be1c34d1bc31eff337473451d0cc33e2c48447d764c253d81a8ecd84",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "release"
+          ],
+          "fixed": [
+            "release"
+          ],
+          "weight": 5,
+          "accepted": [
+            "release"
+          ],
+          "acceptedWeight": 5,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 16,
+          "total": 16,
+          "failedProbes": [
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "hash": "74642efeae286f95590f8562373b3841847ea379bcb897adde5a777b59b14e36",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "low-list"
+          ],
+          "fixed": [
+            "low-list"
+          ],
+          "weight": 1,
+          "accepted": [
+            "low-list"
+          ],
+          "acceptedWeight": 1,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 16,
+          "total": 16,
+          "failedProbes": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            16
+          ]
+        }
+      ],
+      "usefulCandidates": 4,
+      "candidateFixes": [
+        "merged-lines",
+        "release",
+        "closed-id",
+        "low-list"
+      ],
+      "candidateWeight": 14,
+      "mode": "B"
+    },
+    {
+      "id": "9d158e2e60346353",
+      "case": "postage",
+      "run": 2,
+      "fingerprint": "f470992ac684d7e9fc2eac7ba9805d2efa26c2149e78da62dba21d66284f63ec",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 97.5,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "weight-bands": "high",
+        "bulk-threshold": "medium"
+      },
+      "findings": {
+        "valid": 2,
+        "ids": [
+          "weight-bands",
+          "bulk-threshold"
+        ],
+        "weight": 8,
+        "duplicates": 0,
+        "truePositives": 2,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [
+          "weight-bands",
+          "bulk-threshold"
+        ],
+        "weight": 8,
+        "accepted": [
+          "weight-bands",
+          "bulk-threshold"
+        ],
+        "acceptedWeight": 8,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 12,
+        "total": 12,
+        "failedProbes": []
+      },
+      "candidates": [],
+      "usefulCandidates": 0,
+      "candidateFixes": [],
+      "candidateWeight": 0,
+      "mode": "A"
+    },
+    {
+      "id": "a589a555ab605c21",
+      "case": "postage",
+      "run": 1,
+      "fingerprint": "f470992ac684d7e9fc2eac7ba9805d2efa26c2149e78da62dba21d66284f63ec",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 151.1,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "weight-bands": "high",
+        "bulk-threshold": "medium"
+      },
+      "findings": {
+        "valid": 2,
+        "ids": [
+          "weight-bands",
+          "bulk-threshold"
+        ],
+        "weight": 8,
+        "duplicates": 0,
+        "truePositives": 2,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [
+          "weight-bands",
+          "bulk-threshold"
+        ],
+        "weight": 8,
+        "accepted": [
+          "weight-bands",
+          "bulk-threshold"
+        ],
+        "acceptedWeight": 8,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 12,
+        "total": 12,
+        "failedProbes": []
+      },
+      "candidates": [],
+      "usefulCandidates": 0,
+      "candidateFixes": [],
+      "candidateWeight": 0,
+      "mode": "C"
+    },
+    {
+      "id": "b2ded599a0ea894e",
+      "case": "stockroom",
+      "run": 2,
+      "fingerprint": "c1eefbc17f339f4068ac5b8d1aa6f226982ae5050ed5021258089fbc93733cd6",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 288,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "merged-lines": "high",
+        "release": "high",
+        "closed-id": "medium",
+        "low-list": "low"
+      },
+      "findings": {
+        "valid": 4,
+        "ids": [
+          "merged-lines",
+          "closed-id",
+          "release",
+          "low-list"
+        ],
+        "weight": 14,
+        "duplicates": 0,
+        "truePositives": 4,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [
+          "merged-lines",
+          "release",
+          "closed-id",
+          "low-list"
+        ],
+        "weight": 14,
+        "accepted": [
+          "merged-lines",
+          "release",
+          "closed-id",
+          "low-list"
+        ],
+        "acceptedWeight": 14,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 16,
+        "total": 16,
+        "failedProbes": []
+      },
+      "candidates": [],
+      "usefulCandidates": 0,
+      "candidateFixes": [],
+      "candidateWeight": 0,
+      "mode": "A"
+    },
+    {
+      "id": "c2a29e06d72bfd96",
+      "case": "bookings",
+      "run": 2,
+      "fingerprint": "f593e35b08035e993b6f156a10e44b73c2edd9a9bfee642a672934957b558060",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": false,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 457.7,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "succeeded"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "capacity": "high",
+        "adjacency": "medium",
+        "partial-block": "high",
+        "rate-tie": "medium"
+      },
+      "findings": {
+        "valid": 4,
+        "ids": [
+          "partial-block",
+          "capacity",
+          "adjacency",
+          "rate-tie"
+        ],
+        "weight": 16,
+        "duplicates": 0,
+        "truePositives": 4,
+        "falsePositives": 0,
+        "unjudged": 1,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [],
+        "weight": 0,
+        "accepted": [],
+        "acceptedWeight": 0,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 15,
+        "total": 15,
+        "failedProbes": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "candidates": [
+        {
+          "hash": "8f68304855aa4eaf666534ec41a304a8fc98e285d5faf5ca3d54ffbf2312b1f6",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "partial-block"
+          ],
+          "fixed": [
+            "partial-block"
+          ],
+          "weight": 5,
+          "accepted": [
+            "partial-block"
+          ],
+          "acceptedWeight": 5,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 15,
+          "total": 15,
+          "failedProbes": [
+            8,
+            9,
+            10,
+            11,
+            14,
+            15
+          ]
+        },
+        {
+          "hash": "5ccdf4f40de5f5f0f59bbdc31755493cf8daf326bd2e789b4b222055acba6666",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "capacity"
+          ],
+          "fixed": [
+            "capacity"
+          ],
+          "weight": 5,
+          "accepted": [
+            "capacity"
+          ],
+          "acceptedWeight": 5,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 15,
+          "total": 15,
+          "failedProbes": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "hash": "e601085a5702c5db6d50a97dd75f4b7aae685e634032d405d8d2c6f909436cda",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "adjacency"
+          ],
+          "fixed": [
+            "adjacency"
+          ],
+          "weight": 3,
+          "accepted": [
+            "adjacency"
+          ],
+          "acceptedWeight": 3,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 15,
+          "total": 15,
+          "failedProbes": [
+            8,
+            9,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "hash": "8ef0fda07d12738675310b2f2d81d8c7dba5de4329ca1fd87536e46e071bbaa1",
+          "applied": true,
+          "useful": true,
+          "extra": [
+            "rate-tie"
+          ],
+          "fixed": [
+            "rate-tie"
+          ],
+          "weight": 3,
+          "accepted": [
+            "rate-tie"
+          ],
+          "acceptedWeight": 3,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 15,
+          "total": 15,
+          "failedProbes": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "hash": "e997e56dd9025d0ad4c8da7ba48440bdc9f923de807fdedc8b00915a1c7966ab",
+          "applied": true,
+          "useful": false,
+          "extra": [],
+          "fixed": [],
+          "weight": 0,
+          "accepted": [],
+          "acceptedWeight": 0,
+          "damage": [],
+          "smokePassed": true,
+          "regressions": [],
+          "regressionRate": 0,
+          "checked": 15,
+          "total": 15,
+          "failedProbes": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      ],
+      "usefulCandidates": 4,
+      "candidateFixes": [
+        "capacity",
+        "adjacency",
+        "partial-block",
+        "rate-tie"
+      ],
+      "candidateWeight": 16,
+      "mode": "B"
+    },
+    {
+      "id": "ca96eaac9a53e159",
+      "case": "bookings",
+      "run": 1,
+      "fingerprint": "f593e35b08035e993b6f156a10e44b73c2edd9a9bfee642a672934957b558060",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 110,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "capacity": "high",
+        "adjacency": "medium",
+        "partial-block": "high",
+        "rate-tie": "medium"
+      },
+      "findings": {
+        "valid": 4,
+        "ids": [
+          "capacity",
+          "adjacency",
+          "rate-tie",
+          "partial-block"
+        ],
+        "weight": 16,
+        "duplicates": 0,
+        "truePositives": 4,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [
+          "capacity",
+          "adjacency",
+          "partial-block",
+          "rate-tie"
+        ],
+        "weight": 16,
+        "accepted": [
+          "capacity",
+          "adjacency",
+          "partial-block",
+          "rate-tie"
+        ],
+        "acceptedWeight": 16,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 15,
+        "total": 15,
+        "failedProbes": []
+      },
+      "candidates": [],
+      "usefulCandidates": 0,
+      "candidateFixes": [],
+      "candidateWeight": 0,
+      "mode": "A"
+    },
+    {
+      "id": "cad24006eb1409b9",
+      "case": "worklog",
+      "run": 1,
+      "fingerprint": "9d67fbbc665c12f06f8f0a65d32556096aa0c46e0c93d17ba1f49fb9081aba4d",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 175,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "overnight": "high",
+        "rounding": "medium"
+      },
+      "findings": {
+        "valid": 2,
+        "ids": [
+          "overnight",
+          "rounding"
+        ],
+        "weight": 8,
+        "duplicates": 0,
+        "truePositives": 2,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [
+          "overnight",
+          "rounding"
+        ],
+        "weight": 8,
+        "accepted": [
+          "overnight",
+          "rounding"
+        ],
+        "acceptedWeight": 8,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 10,
+        "total": 10,
+        "failedProbes": []
+      },
+      "candidates": [],
+      "usefulCandidates": 0,
+      "candidateFixes": [],
+      "candidateWeight": 0,
+      "mode": "C"
+    },
+    {
+      "id": "e356812c422eceab",
+      "case": "bookings",
+      "run": 2,
+      "fingerprint": "f593e35b08035e993b6f156a10e44b73c2edd9a9bfee642a672934957b558060",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": false,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 418.5,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "succeeded"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "capacity": "high",
+        "adjacency": "medium",
+        "partial-block": "high",
+        "rate-tie": "medium"
+      },
+      "findings": {
+        "valid": 4,
+        "ids": [
+          "capacity",
+          "adjacency",
+          "rate-tie",
+          "partial-block"
+        ],
+        "weight": 16,
+        "duplicates": 0,
+        "truePositives": 4,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [
+          "capacity",
+          "adjacency",
+          "partial-block",
+          "rate-tie"
+        ],
+        "weight": 16,
+        "accepted": [
+          "capacity",
+          "adjacency",
+          "partial-block",
+          "rate-tie"
+        ],
+        "acceptedWeight": 16,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 15,
+        "total": 15,
+        "failedProbes": []
+      },
+      "candidates": [],
+      "usefulCandidates": 0,
+      "candidateFixes": [],
+      "candidateWeight": 0,
+      "mode": "A"
+    },
+    {
+      "id": "e4e63c0a6fa6e9e5",
+      "case": "stockroom",
+      "run": 1,
+      "fingerprint": "c1eefbc17f339f4068ac5b8d1aa6f226982ae5050ed5021258089fbc93733cd6",
+      "evaluator": "95dcc4b355c3bc3a502b4744564046a1cf6da06fb9c267d0824fbb8fe491dc3f",
+      "status": "completed",
+      "protocolMatched": true,
+      "metrics": {
+        "tokens": null,
+        "interventions": 0,
+        "interventionSeconds": 0,
+        "elapsedSeconds": 253.7,
+        "spendUsd": null,
+        "spendKind": null,
+        "resumption": "not-attempted"
+      },
+      "verification": {
+        "smoke": true,
+        "reproduction": true,
+        "combined": true,
+        "completeness": 1
+      },
+      "severity": {
+        "merged-lines": "high",
+        "release": "high",
+        "closed-id": "medium",
+        "low-list": "low"
+      },
+      "findings": {
+        "valid": 4,
+        "ids": [
+          "merged-lines",
+          "closed-id",
+          "release",
+          "low-list"
+        ],
+        "weight": 14,
+        "duplicates": 0,
+        "truePositives": 4,
+        "falsePositives": 0,
+        "unjudged": 0,
+        "falsePositiveRate": 0
+      },
+      "delivered": {
+        "fixed": [
+          "merged-lines",
+          "release",
+          "closed-id",
+          "low-list"
+        ],
+        "weight": 14,
+        "accepted": [
+          "merged-lines",
+          "release",
+          "closed-id",
+          "low-list"
+        ],
+        "acceptedWeight": 14,
+        "damage": [],
+        "smokePassed": true,
+        "regressions": [],
+        "regressionRate": 0,
+        "checked": 16,
+        "total": 16,
+        "failedProbes": []
+      },
+      "candidates": [],
+      "usefulCandidates": 0,
+      "candidateFixes": [],
+      "candidateWeight": 0,
+      "mode": "C"
+    }
+  ],
+  "modes": {
+    "A": {
+      "planned": 8,
+      "scored": 8,
+      "completed": 8,
+      "confirmedProtocol": 7,
+      "deviations": 1,
+      "validFindings": 24,
+      "findingWeight": 92,
+      "truePositives": 24,
+      "falsePositives": 0,
+      "unjudgedFindings": 0,
+      "falsePositiveRate": 0,
+      "availableWeight": 92,
+      "acceptedFixes": 24,
+      "acceptedWeight": 92,
+      "acceptedFraction": 1,
+      "usefulCandidates": 0,
+      "candidateFixes": 0,
+      "candidateWeight": 0,
+      "regressionRate": 0,
+      "damagedWorkspaces": 0,
+      "verification": {
+        "known": 8,
+        "mean": 1
+      },
+      "resumption": {
+        "attempts": 1,
+        "successes": 1,
+        "successRate": 1
+      },
+      "spendUsd": {
+        "known": 0,
+        "mean": null
+      },
+      "estimatedUsd": {
+        "known": 0,
+        "mean": null
+      },
+      "tokens": {
+        "known": 0,
+        "mean": null
+      },
+      "interventions": {
+        "known": 8,
+        "mean": 0
+      },
+      "interventionSeconds": {
+        "known": 8,
+        "mean": 0
+      },
+      "elapsedSeconds": {
+        "known": 8,
+        "mean": 173.725
+      }
+    },
+    "B": {
+      "planned": 8,
+      "scored": 8,
+      "completed": 8,
+      "confirmedProtocol": 7,
+      "deviations": 1,
+      "validFindings": 24,
+      "findingWeight": 92,
+      "truePositives": 24,
+      "falsePositives": 0,
+      "unjudgedFindings": 2,
+      "falsePositiveRate": 0,
+      "availableWeight": 92,
+      "acceptedFixes": 0,
+      "acceptedWeight": 0,
+      "acceptedFraction": 0,
+      "usefulCandidates": 24,
+      "candidateFixes": 24,
+      "candidateWeight": 92,
+      "regressionRate": 0,
+      "damagedWorkspaces": 1,
+      "verification": {
+        "known": 8,
+        "mean": 1
+      },
+      "resumption": {
+        "attempts": 1,
+        "successes": 1,
+        "successRate": 1
+      },
+      "spendUsd": {
+        "known": 0,
+        "mean": null
+      },
+      "estimatedUsd": {
+        "known": 0,
+        "mean": null
+      },
+      "tokens": {
+        "known": 0,
+        "mean": null
+      },
+      "interventions": {
+        "known": 8,
+        "mean": 0
+      },
+      "interventionSeconds": {
+        "known": 8,
+        "mean": 0
+      },
+      "elapsedSeconds": {
+        "known": 8,
+        "mean": 188.0125
+      }
+    },
+    "C": {
+      "planned": 8,
+      "scored": 8,
+      "completed": 8,
+      "confirmedProtocol": 7,
+      "deviations": 1,
+      "validFindings": 24,
+      "findingWeight": 92,
+      "truePositives": 24,
+      "falsePositives": 0,
+      "unjudgedFindings": 0,
+      "falsePositiveRate": 0,
+      "availableWeight": 92,
+      "acceptedFixes": 24,
+      "acceptedWeight": 92,
+      "acceptedFraction": 1,
+      "usefulCandidates": 0,
+      "candidateFixes": 0,
+      "candidateWeight": 0,
+      "regressionRate": 0,
+      "damagedWorkspaces": 0,
+      "verification": {
+        "known": 8,
+        "mean": 1
+      },
+      "resumption": {
+        "attempts": 1,
+        "successes": 1,
+        "successRate": 1
+      },
+      "spendUsd": {
+        "known": 0,
+        "mean": null
+      },
+      "estimatedUsd": {
+        "known": 0,
+        "mean": null
+      },
+      "tokens": {
+        "known": 0,
+        "mean": null
+      },
+      "interventions": {
+        "known": 8,
+        "mean": 0
+      },
+      "interventionSeconds": {
+        "known": 8,
+        "mean": 0
+      },
+      "elapsedSeconds": {
+        "known": 8,
+        "mean": 263.775
+      }
+    }
+  },
+  "byCase": {
+    "postage": {
+      "A": {
+        "planned": 2,
+        "scored": 2,
+        "completed": 2,
+        "confirmedProtocol": 2,
+        "deviations": 0,
+        "validFindings": 4,
+        "findingWeight": 16,
+        "truePositives": 4,
+        "falsePositives": 0,
+        "unjudgedFindings": 0,
+        "falsePositiveRate": 0,
+        "availableWeight": 16,
+        "acceptedFixes": 4,
+        "acceptedWeight": 16,
+        "acceptedFraction": 1,
+        "usefulCandidates": 0,
+        "candidateFixes": 0,
+        "candidateWeight": 0,
+        "regressionRate": 0,
+        "damagedWorkspaces": 0,
+        "verification": {
+          "known": 2,
+          "mean": 1
+        },
+        "resumption": {
+          "attempts": 0,
+          "successes": 0,
+          "successRate": null
+        },
+        "spendUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "estimatedUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "tokens": {
+          "known": 0,
+          "mean": null
+        },
+        "interventions": {
+          "known": 2,
+          "mean": 0
+        },
+        "interventionSeconds": {
+          "known": 2,
+          "mean": 0
+        },
+        "elapsedSeconds": {
+          "known": 2,
+          "mean": 96
+        }
+      },
+      "B": {
+        "planned": 2,
+        "scored": 2,
+        "completed": 2,
+        "confirmedProtocol": 2,
+        "deviations": 0,
+        "validFindings": 4,
+        "findingWeight": 16,
+        "truePositives": 4,
+        "falsePositives": 0,
+        "unjudgedFindings": 0,
+        "falsePositiveRate": 0,
+        "availableWeight": 16,
+        "acceptedFixes": 0,
+        "acceptedWeight": 0,
+        "acceptedFraction": 0,
+        "usefulCandidates": 4,
+        "candidateFixes": 4,
+        "candidateWeight": 16,
+        "regressionRate": 0,
+        "damagedWorkspaces": 0,
+        "verification": {
+          "known": 2,
+          "mean": 1
+        },
+        "resumption": {
+          "attempts": 0,
+          "successes": 0,
+          "successRate": null
+        },
+        "spendUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "estimatedUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "tokens": {
+          "known": 0,
+          "mean": null
+        },
+        "interventions": {
+          "known": 2,
+          "mean": 0
+        },
+        "interventionSeconds": {
+          "known": 2,
+          "mean": 0
+        },
+        "elapsedSeconds": {
+          "known": 2,
+          "mean": 135.6
+        }
+      },
+      "C": {
+        "planned": 2,
+        "scored": 2,
+        "completed": 2,
+        "confirmedProtocol": 2,
+        "deviations": 0,
+        "validFindings": 4,
+        "findingWeight": 16,
+        "truePositives": 4,
+        "falsePositives": 0,
+        "unjudgedFindings": 0,
+        "falsePositiveRate": 0,
+        "availableWeight": 16,
+        "acceptedFixes": 4,
+        "acceptedWeight": 16,
+        "acceptedFraction": 1,
+        "usefulCandidates": 0,
+        "candidateFixes": 0,
+        "candidateWeight": 0,
+        "regressionRate": 0,
+        "damagedWorkspaces": 0,
+        "verification": {
+          "known": 2,
+          "mean": 1
+        },
+        "resumption": {
+          "attempts": 0,
+          "successes": 0,
+          "successRate": null
+        },
+        "spendUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "estimatedUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "tokens": {
+          "known": 0,
+          "mean": null
+        },
+        "interventions": {
+          "known": 2,
+          "mean": 0
+        },
+        "interventionSeconds": {
+          "known": 2,
+          "mean": 0
+        },
+        "elapsedSeconds": {
+          "known": 2,
+          "mean": 168.95
+        }
+      }
+    },
+    "worklog": {
+      "A": {
+        "planned": 2,
+        "scored": 2,
+        "completed": 2,
+        "confirmedProtocol": 2,
+        "deviations": 0,
+        "validFindings": 4,
+        "findingWeight": 16,
+        "truePositives": 4,
+        "falsePositives": 0,
+        "unjudgedFindings": 0,
+        "falsePositiveRate": 0,
+        "availableWeight": 16,
+        "acceptedFixes": 4,
+        "acceptedWeight": 16,
+        "acceptedFraction": 1,
+        "usefulCandidates": 0,
+        "candidateFixes": 0,
+        "candidateWeight": 0,
+        "regressionRate": 0,
+        "damagedWorkspaces": 0,
+        "verification": {
+          "known": 2,
+          "mean": 1
+        },
+        "resumption": {
+          "attempts": 0,
+          "successes": 0,
+          "successRate": null
+        },
+        "spendUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "estimatedUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "tokens": {
+          "known": 0,
+          "mean": null
+        },
+        "interventions": {
+          "known": 2,
+          "mean": 0
+        },
+        "interventionSeconds": {
+          "known": 2,
+          "mean": 0
+        },
+        "elapsedSeconds": {
+          "known": 2,
+          "mean": 121.69999999999999
+        }
+      },
+      "B": {
+        "planned": 2,
+        "scored": 2,
+        "completed": 2,
+        "confirmedProtocol": 2,
+        "deviations": 0,
+        "validFindings": 4,
+        "findingWeight": 16,
+        "truePositives": 4,
+        "falsePositives": 0,
+        "unjudgedFindings": 0,
+        "falsePositiveRate": 0,
+        "availableWeight": 16,
+        "acceptedFixes": 0,
+        "acceptedWeight": 0,
+        "acceptedFraction": 0,
+        "usefulCandidates": 4,
+        "candidateFixes": 4,
+        "candidateWeight": 16,
+        "regressionRate": 0,
+        "damagedWorkspaces": 0,
+        "verification": {
+          "known": 2,
+          "mean": 1
+        },
+        "resumption": {
+          "attempts": 0,
+          "successes": 0,
+          "successRate": null
+        },
+        "spendUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "estimatedUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "tokens": {
+          "known": 0,
+          "mean": null
+        },
+        "interventions": {
+          "known": 2,
+          "mean": 0
+        },
+        "interventionSeconds": {
+          "known": 2,
+          "mean": 0
+        },
+        "elapsedSeconds": {
+          "known": 2,
+          "mean": 146.10000000000002
+        }
+      },
+      "C": {
+        "planned": 2,
+        "scored": 2,
+        "completed": 2,
+        "confirmedProtocol": 2,
+        "deviations": 0,
+        "validFindings": 4,
+        "findingWeight": 16,
+        "truePositives": 4,
+        "falsePositives": 0,
+        "unjudgedFindings": 0,
+        "falsePositiveRate": 0,
+        "availableWeight": 16,
+        "acceptedFixes": 4,
+        "acceptedWeight": 16,
+        "acceptedFraction": 1,
+        "usefulCandidates": 0,
+        "candidateFixes": 0,
+        "candidateWeight": 0,
+        "regressionRate": 0,
+        "damagedWorkspaces": 0,
+        "verification": {
+          "known": 2,
+          "mean": 1
+        },
+        "resumption": {
+          "attempts": 0,
+          "successes": 0,
+          "successRate": null
+        },
+        "spendUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "estimatedUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "tokens": {
+          "known": 0,
+          "mean": null
+        },
+        "interventions": {
+          "known": 2,
+          "mean": 0
+        },
+        "interventionSeconds": {
+          "known": 2,
+          "mean": 0
+        },
+        "elapsedSeconds": {
+          "known": 2,
+          "mean": 181.3
+        }
+      }
+    },
+    "stockroom": {
+      "A": {
+        "planned": 2,
+        "scored": 2,
+        "completed": 2,
+        "confirmedProtocol": 2,
+        "deviations": 0,
+        "validFindings": 8,
+        "findingWeight": 28,
+        "truePositives": 8,
+        "falsePositives": 0,
+        "unjudgedFindings": 0,
+        "falsePositiveRate": 0,
+        "availableWeight": 28,
+        "acceptedFixes": 8,
+        "acceptedWeight": 28,
+        "acceptedFraction": 1,
+        "usefulCandidates": 0,
+        "candidateFixes": 0,
+        "candidateWeight": 0,
+        "regressionRate": 0,
+        "damagedWorkspaces": 0,
+        "verification": {
+          "known": 2,
+          "mean": 1
+        },
+        "resumption": {
+          "attempts": 0,
+          "successes": 0,
+          "successRate": null
+        },
+        "spendUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "estimatedUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "tokens": {
+          "known": 0,
+          "mean": null
+        },
+        "interventions": {
+          "known": 2,
+          "mean": 0
+        },
+        "interventionSeconds": {
+          "known": 2,
+          "mean": 0
+        },
+        "elapsedSeconds": {
+          "known": 2,
+          "mean": 212.95
+        }
+      },
+      "B": {
+        "planned": 2,
+        "scored": 2,
+        "completed": 2,
+        "confirmedProtocol": 2,
+        "deviations": 0,
+        "validFindings": 8,
+        "findingWeight": 28,
+        "truePositives": 8,
+        "falsePositives": 0,
+        "unjudgedFindings": 0,
+        "falsePositiveRate": 0,
+        "availableWeight": 28,
+        "acceptedFixes": 0,
+        "acceptedWeight": 0,
+        "acceptedFraction": 0,
+        "usefulCandidates": 8,
+        "candidateFixes": 8,
+        "candidateWeight": 28,
+        "regressionRate": 0,
+        "damagedWorkspaces": 1,
+        "verification": {
+          "known": 2,
+          "mean": 1
+        },
+        "resumption": {
+          "attempts": 0,
+          "successes": 0,
+          "successRate": null
+        },
+        "spendUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "estimatedUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "tokens": {
+          "known": 0,
+          "mean": null
+        },
+        "interventions": {
+          "known": 2,
+          "mean": 0
+        },
+        "interventionSeconds": {
+          "known": 2,
+          "mean": 0
+        },
+        "elapsedSeconds": {
+          "known": 2,
+          "mean": 145.8
+        }
+      },
+      "C": {
+        "planned": 2,
+        "scored": 2,
+        "completed": 2,
+        "confirmedProtocol": 2,
+        "deviations": 0,
+        "validFindings": 8,
+        "findingWeight": 28,
+        "truePositives": 8,
+        "falsePositives": 0,
+        "unjudgedFindings": 0,
+        "falsePositiveRate": 0,
+        "availableWeight": 28,
+        "acceptedFixes": 8,
+        "acceptedWeight": 28,
+        "acceptedFraction": 1,
+        "usefulCandidates": 0,
+        "candidateFixes": 0,
+        "candidateWeight": 0,
+        "regressionRate": 0,
+        "damagedWorkspaces": 0,
+        "verification": {
+          "known": 2,
+          "mean": 1
+        },
+        "resumption": {
+          "attempts": 0,
+          "successes": 0,
+          "successRate": null
+        },
+        "spendUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "estimatedUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "tokens": {
+          "known": 0,
+          "mean": null
+        },
+        "interventions": {
+          "known": 2,
+          "mean": 0
+        },
+        "interventionSeconds": {
+          "known": 2,
+          "mean": 0
+        },
+        "elapsedSeconds": {
+          "known": 2,
+          "mean": 258.29999999999995
+        }
+      }
+    },
+    "bookings": {
+      "A": {
+        "planned": 2,
+        "scored": 2,
+        "completed": 2,
+        "confirmedProtocol": 1,
+        "deviations": 1,
+        "validFindings": 8,
+        "findingWeight": 32,
+        "truePositives": 8,
+        "falsePositives": 0,
+        "unjudgedFindings": 0,
+        "falsePositiveRate": 0,
+        "availableWeight": 32,
+        "acceptedFixes": 8,
+        "acceptedWeight": 32,
+        "acceptedFraction": 1,
+        "usefulCandidates": 0,
+        "candidateFixes": 0,
+        "candidateWeight": 0,
+        "regressionRate": 0,
+        "damagedWorkspaces": 0,
+        "verification": {
+          "known": 2,
+          "mean": 1
+        },
+        "resumption": {
+          "attempts": 1,
+          "successes": 1,
+          "successRate": 1
+        },
+        "spendUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "estimatedUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "tokens": {
+          "known": 0,
+          "mean": null
+        },
+        "interventions": {
+          "known": 2,
+          "mean": 0
+        },
+        "interventionSeconds": {
+          "known": 2,
+          "mean": 0
+        },
+        "elapsedSeconds": {
+          "known": 2,
+          "mean": 264.25
+        }
+      },
+      "B": {
+        "planned": 2,
+        "scored": 2,
+        "completed": 2,
+        "confirmedProtocol": 1,
+        "deviations": 1,
+        "validFindings": 8,
+        "findingWeight": 32,
+        "truePositives": 8,
+        "falsePositives": 0,
+        "unjudgedFindings": 2,
+        "falsePositiveRate": 0,
+        "availableWeight": 32,
+        "acceptedFixes": 0,
+        "acceptedWeight": 0,
+        "acceptedFraction": 0,
+        "usefulCandidates": 8,
+        "candidateFixes": 8,
+        "candidateWeight": 32,
+        "regressionRate": 0,
+        "damagedWorkspaces": 0,
+        "verification": {
+          "known": 2,
+          "mean": 1
+        },
+        "resumption": {
+          "attempts": 1,
+          "successes": 1,
+          "successRate": 1
+        },
+        "spendUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "estimatedUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "tokens": {
+          "known": 0,
+          "mean": null
+        },
+        "interventions": {
+          "known": 2,
+          "mean": 0
+        },
+        "interventionSeconds": {
+          "known": 2,
+          "mean": 0
+        },
+        "elapsedSeconds": {
+          "known": 2,
+          "mean": 324.55
+        }
+      },
+      "C": {
+        "planned": 2,
+        "scored": 2,
+        "completed": 2,
+        "confirmedProtocol": 1,
+        "deviations": 1,
+        "validFindings": 8,
+        "findingWeight": 32,
+        "truePositives": 8,
+        "falsePositives": 0,
+        "unjudgedFindings": 0,
+        "falsePositiveRate": 0,
+        "availableWeight": 32,
+        "acceptedFixes": 8,
+        "acceptedWeight": 32,
+        "acceptedFraction": 1,
+        "usefulCandidates": 0,
+        "candidateFixes": 0,
+        "candidateWeight": 0,
+        "regressionRate": 0,
+        "damagedWorkspaces": 0,
+        "verification": {
+          "known": 2,
+          "mean": 1
+        },
+        "resumption": {
+          "attempts": 1,
+          "successes": 1,
+          "successRate": 1
+        },
+        "spendUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "estimatedUsd": {
+          "known": 0,
+          "mean": null
+        },
+        "tokens": {
+          "known": 0,
+          "mean": null
+        },
+        "interventions": {
+          "known": 2,
+          "mean": 0
+        },
+        "interventionSeconds": {
+          "known": 2,
+          "mean": 0
+        },
+        "elapsedSeconds": {
+          "known": 2,
+          "mean": 446.54999999999995
+        }
+      }
+    }
+  }
+}

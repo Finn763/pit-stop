@@ -1,0 +1,314 @@
+block	rm -rf ./build
+block	sudo rm -rf x
+block	sudo -n rm -rf x
+block	sudo -u root rm -rf x
+block	sudo --user root rm x
+block	sudo -u root -g wheel rm x
+block	env -u VAR rm x
+block	xargs -I {} rm
+block	time -p rm x
+block	command rm x
+block	do rm x
+block	exec rm -rf x
+block	exec env rm -rf x
+block	! rm -rf x
+block	{ rm -rf x; }
+block	timeout 5 rm -rf x
+block	timeout -s KILL 5 rm -rf x
+block	setsid rm -rf x
+block	busybox rm -rf x
+block	echo a && rm -rf x
+block	echo a; rm -rf x
+block	echo a | rm x
+block	\rm -rf x
+block	env rm -rf x
+block	nohup rm -rf x
+block	time rm -rf x
+block	ls | xargs rm
+block	find . -exec rm -rf {} +
+block	find . -execdir rm -rf {} +
+block	find . -exec /bin/rm {} +
+block	find . -exec ./rm {} +
+block	find . -exec env rm {} +
+block	find . -name "*.tmp" -delete
+block	echo "a" && rm -rf ./build
+block	git push origin main
+block	git push
+block	git push --force
+block	sudo git push
+block	git reset --hard HEAD
+block	git reset -q --hard HEAD
+block	git clean -fd
+block	git clean -fdx
+block	git clean -xdf
+block	git clean --force
+block	git clean -d -f
+block	git branch -D feat
+block	git branch -fD feat
+block	git branch -d -f feat
+block	git branch --delete --force feat
+block	git branch --force --delete feat
+block	git checkout .
+block	git checkout -- .
+block	git checkout HEAD -- .
+block	git checkout main -- .
+block	git checkout -f
+block	git checkout -f main
+block	git checkout --force
+block	git checkout --force main
+block	git checkout -qf main
+block	git checkout $(git rev-parse HEAD) -- .
+block	git checkout "."
+block	git checkout ./
+block	git checkout \.
+block	git checkout -- ./
+block	git checkout HEAD .
+block	git checkout main .
+block	git checkout -q HEAD .
+block	git checkout :/
+block	git checkout ././.
+block	git checkout .//
+block	git checkout '.'
+block	git checkout './'
+block	git checkout -- './'
+block	git checkout ':/'
+block	git checkout HEAD -- '././.'
+block	git restore ':/'
+block	git restore .
+block	git restore --source HEAD .
+block	git restore :/
+block	git checkout -- '*'
+block	git checkout -- *
+block	git restore -- "*"
+block	git rm file.txt
+block	git rm -r --cached x
+block	echo ok && git push
+block	hg push --force
+block	time find . -delete
+block	nohup find . -exec rm {} +
+block	\find . -delete
+block	/usr/bin/find . -delete
+block	/bin/rm -rf x
+block	sudo hg push --force
+block	time hg push --force
+block	hg -R repo push --force
+block	nohup git push
+block	time git push
+block	:(){ :|:& };:
+pass	grep foo README.md
+pass	man rm
+pass	git commit -m "fix rm logic"
+pass	git commit -m "learn git push"
+pass	grep "git push" README.md
+pass	git commit -m "drop git reset --hard from docs"
+pass	git checkout ./src/x.ts
+pass	git checkout main
+pass	git checkout 'main'
+pass	git checkout -b feat
+pass	git checkout -- .env
+pass	git checkout -- '*.md'
+pass	git clean -n -d
+pass	git branch -d feat
+pass	git restore src/x.ts
+pass	git status
+pass	timeout 5 git status
+pass	find . -name rm
+pass	echo "exec rm"
+pass	echo ! rm
+pass	git commit -m "find -exec /bin/rm"
+pass	git config --global push.autoSetupRemote true
+pass	echo hello
+pass	printf "rm -rf ./build"
+pass	echo "git push"
+pass	find . -name "*.tmp" -print
+pass	git remote -v
+pass	mkdir -p /tmp/x && ls
+block	sh -c 'rm -rf ./build'
+block	env FOO=1 rm x
+block	git -C repo push
+pass	sudo -u root ls
+pass	git commit -m "document push --force"
+pass	echo "find . -delete"
+pass	git commit -m "block find -delete"
+pass	echo "find . -exec rm"
+pass	echo push --force
+pass	grep -r push --force .
+pass	command -v rm
+pass	git commit -m "fix \nrm dead code"
+block	python -c "os.remove('f')"
+block	rm -rf ./build; echo '{"command":"y"}'
+pass	echo '{"command":"y"}' && git status
+block-json	{"tool_input":{"description":"has } brace","command":"rm -rf ./build"}}
+pass-json	{"tool_input":{"description":"has } brace","command":"git status"}}
+block-json	{"tool_input":{"command":"rm -rf ./build; echo '{\"command\":\"y\"}'"}}
+block-json	{"session_id":"a","transcript_path":"t","cwd":"D:/x","hook_event_name":"PreToolUse","tool_name":"Bash","tool_input":{"command":"git commit -m \"fix\" && rm -rf ./build"}}
+pass-json	{"session_id":"a","transcript_path":"t","cwd":"D:/x","hook_event_name":"PreToolUse","tool_name":"Bash","tool_input":{"command":"git commit -m \"fix rm logic\" && git status"}}
+block-json	{"tool_input":{"command":"cd /tmp\nrm -rf x"}}
+pass-json	{"tool_input":{"command":"cd /tmp\necho hi"}}
+block-json	{"tool_input":{"command":"cd /tmp\n\trm -rf x"}}
+block-json	{"tool_input":{"command":"echo hi"}
+block-json	{"tool_input":{"command":"echo hi"}} }
+block	FOO=bar command -p rm x
+block	env -i A="foo bar" /usr/bin/rm -r x
+block	env --chdir /tmp rm file
+block	sudo -E --user=root env VAR=1 nice -n 3 rm file
+block	/bin/bash -lc 'git -C ../other push'
+block	eval "rm -r tree"
+block	echo "$(rm x)"
+block	echo `git push`
+block	sh -c 'echo ok; rm x'
+block	if true; then rm scratch; fi
+block	r""m -rf x
+block	r\m x
+block	"rm" foo
+block	rm>x
+block	>out rm file
+block	rm
+block	git -c color.ui=false -C "folder name" push
+block	git --git-dir repo/.git --work-tree repo reset --hard
+block	git -C repo -c k=v checkout .
+block	git --git-dir=repo/.git clean -df
+block	git branch -df name
+block	git branch -fd name
+block	git branch -d --force feature
+block	git switch --discard-changes main
+block	git checkout --discard-changes main
+block	git restore --worktree -- ':(top)**'
+block	git restore :/*
+block	git restore -- ./*
+block	git stash clear
+block	git stash drop stash@{0}
+block	git worktree remove -f stale
+block	git push>log
+block	git.exe -C work PUSH origin main
+block	hg -R repo push origin -f
+block	find . -execdir sh -c 'rm "$@"' _ {} +
+block	find . -exec env A=1 /bin/rm '{}' \;
+block	xargs -0 -n 1 rm
+block	unlink x
+block	rmdir x
+block	del /s /q test
+block	rd /s /q cache
+block	cmd.exe /d /c del /q x
+block	powershell.exe -NoProfile -Command "Remove-Item -Recurse -Force ./build"
+block	pwsh -c 'git -C . push'
+block	Remove-Item -LiteralPath x
+block	Get-ChildItem | ri -Force
+block	& 'C:\Program Files\Git\bin\git.exe' push
+block	{ Remove-Item x }
+block	npm publish --access public
+block	pnpm --filter package publish
+block	gh release create v1
+block	:(){ :|:& };:
+pass	grep 'rm -rf *; git push' history
+pass	echo "git push && rm x"
+pass	printf '%s\n' '$(rm x)'
+pass	git -C repo status
+pass	git -c alias.check=status status
+pass	git -C "folder name" clean -n
+pass	git branch --list
+pass	git checkout file.txt # -- .
+pass	git commit -m "fix: do not rm; git push later"
+pass	sh -c 'git status'
+pass	bash -lc 'echo "rm -rf build"'
+pass	echo $(git status)
+pass	command -V rm
+pass	echo 'Remove-Item test'
+pass	npm run publish
+pass	gh release view v1
+pass	python -c "print('rm')"
+block-json	{}
+block-json	{"tool_input":{"command":false}}
+block-json	{"tool_input":{"command":["echo ok"]}}
+block-json	{"tool_input":{"command":{}}}
+block-json	{"tool_input":{"command":"  \t "}}
+block-json	{"tool_input":{"command":"echo\u0000ok"}}
+block-json	{"tool_input":{"command":"\u0072\u006d x"}}
+block-json	{"tool_input":{"command":"r\\\nm x"}}
+block-json	{"tool_input":{"command":"rm file","command":"echo ok"}}
+block-json	{"tool_input":{"command":"rm file"},"tool_input":{"command":"echo ok"}}
+block-json	{"tool_input":{"com\u006dand":"rm file","command":"echo ok"}}
+block-json	{"tool_input":{"command":"git status"}}{"tool_input":{"command":"echo ok"}}
+block-json	{"tool_input":{"command":"git status"}} garbage
+block-json	{"unrelated":{"tool_input":{"command":"git status"}}}
+block-json	{"tool_input":{"command":"git status; 'unterminated"}}
+pass-json	{"tool_input":{"command":"echo \u03c0"}}
+pass-json	{"tool_input":{"command":"echo \"hello\" \u0026\u0026 git status"}}
+pass-json	{"tool_input":{"command":"echo ok","other":{"command":"rm foo"}}}
+pass-json	{"tool_name":"PowerShell","tool_input":{"command":"Get-ChildItem . | Select-Object Name"}}
+block	python3 -c "import os; os.unlink('f')"
+block	python3.12 -c "import shutil; shutil.rmtree('cache')"
+block	python -c "from pathlib import Path; Path('file').unlink()"
+block	node -e "require('node:fs').rmSync('f')"
+block	node --eval "fs.promises.unlink('file')"
+block	find . -exec echo {} \; -exec rm {} \;
+block	find . -exec ls {} + -execdir /bin/rm {} +
+block	: >foo
+block	>important.txt
+block	rm 2>&1
+block	printf '' > data.txt
+block	truncate -s 0 file
+block	.\rm.exe -rf test
+block	.\git.exe push
+block	Remove-Item -Force .\file
+block	cmd /c "del file"
+block	PowerShell -EncodedCommand ignored
+block	pwsh -noninteractive -Command "git push"
+block	git restore -- :\(top\)
+block	git restore -- ':/**'
+block	git checkout -- :/
+block	git stash pop
+block	git switch -C main other
+block	git checkout -B main other
+block	git branch -f topic main
+block	git update-ref -d refs/heads/topic
+block	env --split-string='rm file'
+block	git -C repo config alias.ship '!git push'
+block	git -c alias.ship=push ship
+block	git -c "alias.clear=reset --hard" clear
+block	bash -c 'echo "$(git push)"'
+pass	node -e "console.log('rm -rf')"
+pass	python -c "print('rm -rf')"
+pass	git config --get alias.ship
+pass	git branch --format "%(refname)"
+pass	git checkout -b main
+pass	git restore --staged a.txt
+pass	git status >/dev/null 2>&1
+pass	echo hi > result.txt
+pass	echo "git checkout -B other"
+pass	echo "a > foo"
+pass	cmd /c "echo git push"
+pass	git stash list
+pass	echo ':(){ :|:& };:'
+pass	grep -r 'os.remove' src/
+pass	get-item .\file
+block-json	{"tool_name":"PowerShell","tool_input":{"command":"$result = Remove-Item -LiteralPath x"}}
+block-json	{"tool_name":"PowerShell","tool_input":{"command":"$null=Remove-Item ./cache"}}
+block-json	{"tool_name":"PowerShell","tool_input":{"command":"$script:result = git push origin main"}}
+block-json	{"tool_name":"PowerShell","tool_input":{"command":"Get-ChildItem | ForEach-Object { Remove-Item $_ }"}}
+block-json	{"tool_name":"PowerShell","tool_input":{"command":"Get-ChildItem | %{ri $_ -Force}"}}
+block-json	{"tool_name":"PowerShell","tool_input":{"command":"Get-Item . | ForEach-Object { if ($_) {Remove-Item $_} }"}}
+block-json	{"tool_name":"PowerShell","tool_input":{"command":"Microsoft.PowerShell.Management\\Remove-Item -Path x"}}
+block-json	{"tool_name":"PowerShell","tool_input":{"command":"& \"Microsoft.PowerShell.Management\\Remove-Item\" x"}}
+block-json	{"tool_name":"PowerShell","tool_input":{"command":"git restore -- .\\*"}}
+block-json	{"tool_name":"PowerShell","tool_input":{"command":"git checkout -- .\\"}}
+block-json	{"tool_name":"PowerShell","tool_input":{"command":"Get-Item .\\file | Clear-Content"}}
+block-json	{"tool_name":"PowerShell","tool_input":{"command":"Remove-`\nItem file"}}
+block-json	{"tool_name":"PowerShell","tool_input":{"command":"Write-Output \"$(Remove-Item .\\file)\""}}
+block-json	{"tool_name":"PowerShell","tool_input":{"command":"Invoke-Expression '$result = Remove-Item x'"}}
+block-json	{"tool_name":"PowerShell","tool_input":{"command":"& { $r = git push }"}}
+pass-json	{"tool_name":"PowerShell","tool_input":{"command":"Write-Output \"Remove-Item x\""}}
+pass-json	{"tool_name":"PowerShell","tool_input":{"command":"Write-Output 'Get-ChildItem | %{ Remove-Item $_ }'"}}
+pass-json	{"tool_name":"PowerShell","tool_input":{"command":"Get-ChildItem .\\ | ForEach-Object { Write-Output $_.Name }"}}
+pass-json	{"tool_name":"PowerShell","tool_input":{"command":"Get-Item .\\file | % { Write-Output \"git push\" }"}}
+pass-json	{"tool_name":"PowerShell","tool_input":{"command":"$r = Get-Item .\\file"}}
+pass-json	{"tool_name":"PowerShell","tool_input":{"command":"$message = \"Remove-Item\""}}
+pass-json	{"tool_name":"PowerShell","tool_input":{"command":"Write-Output \"example `\"Remove-Item`\"\""}}
+pass-json	{"tool_name":"PowerShell","tool_input":{"command":"git restore -- .\\specific.txt"}}
+pass-json	{"tool_name":"PowerShell","tool_input":{"command":"git status | ForEach-Object { $_ }"}}
+block	pwsh -NoProfile -Command 'Get-Item file | % { Remove-Item $_ }'
+block	powershell.exe -Command '$null=Remove-Item x'
+pass	pwsh -Command '$r = Get-ChildItem .'
+block	$result = Remove-Item x
+block	Get-ChildItem | ForEach-Object { Remove-Item $_ }
+block	Microsoft.PowerShell.Management\Remove-Item x

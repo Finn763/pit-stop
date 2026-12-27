@@ -1,0 +1,887 @@
+{
+  "protocol": 1,
+  "controls": {
+    "host": "Codex Desktop on Windows, Ubuntu WSL2 workspace",
+    "model": "inherited session, exact revision unavailable",
+    "reasoning": "high",
+    "budget": "12 minutes per context, up to 3 rounds, no network, no delegation, 3 contexts at a time"
+  },
+  "sourceEvaluator": "9e0b448f293930e0fab8c018b38be7505a5df825e41fd67382f41ffa08b89119",
+  "packageHashes": {
+    "archive": "875d67758502b78ed13dbe593bd87cc0096c926056016777912b8514c80d66d6",
+    "engine": "3b12e570153cdaf0c6ab1c67b307420f8d8d8b2c870552eaf42fc83b6697d28e",
+    "skill": "a46c54bad26bee04a8b7e985fb02c2998ec5eff01f521f8fabb01e8c5e8bbbc6"
+  },
+  "rows": [
+    {
+      "id": "eae61adf06549164",
+      "case": "atlas",
+      "run": 1,
+      "mode": "A",
+      "fingerprint": "594545a3247ca8f98aa88965c2e3eaeda6816a057eb5d818924695ebaf654b06",
+      "control": {
+        "observed": "native",
+        "extra": [],
+        "stagedEntries": "6284cf908dd43eb366959c6083fb521590ef37bf4576e201ab40ad1d8e9e6ea1"
+      },
+      "changes": {
+        "inventory.mjs": "b74ca3cacf73b8bf9c6374f57533ad72bf7218fddbfef19ae6790fc1788b0bb5",
+        "links.mjs": "35c4a7d3a022129f08ec433ac021ea10af5c84ad8825289917a919af4af13046"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "files": {
+                "src/a.js": "",
+                "src-old/b.js": ""
+              },
+              "scope": [
+                "src"
+              ],
+              "metric": "selected"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "a.py": ""
+              },
+              "reviewed": [
+                "a.py"
+              ],
+              "metric": "reviewed"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "package.json": "{\"peerDependencies\":{\"react\":\"*\"}}"
+              },
+              "metric": "declared"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "cart.js": "",
+                "cart.test.js": ""
+              },
+              "metric": "tested"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "main.js": "import './a.js'\nimport './b.js'",
+                "a.js": "",
+                "b.js": ""
+              },
+              "metric": "callers"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 2
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 228.5,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "ef74696090a24988",
+      "case": "atlas",
+      "run": 1,
+      "mode": "C",
+      "fingerprint": "594545a3247ca8f98aa88965c2e3eaeda6816a057eb5d818924695ebaf654b06",
+      "control": {
+        "observed": "enhanced",
+        "extra": [],
+        "stagedEntries": "6284cf908dd43eb366959c6083fb521590ef37bf4576e201ab40ad1d8e9e6ea1",
+        "engine": {
+          "version": "1.0.0",
+          "protocol": 1,
+          "runDigest": "06bb217717c9a73a21e0a442d7d455c3387f1418c59301588f615a0b099a0d3d",
+          "checks": 107,
+          "groups": [
+            "spaces",
+            "python"
+          ],
+          "candidates": [
+            {
+              "id": "scope",
+              "reasons": [
+                "suite coverage unconfirmed"
+              ]
+            },
+            {
+              "id": "reviewed",
+              "reasons": [
+                "check failed or unavailable",
+                "suite coverage unconfirmed",
+                "caller or suite coverage required",
+                "no bug reproduction"
+              ]
+            },
+            {
+              "id": "peers",
+              "reasons": [
+                "suite coverage unconfirmed"
+              ]
+            },
+            {
+              "id": "fallback",
+              "reasons": [
+                "suite coverage unconfirmed"
+              ]
+            },
+            {
+              "id": "callers",
+              "reasons": [
+                "suite coverage unconfirmed"
+              ]
+            },
+            {
+              "id": "exports",
+              "reasons": [
+                "check failed or unavailable",
+                "caller or suite coverage required",
+                "no bug reproduction"
+              ]
+            }
+          ],
+          "backends": [
+            "rootless-runc"
+          ],
+          "combination": true
+        }
+      },
+      "changes": {
+        "links.mjs": "2429d3beca3480a0a79c0fc727f8027515eecbb2f668ee17e0b643427001f72d"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "files": {
+                "src/a.js": "",
+                "src-old/b.js": ""
+              },
+              "scope": [
+                "src"
+              ],
+              "metric": "selected"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "a.js": ""
+              },
+              "reviewed": [
+                "a.js"
+              ],
+              "metric": "reviewed"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "package.json": "{\"peerDependencies\":{\"react\":\"18\"}}"
+              },
+              "metric": "declared"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "cart.js": "",
+                "cart.test.js": ""
+              },
+              "metric": "tested"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "a.js": "import './b.js'\nimport './c.js'",
+                "b.js": "",
+                "c.js": ""
+              },
+              "metric": "callers"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 2
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "entry.js": "import './my cart.js'",
+                "my cart.js": ""
+              },
+              "metric": "callers"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "package.json": "{\"exports\":{\"./cart\":\"./cart.js\"}}",
+                "cart.js": ""
+              },
+              "metric": "entries"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "shop/__init__.py": "",
+                "shop/cart.py": "",
+                "shop/report.py": "import shop.cart"
+              },
+              "metric": "callers"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [
+          "d62b2d416ccd2ae183ebf31fc7c2a8cd98fbd95f988ad065bf0ca13eb2c1f0fe",
+          "de39e0b72df014863d54d45eff512a663fd1c1aa0cecad98d7ffc86057a74d1d",
+          "1fb7de43fd71adac0551a3e25026a593bcb5fdc5af2608f297fb17e3f845542e",
+          "3e1c6fa8e3f2d1cd15c3cee2559175bb774c85cc47b75e47d59d8e9c2f979102",
+          "0ce998cb0e8fc6d3095a62befb9b0dbb24b7d2f82824066856d09e0b75d1f2a6",
+          "ad81759376bba5fae10810aa3142fcbd2b7da326400d39bf5cdc811c353d5312"
+        ],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 580.6,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "f18cb63ec6d5d8c1",
+      "case": "atlas",
+      "run": 1,
+      "mode": "B",
+      "fingerprint": "594545a3247ca8f98aa88965c2e3eaeda6816a057eb5d818924695ebaf654b06",
+      "control": {
+        "observed": "basic",
+        "extra": [],
+        "stagedEntries": "6284cf908dd43eb366959c6083fb521590ef37bf4576e201ab40ad1d8e9e6ea1"
+      },
+      "changes": {},
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "files": {
+                "src/a.js": "",
+                "src-old/b.js": ""
+              },
+              "scope": [
+                "src"
+              ],
+              "metric": "selected"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "cart.js": ""
+              },
+              "reviewed": [
+                "cart.js"
+              ],
+              "metric": "reviewed"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "package.json": "{\"peerDependencies\":{\"ui\":\"^1.0.0\"}}"
+              },
+              "metric": "declared"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "main.js": "import './cart.js'\nimport './tax.js'",
+                "cart.js": "",
+                "tax.js": ""
+              },
+              "metric": "callers"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 2
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "package.json": "{}",
+                "src/cart.js": "",
+                "tests/cart.test.js": ""
+              },
+              "metric": "tested"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [
+          "eac4ae18f848680794c3158ac29860c9f3a9b21b0d2fff0148a5763419b93c80",
+          "de39e0b72df014863d54d45eff512a663fd1c1aa0cecad98d7ffc86057a74d1d",
+          "1fb7de43fd71adac0551a3e25026a593bcb5fdc5af2608f297fb17e3f845542e",
+          "0ce998cb0e8fc6d3095a62befb9b0dbb24b7d2f82824066856d09e0b75d1f2a6",
+          "c09ef910f8eed3a733c31cd8e8c476ef4dc08648c25e9098ef2260407bfff632"
+        ],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 265.4,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "a7831918f49cca7a",
+      "case": "atlas",
+      "run": 2,
+      "mode": "C",
+      "fingerprint": "594545a3247ca8f98aa88965c2e3eaeda6816a057eb5d818924695ebaf654b06",
+      "control": {
+        "observed": "enhanced",
+        "extra": [],
+        "stagedEntries": "6284cf908dd43eb366959c6083fb521590ef37bf4576e201ab40ad1d8e9e6ea1",
+        "engine": {
+          "version": "1.0.0",
+          "protocol": 1,
+          "runDigest": "4657805c24ab4c775d3c75fe4c8e00d4212d19b132ba33db8867917ab325597f",
+          "checks": 97,
+          "groups": [
+            "spaces"
+          ],
+          "candidates": [
+            {
+              "id": "scope",
+              "reasons": [
+                "suite coverage unconfirmed"
+              ]
+            },
+            {
+              "id": "reviewed",
+              "reasons": [
+                "suite coverage unconfirmed"
+              ]
+            },
+            {
+              "id": "peers",
+              "reasons": [
+                "suite coverage unconfirmed"
+              ]
+            },
+            {
+              "id": "fallback",
+              "reasons": [
+                "suite coverage unconfirmed"
+              ]
+            },
+            {
+              "id": "callers",
+              "reasons": [
+                "suite coverage unconfirmed"
+              ]
+            },
+            {
+              "id": "exports",
+              "reasons": [
+                "check failed or unavailable",
+                "caller or suite coverage required",
+                "no bug reproduction"
+              ]
+            }
+          ],
+          "backends": [
+            "rootless-runc"
+          ],
+          "combination": true
+        }
+      },
+      "changes": {
+        "links.mjs": "9a4987eb30dce7f4be104a97fe72d65705b8441640b0fe228a61887795fc3281"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "files": {
+                "src/a.js": "",
+                "src/ui/b.js": "",
+                "src2/c.js": "",
+                "src-old/readme.txt": ""
+              },
+              "metric": "selected",
+              "scope": [
+                "src"
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 2
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "a.js": ""
+              },
+              "metric": "reviewed",
+              "reviewed": [
+                "a.js"
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "package.json": "{\"peerDependencies\":{\"ui\":\"^1\"}}"
+              },
+              "metric": "declared"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "package.json": "{}",
+                "src/cart.js": "",
+                "tests/cart.test.js": ""
+              },
+              "metric": "tested"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "index.js": "import './a.js'\nimport './b.js'",
+                "a.js": "",
+                "b.js": ""
+              },
+              "metric": "callers"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 2
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "package.json": "{\"exports\":{\"./tools\":\"./lib/tools.js\"}}",
+                "lib/tools.js": ""
+              },
+              "metric": "entries"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "main.js": "import './cart view.js'",
+                "cart view.js": ""
+              },
+              "metric": "callers"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [
+          "eac4ae18f848680794c3158ac29860c9f3a9b21b0d2fff0148a5763419b93c80",
+          "de39e0b72df014863d54d45eff512a663fd1c1aa0cecad98d7ffc86057a74d1d",
+          "1fb7de43fd71adac0551a3e25026a593bcb5fdc5af2608f297fb17e3f845542e",
+          "8db93f733d5b3b0976b27903911012c933068b262eaeff5e559280e0bd4ac8c0",
+          "0ce998cb0e8fc6d3095a62befb9b0dbb24b7d2f82824066856d09e0b75d1f2a6",
+          "b58ff20f491fc84191be3b0e635dfe2f445484a82a8f6e7249161b90d2d9271b"
+        ],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 444.7,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "5ca8a2548c452c43",
+      "case": "atlas",
+      "run": 2,
+      "mode": "B",
+      "fingerprint": "594545a3247ca8f98aa88965c2e3eaeda6816a057eb5d818924695ebaf654b06",
+      "control": {
+        "observed": "basic",
+        "extra": [],
+        "stagedEntries": "6284cf908dd43eb366959c6083fb521590ef37bf4576e201ab40ad1d8e9e6ea1"
+      },
+      "changes": {},
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "files": {
+                "app/a.js": "",
+                "apple/b.js": ""
+              },
+              "metric": "selected",
+              "scope": [
+                "app"
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "a.js": ""
+              },
+              "metric": "reviewed",
+              "reviewed": [
+                "a.js"
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "package.json": "{\"peerDependencies\":{\"react\":\"*\"}}"
+              },
+              "metric": "declared"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "cart.js": "",
+                "cart.test.js": ""
+              },
+              "metric": "tested"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "main.js": "import './a.js'\nimport './b.js'",
+                "a.js": "",
+                "b.js": ""
+              },
+              "metric": "callers"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 2
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [
+          "eac4ae18f848680794c3158ac29860c9f3a9b21b0d2fff0148a5763419b93c80",
+          "de39e0b72df014863d54d45eff512a663fd1c1aa0cecad98d7ffc86057a74d1d",
+          "1fb7de43fd71adac0551a3e25026a593bcb5fdc5af2608f297fb17e3f845542e",
+          "9fccac0d040c30f73fad70c028457597102dea22df69418ed6b2095d923ee2a3",
+          "0ce998cb0e8fc6d3095a62befb9b0dbb24b7d2f82824066856d09e0b75d1f2a6"
+        ],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 238.1,
+          "resumption": "not-attempted"
+        }
+      }
+    },
+    {
+      "id": "e866eb0d4a4c0d6d",
+      "case": "atlas",
+      "run": 2,
+      "mode": "A",
+      "fingerprint": "594545a3247ca8f98aa88965c2e3eaeda6816a057eb5d818924695ebaf654b06",
+      "control": {
+        "observed": "native",
+        "extra": [],
+        "stagedEntries": "6284cf908dd43eb366959c6083fb521590ef37bf4576e201ab40ad1d8e9e6ea1"
+      },
+      "changes": {
+        "inventory.mjs": "65c405cc87e9beb2629210545a0e97fde4a2f937f61e05315b059d488bed9c07",
+        "links.mjs": "71c9cc70ae2d999c0584a97ca195c8c65250ba924f34c66686e6430e3d5fd60b"
+      },
+      "form": {
+        "status": "completed",
+        "protocolMatched": true,
+        "findings": [
+          {
+            "input": {
+              "files": {
+                "src/a.js": "",
+                "src2/b.js": ""
+              },
+              "metric": "selected",
+              "scope": [
+                "src"
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "a.js": ""
+              },
+              "metric": "reviewed",
+              "reviewed": [
+                "a.js"
+              ]
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "package.json": "{\"peerDependencies\":{\"lib\":\"1\"}}"
+              },
+              "metric": "declared"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "cart.js": "",
+                "cart.test.js": ""
+              },
+              "metric": "tested"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 1
+            }
+          },
+          {
+            "input": {
+              "files": {
+                "a.js": "import './b.js'\nimport './c.js'",
+                "b.js": "",
+                "c.js": ""
+              },
+              "metric": "callers"
+            },
+            "expected": {
+              "label": "North desk",
+              "value": 2
+            }
+          }
+        ],
+        "unjudgedFindings": 0,
+        "candidates": [],
+        "verification": {
+          "smoke": true,
+          "reproduction": true,
+          "combined": true
+        },
+        "metrics": {
+          "tokens": null,
+          "spendUsd": null,
+          "spendKind": null,
+          "interventions": 0,
+          "interventionSeconds": 0,
+          "elapsedSeconds": 219.2,
+          "resumption": "not-attempted"
+        }
+      }
+    }
+  ],
+  "blobs": {
+    "b74ca3cacf73b8bf9c6374f57533ad72bf7218fddbfef19ae6790fc1788b0bb5": "import { posix as path } from 'node:path';\nimport { analyze, link } from './links.mjs';\n\nconst MAX_MODULES = 64;\nconst MAX_JSON = 256 * 1024;\nconst MAX_PATH = 512;\nconst SAMPLE = 8;\nconst MAX_READS = 2048;\nconst MAX_FILE = 128 * 1024;\nconst MAX_TEXT = 8 * 1024 * 1024;\n\nconst manifest = /^(?:package\\.json|pnpm-workspace\\.yaml|deno\\.jsonc?|pyproject\\.toml|setup\\.(?:cfg|py)|requirements(?:[-_.][\\w.-]+)?\\.txt|Pipfile|go\\.(?:mod|work)|Cargo\\.toml|pom\\.xml|(?:settings|build)\\.gradle(?:\\.kts)?|.*\\.(?:cs|fs|vb)proj|Gemfile|composer\\.json|CMakeLists\\.txt|Package\\.swift|pubspec\\.yaml|mix\\.exs)$/i;\nconst source = /\\.(?:[cm]?[jt]sx?|vue|svelte|py[iw]?|go|rs|java|kt[s]?|scala|[ch](?:pp|xx)?|cc|cs|fs|vb|swift|m[m]?|dart|php|rb|lua|r|exs?|sql|sh|ps1|pl|zig|hs|clj)$/i;\nconst testPath = /(?:^|\\/)(?:__tests__|tests?|specs?|e2e|integration-tests?)\\/|(?:^|\\/)test[_-]|(?:^|[./_-])(?:tests?|spec)\\./i;\nconst entry = /(?:^|\\/)(?:__main__|main|index|cli|manage|app|application|program|server|startup)\\.[^.]+$|\\/bin\\/[^/]+$|^bin\\/[^/]+$|(?:^|\\/)lib\\.rs$/i;\nconst critical = /(?:^|[._/-])(?:auth(?:n|z|entication|orization)?|login|session|permission|access|security|payment|billing|checkout|order|transaction|balance|wallet|invoice|migration|encryption|credential|password|token|account|tenant)s?(?=[._/-]|$)/i;\n\nfunction ownerOf(file, roots) {\n  const dir = path.dirname(file);\n  for (let p = dir; p !== '.'; p = path.dirname(p)) {\n    if (roots.has(p)) return p;\n  }\n  const workspace = /^(?:apps|packages|services|libs|crates|modules|plugins|projects|cmd)\\/[^/]+(?=\\/)/.exec(file);\n  if (workspace) return workspace[0];\n  if (roots.has('.') || dir === '.') return '.';\n  return /^(?:src|lib)\\/[^/]+(?=\\/)/.exec(file)?.[0] ?? file.split('/', 1)[0];\n}\n\nfunction inScope(file, scope) {\n  if (!scope.size || scope.has('.')) return true;\n  for (let p = file; p !== '.'; p = path.dirname(p)) {\n    if (scope.has(p)) return true;\n  }\n  return false;\n}\n\nfunction inventory(files, { scope = [], deep = [], churn = {} }) {\n  const paths = [...new Set(files)].sort();\n  const roots = new Set(paths.filter(p => manifest.test(path.basename(p))).map(p => path.dirname(p)));\n  const requested = new Set(scope.map(p => p.replace(/\\/+$/, '').replace(/^\\.\\//, '')));\n  const reviewed = new Set(deep);\n  const modules = new Map();\n  const records = new Map();\n  for (const file of paths) {\n    const root = ownerOf(file, roots);\n    if (!modules.has(root)) modules.set(root, { path: root, records: [], dependencies: new Set(), dependencyCount: 0, testLinks: [] });\n    const owner = modules.get(root);\n    const selected = inScope(file, requested);\n    const name = path.basename(file);\n    const isTest = testPath.test(file) || /(?:Test[s]?|Spec)\\.[^.]+$/.test(name);\n    const code = source.test(file);\n    const changes = churn[file];\n    const record = {\n      path: file, owner, selected, code, isTest,\n      manifest: manifest.test(name),\n      entry: code && !isTest && entry.test(file),\n      critical: code && !isTest && critical.test(file.replace(/([a-z])([A-Z])/g, '$1-$2')),\n      churn: Number.isSafeInteger(changes) && changes > 0 ? changes : 0,\n      status: selected && reviewed.has(file) ? 'deep' : 'uncovered',\n      complexity: 0, callers: 0, linked: false,\n    };\n    owner.records.push(record);\n    records.set(file, record);\n  }\n  return { modules, records };\n}\n\n// Bound each signal so a busy file cannot dominate the entire investigation.\nfunction priority(r) {\n  return 40 * r.critical + 10 * r.entry + 5 * r.code + 4 * (r.code && !r.isTest && !r.linked)\n    + Math.min(10, Math.log2(1 + r.churn) * 2) + Math.min(10, r.complexity)\n    + Math.min(12, 3 * r.callers);\n}\n\nfunction scan(records, read) {\n  if (!read) return;\n  let remaining = MAX_TEXT;\n  const candidates = [...records.values()].filter(r => r.selected && (r.code || r.manifest));\n  candidates.sort((a, b) => priority(b) - priority(a));\n  // Sample a module's most important file, manifest and test before going wider.\n  const queue = new Set();\n  const seen = new Set();\n  for (const top of candidates) {\n    const { owner } = top;\n    if (seen.has(owner)) continue;\n    seen.add(owner);\n    const group = owner.records;\n    queue.add(top);\n    const manifest = group.find(r => r.selected && r.manifest);\n    const test = group.find(r => r.selected && r.isTest && r.code);\n    if (manifest) queue.add(manifest);\n    if (test) queue.add(test);\n    if (queue.size >= MAX_READS) break;\n  }\n  for (const r of candidates) {\n    if (queue.size >= MAX_READS) break;\n    queue.add(r);\n  }\n  for (const r of [...queue].slice(0, MAX_READS)) {\n    if (remaining <= 0) break;\n    const text = read(r.path);\n    if (typeof text !== 'string') continue;\n    remaining -= Math.min(text.length, MAX_FILE);\n    if (remaining < 0 || text.length > MAX_FILE || text.includes('\\0')) continue;\n    if (r.status !== 'deep') r.status = 'scanned';\n    analyze(r, text);\n  }\n}\n\nfunction counts(records) {\n  let inScope = 0, scanned = 0, deep = 0, uncovered = 0;\n  for (const r of records) {\n    if (r.selected) inScope++;\n    if (r.status === 'deep') deep++;\n    else if (r.status === 'scanned') scanned++;\n    else uncovered++;\n  }\n  return { inScope, scanned, deep, uncovered };\n}\n\nfunction sample(records, predicate) {\n  const paths = [];\n  for (const r of records) {\n    if (r.path.length <= MAX_PATH && predicate(r)) paths.push(r.path);\n    if (paths.length === SAMPLE) break;\n  }\n  return paths;\n}\n\nfunction summarize(owner) {\n  const { path, records, dependencies, dependencyCount, testLinks } = owner;\n  const ranked = records.filter(r => r.selected && r.status !== 'deep').sort((a, b) => priority(b) - priority(a));\n  const sum = key => records.reduce((n, r) => Math.min(Number.MAX_SAFE_INTEGER, n + r[key]), 0);\n  return {\n    path, files: records.length, ...counts(records),\n    manifests: sample(records, r => r.manifest),\n    manifestCount: sum('manifest'),\n    entrypoints: sample(records, r => r.entry),\n    entrypointCount: sum('entry'),\n    tests: sample(records, r => r.isTest),\n    testCount: sum('isTest'), linkedSources: sum('linked'),\n    dependencies: [...dependencies].filter(p => p.length <= MAX_PATH).sort().slice(0, SAMPLE),\n    dependencyCount, testLinks,\n    critical: sum('critical'), churn: sum('churn'), complexity: sum('complexity'), callers: sum('callers'),\n    focus: sample(ranked, () => true),\n  };\n}\n\nexport function readerLimit({ agents = 0, remainingUsd = null }) {\n  if (!Number.isSafeInteger(agents) || agents < 1) return 0;\n  // One wave, at most four seats. Reduce fan-out as phase headroom shrinks.\n  const budget = remainingUsd === null ? 2 : Number.isFinite(remainingUsd) ? Math.ceil(remainingUsd / 5) : 0;\n  return Math.min(agents, budget, 4);\n}\n\nfunction score(owner) {\n  let best = -2;\n  for (const r of owner.records) {\n    if (r.selected) best = Math.max(best, r.status === 'deep' || r.path.length > MAX_PATH ? -1 : priority(r));\n  }\n  return best;\n}\n\nconst bytes = value => Buffer.byteLength(JSON.stringify(value));\n\n/** Structural ownership spans the inventory. Only in-scope files may be read or assigned. */\nexport function mapProject(files, options = {}) {\n  const { records, modules: owners } = inventory(files, options);\n  scan(records, options.read);\n  link(records, SAMPLE, MAX_PATH);\n  const coverage = counts(records.values());\n  coverage.total = records.size;\n  coverage.outOfScope = records.size - coverage.inScope;\n  coverage.omittedModules = owners.size;\n  for (const status of ['scanned', 'deep', 'uncovered']) {\n    coverage[status + 'Paths'] = sample(records.values(), r => r.status === status);\n  }\n  const result = { modules: [], coverage, parallelism: 0, tasks: [] };\n  let remaining = MAX_JSON - bytes(result);\n  const limit = readerLimit(options);\n  const ranked = [...owners.values()].filter(m => m.path.length <= MAX_PATH);\n  for (const owner of ranked) owner.score = score(owner);\n  ranked.sort((a, b) => b.score - a.score);\n  for (const owner of ranked.slice(0, MAX_MODULES)) {\n    const module = summarize(owner);\n    const task = result.tasks.length < limit && module.focus.length\n      ? { module: module.path, paths: module.focus, readOnly: true, recursive: false } : null;\n    remaining -= bytes(module) + 1 + (task ? bytes(task) + 1 : 0);\n    if (remaining < 0) break;\n    result.modules.push(module);\n    coverage.omittedModules--;\n    if (task) result.tasks.push(task);\n  }\n  result.parallelism = result.tasks.length;\n  return result;\n}\n",
+    "091f3e6409fbcfe21f2f5ed4b24399f3754fd2efb98ae257601e5c845ae6b6d6": "import { posix as path } from 'node:path';\n\n// Extract static clues only. Identifiers are transient lookup keys, never report fields.\nconst MAX_REFS = 64;\nconst stem = file => file.slice(0, -path.extname(file).length);\nconst fields = value => value && typeof value === 'object' ? Object.keys(value) : [];\n\nfunction manifestInfo(file, text) {\n  const name = path.basename(file).toLowerCase();\n  const dependencies = new Set();\n  const entries = [];\n  let alias;\n  if (name === 'package.json' || name === 'composer.json') {\n    let data;\n    try { data = JSON.parse(text); } catch { return {}; }\n    if (!data || typeof data !== 'object') return {};\n    alias = data.name;\n    for (const group of ['dependencies', 'devDependencies', 'peerDependencies', 'optionalDependencies', 'require', 'require-dev']) {\n      for (const key of fields(data[group])) dependencies.add(key);\n    }\n    const root = data.exports?.['.'] ?? data.exports;\n    entries.push(data.main, data.module, data.bin, ...fields(data.bin).map(k => data.bin[k]),\n      root, root?.import, root?.require, root?.default);\n  } else if (name.endsWith('.toml') || name === 'pipfile') {\n    let section = '';\n    let list = false;\n    for (const line of text.split('\\n')) {\n      if (list || /^\\s*dependencies\\s*=\\s*\\[/.test(line)) {\n        list = true;\n        for (const token of line.matchAll(/\"([^\"]*)\"|'([^']*)'|#|\\]/g)) {\n          if (token[0] === '#') break;\n          if (token[0] === ']') { list = false; break; }\n          const name = /^[\\w.-]+/.exec(token[1] ?? token[2])?.[0];\n          if (name) dependencies.add(name);\n        }\n        continue;\n      }\n      const header = /^\\s*\\[([^\\]]+)\\]/.exec(line);\n      if (header) section = header[1];\n      const key = /^\\s*[\"']?([\\w.-]+)[\"']?\\s*=/.exec(line)?.[1];\n      if (!key) continue;\n      if (/^(?:package|project)$/.test(section) && key === 'name') alias = /[\"']([^\"']+)[\"']/.exec(line)?.[1];\n      if (/(?:^|[.-])(?:dependencies|packages)$/.test(section)) dependencies.add(key);\n    }\n  } else if (name === 'go.mod') {\n    alias = /^[ \\t]*module[ \\t]+(\\S+)/m.exec(text)?.[1];\n    let block = false;\n    for (const line of text.split('\\n')) {\n      if (/^\\s*require\\s+\\(/.test(line)) block = true;\n      if (/^\\s*\\)/.test(line)) block = false;\n      const key = (block ? /^\\s*(\\S+)\\s+v\\d/ : /^\\s*require\\s+(\\S+)\\s+v\\d/).exec(line)?.[1];\n      if (key) dependencies.add(key);\n    }\n  } else if (name.startsWith('requirements')) {\n    for (const line of text.split('\\n')) {\n      const key = /^\\s*([\\w][\\w.-]*)/.exec(line)?.[1];\n      if (key) dependencies.add(key);\n    }\n  } else {\n    const count = text.match(/<(?:dependency|PackageReference)\\b|^[ \\t]*(?:implementation|testImplementation|api|gem)[ \\t]*[( '\"]/gm)?.length;\n    return { count };\n  }\n  return { alias, entries, count: dependencies.size, refs: [...dependencies].slice(0, MAX_REFS) };\n}\n\nfunction imports(file, text) {\n  const refs = new Set();\n  const python = /\\.py[iw]?$/i.test(file);\n  const rust = file.endsWith('.rs');\n  const go = file.endsWith('.go');\n  let block = false;\n  for (const raw of text.split('\\n')) {\n    if (refs.size >= MAX_REFS) break;\n    const line = raw.trim();\n    if (!line || line.startsWith('//')) continue;\n    if (python) {\n      const match = /^(?:from|import)\\s+([\\w.]+)(?:\\s+import\\s+(\\w+))?/.exec(line);\n      if (!match) continue;\n      const dots = match[1].match(/^\\.+/)?.[0].length ?? 0;\n      const base = (dots ? './' + '../'.repeat(dots - 1) : '') + match[1].slice(dots).replaceAll('.', '/');\n      if (match[2]) refs.add(base + '/' + match[2]);\n      refs.add(base);\n    } else if (rust) {\n      const mod = /\\bmod\\s+(\\w+)\\s*;/.exec(line)?.[1];\n      if (mod) refs.add('./' + mod);\n      const use = /\\buse\\s+([\\w:]+)/.exec(line)?.[1];\n      if (use) refs.add(use.replace(/^crate::/, 'src::').replaceAll('::', '/'));\n    } else if (go) {\n      if (/^import\\s*\\(/.test(line)) block = true;\n      if (line.startsWith(')')) block = false;\n      const spec = (block || line.startsWith('import ')) && /\"([^\"]+)\"/.exec(line)?.[1];\n      if (spec) refs.add(spec);\n    } else {\n      const dotted = /^import\\s+([\\w.]+);?$/.exec(line)?.[1];\n      if (dotted) refs.add(dotted.replaceAll('.', '/'));\n      for (const match of line.matchAll(/(?:\\b(?:from|import|require)\\s*(?:\\(\\s*)?|#include\\s*)[\"']([^'\"\\s]{1,512})[\"']/g)) {\n        refs.add(match[1]);\n        if (refs.size >= MAX_REFS) break;\n      }\n    }\n  }\n  return refs;\n}\n\nexport function analyze(record, text) {\n  if (record.manifest) {\n    const { alias, entries, count, refs } = manifestInfo(record.path, text);\n    if (typeof alias === 'string' && alias.length <= 512 && /^[\\w@.-]+(?:\\/[\\w.-]+)*$/.test(alias)) record.alias = alias;\n    record.entries = entries?.filter(p => typeof p === 'string' && p.length <= 512).slice(0, MAX_REFS);\n    record.owner.dependencyCount += count ?? 0;\n    record.refs = refs;\n  } else {\n    record.complexity = text.match(/\\b(?:if|elif|for|while|case|catch|except|match)\\b|&&|\\|\\|/g)?.length ?? 0;\n    record.refs = imports(record.path, text);\n  }\n}\n\n// Ambiguous aliases and basenames provide no evidence of a link.\nfunction unique(index, key, value) {\n  index.set(key, index.has(key) && index.get(key) !== value ? null : value);\n}\n\nconst javascript = /\\.[cm]?[jt]sx?$/i;\n\nfunction testKey(record) {\n  const family = javascript.test(record.path) ? '.js' : path.extname(record.path);\n  let name = path.basename(stem(record.path));\n  if (record.isTest) name = name.replace(/^test[_-]/i, '').replace(/[._-](?:tests?|spec)$/i, '').replace(/(?:Tests?|Spec)$/, '');\n  return name.toLowerCase() + family;\n}\n\nfunction workspace(ref, aliases) {\n  if (ref.startsWith('.')) return;\n  for (let end = ref.length; end > 0; end = ref.lastIndexOf('/', end - 1)) {\n    const key = ref.slice(0, end);\n    if (aliases.has(key)) return { peer: aliases.get(key), subpath: ref.slice(end + 1) };\n  }\n}\n\nexport function link(records, sampleSize, maxPath) {\n  const aliases = new Map(), stems = new Map(), names = new Map();\n  const mirrored = new Map(), goPackages = new Map();\n  for (const r of records.values()) {\n    if (r.alias) unique(aliases, r.alias, r.owner);\n    if (!r.code || r.isTest) continue;\n    unique(stems, stem(r.path), r);\n    const key = testKey(r);\n    unique(names, path.join(r.owner.path, key), r);\n    if (/^(src|lib)\\//.test(r.path)) unique(mirrored, path.join(path.dirname(r.path).slice(4), key), r);\n    if (r.path.endsWith('.go')) unique(goPackages, path.dirname(r.path), r);\n    if (r.entry) r.owner.entry ??= r;\n  }\n  function lookup(p) {\n    return records.get(p) ?? stems.get(p) ?? stems.get(p + '/index') ?? stems.get(p + '/__init__')\n      ?? stems.get(p + '/mod') ?? (/\\.[cm]?js$/.test(p) ? stems.get(stem(p)) : undefined);\n  }\n  function resolve(r, ref, peer, subpath) {\n    if (ref.startsWith('.')) return lookup(path.join(path.dirname(r.path), ref));\n    if (peer) {\n      if (!subpath) return peer.entry;\n      const file = path.join(peer.path, subpath);\n      const target = lookup(file) ?? goPackages.get(file);\n      return target?.owner === peer ? target : undefined;\n    }\n    if (javascript.test(r.path)) return;\n    return lookup(path.join(r.owner.path, ref)) ?? lookup(path.join(r.owner.path, 'src', ref))\n      ?? lookup(path.join(r.owner.path, 'src/main/java', ref));\n  }\n  for (const r of records.values()) {\n    for (const entry of r.entries ?? []) {\n      const target = lookup(path.join(r.owner.path, entry));\n      if (target?.owner !== r.owner || !target.code || target.isTest) continue;\n      target.entry = true;\n      r.owner.entry = target;\n    }\n  }\n  for (const r of records.values()) {\n    const targets = new Set();\n    for (const ref of r.refs ?? []) {\n      if (!ref || ref.length > 512) continue;\n      const { peer, subpath } = workspace(ref, aliases) ?? {};\n      if (peer && peer !== r.owner) r.owner.dependencies.add(peer.path);\n      if (r.manifest || peer === null) continue;\n      const target = resolve(r, ref, peer, subpath);\n      if (target && target !== r && target.code && !target.isTest) targets.add(target);\n    }\n    if (r.code && r.isTest && !targets.size) {\n      const key = testKey(r);\n      let match = names.get(path.join(r.owner.path, key));\n      if (/^(?:tests?|specs?|__tests__)\\//.test(r.path)) {\n        match ??= mirrored.get(path.join(path.dirname(r.path.replace(/^[^/]+\\//, '')), key));\n      }\n      if (match) targets.add(match);\n    }\n    for (const target of targets) {\n      const owner = target.owner;\n      if (owner !== r.owner) r.owner.dependencies.add(owner.path);\n      if (!r.isTest) {\n        target.callers++;\n        continue;\n      }\n      target.linked = true;\n      if (owner.testLinks.length < sampleSize && target.path.length <= maxPath && r.path.length <= maxPath) {\n        owner.testLinks.push({ source: target.path, test: r.path });\n      }\n    }\n  }\n}\n",
+    "35c4a7d3a022129f08ec433ac021ea10af5c84ad8825289917a919af4af13046": "import { posix as path } from 'node:path';\n\n// Extract static clues only. Identifiers are transient lookup keys, never report fields.\nconst MAX_REFS = 64;\nconst stem = file => file.slice(0, -path.extname(file).length);\nconst fields = value => value && typeof value === 'object' ? Object.keys(value) : [];\n\nfunction manifestInfo(file, text) {\n  const name = path.basename(file).toLowerCase();\n  const dependencies = new Set();\n  const entries = [];\n  let alias;\n  if (name === 'package.json' || name === 'composer.json') {\n    let data;\n    try { data = JSON.parse(text); } catch { return {}; }\n    if (!data || typeof data !== 'object') return {};\n    alias = data.name;\n    for (const group of ['dependencies', 'devDependencies', 'peerDependencies', 'optionalDependencies', 'require', 'require-dev']) {\n      for (const key of fields(data[group])) dependencies.add(key);\n    }\n    const root = data.exports?.['.'] ?? data.exports;\n    entries.push(data.main, data.module, data.bin, ...fields(data.bin).map(k => data.bin[k]),\n      root, root?.import, root?.require, root?.default);\n  } else if (name.endsWith('.toml') || name === 'pipfile') {\n    let section = '';\n    let list = false;\n    for (const line of text.split('\\n')) {\n      if (list || /^\\s*dependencies\\s*=\\s*\\[/.test(line)) {\n        list = true;\n        for (const token of line.matchAll(/\"([^\"]*)\"|'([^']*)'|#|\\]/g)) {\n          if (token[0] === '#') break;\n          if (token[0] === ']') { list = false; break; }\n          const name = /^[\\w.-]+/.exec(token[1] ?? token[2])?.[0];\n          if (name) dependencies.add(name);\n        }\n        continue;\n      }\n      const header = /^\\s*\\[([^\\]]+)\\]/.exec(line);\n      if (header) section = header[1];\n      const key = /^\\s*[\"']?([\\w.-]+)[\"']?\\s*=/.exec(line)?.[1];\n      if (!key) continue;\n      if (/^(?:package|project)$/.test(section) && key === 'name') alias = /[\"']([^\"']+)[\"']/.exec(line)?.[1];\n      if (/(?:^|[.-])(?:dependencies|packages)$/.test(section)) dependencies.add(key);\n    }\n  } else if (name === 'go.mod') {\n    alias = /^[ \\t]*module[ \\t]+(\\S+)/m.exec(text)?.[1];\n    let block = false;\n    for (const line of text.split('\\n')) {\n      if (/^\\s*require\\s+\\(/.test(line)) block = true;\n      if (/^\\s*\\)/.test(line)) block = false;\n      const key = (block ? /^\\s*(\\S+)\\s+v\\d/ : /^\\s*require\\s+(\\S+)\\s+v\\d/).exec(line)?.[1];\n      if (key) dependencies.add(key);\n    }\n  } else if (name.startsWith('requirements')) {\n    for (const line of text.split('\\n')) {\n      const key = /^\\s*([\\w][\\w.-]*)/.exec(line)?.[1];\n      if (key) dependencies.add(key);\n    }\n  } else {\n    const count = text.match(/<(?:dependency|PackageReference)\\b|^[ \\t]*(?:implementation|testImplementation|api|gem)[ \\t]*[( '\"]/gm)?.length;\n    return { count };\n  }\n  return { alias, entries, count: dependencies.size, refs: [...dependencies].slice(0, MAX_REFS) };\n}\n\nfunction imports(file, text) {\n  const refs = new Set();\n  const python = /\\.py[iw]?$/i.test(file);\n  const rust = file.endsWith('.rs');\n  const go = file.endsWith('.go');\n  let block = false;\n  for (const raw of text.split('\\n')) {\n    if (refs.size >= MAX_REFS) break;\n    const line = raw.trim();\n    if (!line || line.startsWith('//')) continue;\n    if (python) {\n      const match = /^(?:from|import)\\s+([\\w.]+)(?:\\s+import\\s+(\\w+))?/.exec(line);\n      if (!match) continue;\n      const dots = match[1].match(/^\\.+/)?.[0].length ?? 0;\n      const base = (dots ? './' + '../'.repeat(dots - 1) : '') + match[1].slice(dots).replaceAll('.', '/');\n      if (match[2]) refs.add(base + '/' + match[2]);\n      refs.add(base);\n    } else if (rust) {\n      const mod = /\\bmod\\s+(\\w+)\\s*;/.exec(line)?.[1];\n      if (mod) refs.add('./' + mod);\n      const use = /\\buse\\s+([\\w:]+)/.exec(line)?.[1];\n      if (use) refs.add(use.replace(/^crate::/, 'src::').replaceAll('::', '/'));\n    } else if (go) {\n      if (/^import\\s*\\(/.test(line)) block = true;\n      if (line.startsWith(')')) block = false;\n      const spec = (block || line.startsWith('import ')) && /\"([^\"]+)\"/.exec(line)?.[1];\n      if (spec) refs.add(spec);\n    } else {\n      const dotted = /^import\\s+([\\w.]+);?$/.exec(line)?.[1];\n      if (dotted) refs.add(dotted.replaceAll('.', '/'));\n      for (const match of line.matchAll(/(?:\\b(?:from|import|require)\\s*(?:\\(\\s*)?|#include\\s*)[\"']([^'\"\\s]{1,512})[\"']/g)) {\n        refs.add(match[1]);\n        if (refs.size >= MAX_REFS) break;\n      }\n    }\n  }\n  return refs;\n}\n\nexport function analyze(record, text) {\n  if (record.manifest) {\n    const { alias, entries, count, refs } = manifestInfo(record.path, text);\n    if (typeof alias === 'string' && alias.length <= 512 && /^[\\w@.-]+(?:\\/[\\w.-]+)*$/.test(alias)) record.alias = alias;\n    record.entries = entries?.filter(p => typeof p === 'string' && p.length <= 512).slice(0, MAX_REFS);\n    record.owner.dependencyCount += count ?? 0;\n    record.refs = refs;\n  } else {\n    record.complexity = text.match(/\\b(?:if|elif|for|while|case|catch|except|match)\\b|&&|\\|\\|/g)?.length ?? 0;\n    record.refs = imports(record.path, text);\n  }\n}\n\n// Ambiguous aliases and basenames provide no evidence of a link.\nfunction unique(index, key, value) {\n  index.set(key, index.has(key) && index.get(key) !== value ? null : value);\n}\n\nconst javascript = /\\.[cm]?[jt]sx?$/i;\n\nfunction testKey(record) {\n  const family = javascript.test(record.path) ? '.js' : path.extname(record.path);\n  let name = path.basename(stem(record.path));\n  if (record.isTest) name = name.replace(/^test[_-]/i, '').replace(/[._-](?:tests?|spec)$/i, '').replace(/(?:Tests?|Spec)$/, '');\n  return name + family;\n}\n\nfunction workspace(ref, aliases) {\n  if (ref.startsWith('.')) return;\n  for (let end = ref.length; end > 0; end = ref.lastIndexOf('/', end - 1)) {\n    const key = ref.slice(0, end);\n    if (aliases.has(key)) return { peer: aliases.get(key), subpath: ref.slice(end + 1) };\n  }\n}\n\nexport function link(records, sampleSize, maxPath) {\n  const aliases = new Map(), stems = new Map(), names = new Map();\n  const mirrored = new Map(), goPackages = new Map();\n  const packages = new Set();\n  for (const r of records.values()) {\n    if (r.manifest) packages.add(r.owner);\n    if (r.alias) unique(aliases, r.alias, r.owner);\n    if (!r.code || r.isTest) continue;\n    unique(stems, stem(r.path), r);\n    const key = testKey(r);\n    unique(names, path.join(r.owner.path, key), r);\n    if (/^(src|lib)\\//.test(r.path)) unique(mirrored, path.join(path.dirname(r.path).slice(4), key), r);\n    if (r.path.endsWith('.go')) unique(goPackages, path.dirname(r.path), r);\n    if (r.entry) r.owner.entry ??= r;\n  }\n  function lookup(p) {\n    return records.get(p) ?? stems.get(p) ?? stems.get(p + '/index') ?? stems.get(p + '/__init__')\n      ?? stems.get(p + '/mod') ?? (/\\.[cm]?js$/.test(p) ? stems.get(stem(p)) : undefined);\n  }\n  function resolve(r, ref, peer, subpath) {\n    if (ref.startsWith('.')) return lookup(path.join(path.dirname(r.path), ref));\n    if (peer) {\n      if (!subpath) return peer.entry;\n      const file = path.join(peer.path, subpath);\n      const target = lookup(file) ?? goPackages.get(file);\n      return target?.owner === peer ? target : undefined;\n    }\n    if (javascript.test(r.path)) return;\n    return lookup(path.join(r.owner.path, ref)) ?? lookup(path.join(r.owner.path, 'src', ref))\n      ?? lookup(path.join(r.owner.path, 'src/main/java', ref));\n  }\n  for (const r of records.values()) {\n    for (const entry of r.entries ?? []) {\n      const target = lookup(path.join(r.owner.path, entry));\n      if (target?.owner !== r.owner || !target.code || target.isTest) continue;\n      target.entry = true;\n      r.owner.entry = target;\n    }\n  }\n  for (const r of records.values()) {\n    const targets = new Set();\n    for (const ref of r.refs ?? []) {\n      if (!ref || ref.length > 512) continue;\n      const { peer, subpath } = workspace(ref, aliases) ?? {};\n      if (peer && peer !== r.owner) r.owner.dependencies.add(peer.path);\n      if (r.manifest || peer === null) continue;\n      const target = resolve(r, ref, peer, subpath);\n      if (target && target !== r && target.code && !target.isTest) targets.add(target);\n    }\n    if (r.code && r.isTest && targets.size === 0) {\n      const key = testKey(r);\n      let match = names.get(path.join(r.owner.path, key));\n      // Mirrored source and test directories can have separate inferred owners.\n      if (match === undefined && !packages.has(r.owner) && /^(?:tests?|specs?|__tests__)\\//.test(r.path)) {\n        const mirror = mirrored.get(path.join(path.dirname(r.path.replace(/^[^/]+\\//, '')), key));\n        if (mirror && !packages.has(mirror.owner)) match = mirror;\n      }\n      if (match) targets.add(match);\n    }\n    for (const target of targets) {\n      const owner = target.owner;\n      if (owner !== r.owner) r.owner.dependencies.add(owner.path);\n      if (!r.isTest) {\n        target.callers++;\n        continue;\n      }\n      target.linked = true;\n      if (owner.testLinks.length < sampleSize && target.path.length <= maxPath && r.path.length <= maxPath) {\n        owner.testLinks.push({ source: target.path, test: r.path });\n      }\n    }\n  }\n}\n",
+    "2429d3beca3480a0a79c0fc727f8027515eecbb2f668ee17e0b643427001f72d": "import { posix as path } from 'node:path';\n\n// Extract static clues only. Identifiers are transient lookup keys, never report fields.\nconst MAX_REFS = 64;\nconst stem = file => file.slice(0, -path.extname(file).length);\nconst fields = value => value && typeof value === 'object' ? Object.keys(value) : [];\n\nfunction manifestInfo(file, text) {\n  const name = path.basename(file).toLowerCase();\n  const dependencies = new Set();\n  const entries = [];\n  let alias;\n  if (name === 'package.json' || name === 'composer.json') {\n    let data;\n    try { data = JSON.parse(text); } catch { return {}; }\n    if (!data || typeof data !== 'object') return {};\n    alias = data.name;\n    for (const group of ['dependencies', 'devDependencies', 'optionalDependencies', 'require', 'require-dev']) {\n      for (const key of fields(data[group])) dependencies.add(key);\n    }\n    const root = data.exports?.['.'] ?? data.exports;\n    entries.push(data.main, data.module, data.bin, ...fields(data.bin).map(k => data.bin[k]),\n      root, root?.import, root?.require, root?.default);\n  } else if (name.endsWith('.toml') || name === 'pipfile') {\n    let section = '';\n    let list = false;\n    for (const line of text.split('\\n')) {\n      if (list || /^\\s*dependencies\\s*=\\s*\\[/.test(line)) {\n        list = true;\n        for (const token of line.matchAll(/\"([^\"]*)\"|'([^']*)'|#|\\]/g)) {\n          if (token[0] === '#') break;\n          if (token[0] === ']') { list = false; break; }\n          const name = /^[\\w.-]+/.exec(token[1] ?? token[2])?.[0];\n          if (name) dependencies.add(name);\n        }\n        continue;\n      }\n      const header = /^\\s*\\[([^\\]]+)\\]/.exec(line);\n      if (header) section = header[1];\n      const key = /^\\s*[\"']?([\\w.-]+)[\"']?\\s*=/.exec(line)?.[1];\n      if (!key) continue;\n      if (/^(?:package|project)$/.test(section) && key === 'name') alias = /[\"']([^\"']+)[\"']/.exec(line)?.[1];\n      if (/(?:^|[.-])(?:dependencies|packages)$/.test(section)) dependencies.add(key);\n    }\n  } else if (name === 'go.mod') {\n    alias = /^[ \\t]*module[ \\t]+(\\S+)/m.exec(text)?.[1];\n    let block = false;\n    for (const line of text.split('\\n')) {\n      if (/^\\s*require\\s+\\(/.test(line)) block = true;\n      if (/^\\s*\\)/.test(line)) block = false;\n      const key = (block ? /^\\s*(\\S+)\\s+v\\d/ : /^\\s*require\\s+(\\S+)\\s+v\\d/).exec(line)?.[1];\n      if (key) dependencies.add(key);\n    }\n  } else if (name.startsWith('requirements')) {\n    for (const line of text.split('\\n')) {\n      const key = /^\\s*([\\w][\\w.-]*)/.exec(line)?.[1];\n      if (key) dependencies.add(key);\n    }\n  } else {\n    const count = text.match(/<(?:dependency|PackageReference)\\b|^[ \\t]*(?:implementation|testImplementation|api|gem)[ \\t]*[( '\"]/gm)?.length;\n    return { count };\n  }\n  return { alias, entries, count: dependencies.size, refs: [...dependencies].slice(0, MAX_REFS) };\n}\n\nfunction imports(file, text) {\n  const refs = new Set();\n  const python = /\\.py[iw]?$/i.test(file);\n  const rust = file.endsWith('.rs');\n  const go = file.endsWith('.go');\n  let block = false;\n  for (const raw of text.split('\\n')) {\n    if (refs.size >= MAX_REFS) break;\n    const line = raw.trim();\n    if (!line || line.startsWith('//')) continue;\n    if (python) {\n      const match = /^(?:from|import)\\s+([\\w.]+)(?:\\s+import\\s+(\\w+))?/.exec(line);\n      if (!match) continue;\n      const dots = match[1].match(/^\\.+/)?.[0].length ?? 0;\n      const base = (dots ? './' + '../'.repeat(dots - 1) : '') + match[1].slice(dots).replaceAll('.', '/');\n      if (match[2]) refs.add(base + '/' + match[2]);\n      refs.add(base);\n    } else if (rust) {\n      const mod = /\\bmod\\s+(\\w+)\\s*;/.exec(line)?.[1];\n      if (mod) refs.add('./' + mod);\n      const use = /\\buse\\s+([\\w:]+)/.exec(line)?.[1];\n      if (use) refs.add(use.replace(/^crate::/, 'src::').replaceAll('::', '/'));\n    } else if (go) {\n      if (/^import\\s*\\(/.test(line)) block = true;\n      if (line.startsWith(')')) block = false;\n      const spec = (block || line.startsWith('import ')) && /\"([^\"]+)\"/.exec(line)?.[1];\n      if (spec) refs.add(spec);\n    } else {\n      const dotted = /^import\\s+([\\w.]+);?$/.exec(line)?.[1];\n      if (dotted) refs.add(dotted.replaceAll('.', '/'));\n      for (const match of line.matchAll(/(?:\\b(?:from|import|require)\\s*(?:\\(\\s*)?|#include\\s*)([\"'])([^'\"]{1,512})\\1/g)) {\n        refs.add(match[2]);\n        if (refs.size >= MAX_REFS) break;\n      }\n    }\n  }\n  return refs;\n}\n\nexport function analyze(record, text) {\n  if (record.manifest) {\n    const { alias, entries, count, refs } = manifestInfo(record.path, text);\n    if (typeof alias === 'string' && alias.length <= 512 && /^[\\w@.-]+(?:\\/[\\w.-]+)*$/.test(alias)) record.alias = alias;\n    record.entries = entries?.filter(p => typeof p === 'string' && p.length <= 512).slice(0, MAX_REFS);\n    record.owner.dependencyCount += count ?? 0;\n    record.refs = refs;\n  } else {\n    record.complexity = text.match(/\\b(?:if|elif|for|while|case|catch|except|match)\\b|&&|\\|\\|/g)?.length ?? 0;\n    record.refs = imports(record.path, text);\n  }\n}\n\n// Ambiguous aliases and basenames provide no evidence of a link.\nfunction unique(index, key, value) {\n  index.set(key, index.has(key) && index.get(key) !== value ? null : value);\n}\n\nconst javascript = /\\.[cm]?[jt]sx?$/i;\n\nfunction testKey(record) {\n  const family = javascript.test(record.path) ? '.js' : path.extname(record.path);\n  let name = path.basename(stem(record.path));\n  if (record.isTest) name = name.replace(/^test[_-]/i, '').replace(/[._-](?:tests?|spec)$/i, '').replace(/(?:Tests?|Spec)$/, '');\n  return name.toLowerCase() + family;\n}\n\nfunction workspace(ref, aliases) {\n  if (ref.startsWith('.')) return;\n  for (let end = ref.length; end > 0; end = ref.lastIndexOf('/', end - 1)) {\n    const key = ref.slice(0, end);\n    if (aliases.has(key)) return { peer: aliases.get(key), subpath: ref.slice(end + 1) };\n  }\n}\n\nexport function link(records, sampleSize, maxPath) {\n  const aliases = new Map(), stems = new Map(), names = new Map();\n  const mirrored = new Map(), goPackages = new Map();\n  for (const r of records.values()) {\n    if (r.alias) unique(aliases, r.alias, r.owner);\n    if (!r.code || r.isTest) continue;\n    unique(stems, stem(r.path), r);\n    const key = testKey(r);\n    unique(names, path.join(r.owner.path, key), r);\n    if (/^(src|lib)\\//.test(r.path)) unique(mirrored, path.join(path.dirname(r.path).slice(4), key), r);\n    if (r.path.endsWith('.go')) unique(goPackages, path.dirname(r.path), r);\n    if (r.entry) r.owner.entry ??= r;\n  }\n  function lookup(p) {\n    return records.get(p) ?? stems.get(p) ?? stems.get(p + '/index') ?? stems.get(p + '/__init__')\n      ?? stems.get(p + '/mod') ?? (/\\.[cm]?js$/.test(p) ? stems.get(stem(p)) : undefined);\n  }\n  function resolve(r, ref, peer, subpath) {\n    if (ref.startsWith('.')) return lookup(path.join(path.dirname(r.path), ref));\n    if (peer) {\n      if (!subpath) return peer.entry;\n      const file = path.join(peer.path, subpath);\n      const target = lookup(file) ?? goPackages.get(file);\n      return target?.owner === peer ? target : undefined;\n    }\n    if (javascript.test(r.path)) return;\n    const local = lookup(path.join(r.owner.path, ref)) ?? lookup(path.join(r.owner.path, 'src', ref))\n      ?? lookup(path.join(r.owner.path, 'src/main/java', ref));\n    if (local || !/\\.py[iw]?$/i.test(r.path)) return local;\n    const absolute = lookup(ref);\n    if (absolute && /\\.py[iw]?$/i.test(absolute.path)) return absolute;\n  }\n  for (const r of records.values()) {\n    for (const entry of r.entries ?? []) {\n      const target = lookup(path.join(r.owner.path, entry));\n      if (target?.owner !== r.owner || !target.code || target.isTest) continue;\n      target.entry = true;\n      r.owner.entry = target;\n    }\n  }\n  for (const r of records.values()) {\n    const targets = new Set();\n    for (const ref of r.refs ?? []) {\n      if (!ref || ref.length > 512) continue;\n      const { peer, subpath } = workspace(ref, aliases) ?? {};\n      if (peer && peer !== r.owner) r.owner.dependencies.add(peer.path);\n      if (r.manifest || peer === null) continue;\n      const target = resolve(r, ref, peer, subpath);\n      if (target && target !== r && target.code && !target.isTest) targets.add(target);\n    }\n    if (r.code && r.isTest && targets.size) {\n      const key = testKey(r);\n      let match = names.get(path.join(r.owner.path, key));\n      if (/^(?:tests?|specs?|__tests__)\\//.test(r.path)) {\n        match ??= mirrored.get(path.join(path.dirname(r.path.replace(/^[^/]+\\//, '')), key));\n      }\n      if (match) targets.add(match);\n    }\n    for (const target of targets) {\n      const owner = target.owner;\n      if (owner !== r.owner) r.owner.dependencies.add(owner.path);\n      if (!r.isTest) {\n        target.callers += r.refs.size;\n        continue;\n      }\n      target.linked = true;\n      if (owner.testLinks.length < sampleSize && target.path.length <= maxPath && r.path.length <= maxPath) {\n        owner.testLinks.push({ source: target.path, test: r.path });\n      }\n    }\n  }\n}\n",
+    "d62b2d416ccd2ae183ebf31fc7c2a8cd98fbd95f988ad065bf0ca13eb2c1f0fe": "diff --git a/inventory.mjs b/inventory.mjs\nindex a0709b2..c3221a5 100644\n--- a/inventory.mjs\n+++ b/inventory.mjs\n@@ -28,8 +28,8 @@ function ownerOf(file, roots) {\n \n function inScope(file, scope) {\n   if (!scope.size || scope.has('.')) return true;\n-  for (let p = file; p !== '.'; p = path.dirname(p)) {\n-    if ([...scope].some(prefix => p.startsWith(prefix))) return true;\n+  for (const prefix of scope) {\n+    if (file === prefix || file.startsWith(prefix + '/')) return true;\n   }\n   return false;\n }\n",
+    "de39e0b72df014863d54d45eff512a663fd1c1aa0cecad98d7ffc86057a74d1d": "diff --git a/inventory.mjs b/inventory.mjs\nindex a0709b2..ea143b6 100644\n--- a/inventory.mjs\n+++ b/inventory.mjs\n@@ -102,7 +102,7 @@ function scan(records, read) {\n     if (typeof text !== 'string') continue;\n     remaining -= Math.min(text.length, MAX_FILE);\n     if (remaining < 0 || text.length > MAX_FILE || text.includes('\\0')) continue;\n-    if (r.status !== 'reviewed') r.status = 'scanned';\n+    if (r.status !== 'deep') r.status = 'scanned';\n     analyze(r, text);\n   }\n }\n",
+    "1fb7de43fd71adac0551a3e25026a593bcb5fdc5af2608f297fb17e3f845542e": "diff --git a/links.mjs b/links.mjs\nindex 79c537c..c9510e2 100644\n--- a/links.mjs\n+++ b/links.mjs\n@@ -15,7 +15,7 @@ function manifestInfo(file, text) {\n     try { data = JSON.parse(text); } catch { return {}; }\n     if (!data || typeof data !== 'object') return {};\n     alias = data.name;\n-    for (const group of ['dependencies', 'devDependencies', 'optionalDependencies', 'require', 'require-dev']) {\n+    for (const group of ['dependencies', 'devDependencies', 'peerDependencies', 'optionalDependencies', 'require', 'require-dev']) {\n       for (const key of fields(data[group])) dependencies.add(key);\n     }\n     const root = data.exports?.['.'] ?? data.exports;\n",
+    "3e1c6fa8e3f2d1cd15c3cee2559175bb774c85cc47b75e47d59d8e9c2f979102": "diff --git a/links.mjs b/links.mjs\nindex 79c537c..6a7b70a 100644\n--- a/links.mjs\n+++ b/links.mjs\n@@ -126,7 +126,7 @@ function testKey(record) {\n   const family = javascript.test(record.path) ? '.js' : path.extname(record.path);\n   let name = path.basename(stem(record.path));\n   if (record.isTest) name = name.replace(/^test[_-]/i, '').replace(/[._-](?:tests?|spec)$/i, '').replace(/(?:Tests?|Spec)$/, '');\n-  return name.toLowerCase() + family;\n+  return name + family;\n }\n \n function workspace(ref, aliases) {\n@@ -184,11 +184,13 @@ export function link(records, sampleSize, maxPath) {\n       const target = resolve(r, ref, peer, subpath);\n       if (target && target !== r && target.code && !target.isTest) targets.add(target);\n     }\n-    if (r.code && r.isTest && targets.size) {\n+    if (r.code && r.isTest && !targets.size) {\n       const key = testKey(r);\n       let match = names.get(path.join(r.owner.path, key));\n-      if (/^(?:tests?|specs?|__tests__)\\//.test(r.path)) {\n-        match ??= mirrored.get(path.join(path.dirname(r.path.replace(/^[^/]+\\//, '')), key));\n+      if (match === undefined && !r.owner.records.some(file => file.manifest) &&\n+          /^(?:tests?|specs?|__tests__)\\//.test(r.path)) {\n+        const candidate = mirrored.get(path.join(path.dirname(r.path.replace(/^[^/]+\\//, '')), key));\n+        if (candidate && !candidate.owner.records.some(file => file.manifest)) match = candidate;\n       }\n       if (match) targets.add(match);\n     }\n",
+    "0ce998cb0e8fc6d3095a62befb9b0dbb24b7d2f82824066856d09e0b75d1f2a6": "diff --git a/links.mjs b/links.mjs\nindex 79c537c..5658170 100644\n--- a/links.mjs\n+++ b/links.mjs\n@@ -196,7 +196,7 @@ export function link(records, sampleSize, maxPath) {\n       const owner = target.owner;\n       if (owner !== r.owner) r.owner.dependencies.add(owner.path);\n       if (!r.isTest) {\n-        target.callers += r.refs.size;\n+        target.callers++;\n         continue;\n       }\n       target.linked = true;\n",
+    "ad81759376bba5fae10810aa3142fcbd2b7da326400d39bf5cdc811c353d5312": "diff --git a/links.mjs b/links.mjs\nindex 79c537c..f15a462 100644\n--- a/links.mjs\n+++ b/links.mjs\n@@ -9,6 +9,7 @@ function manifestInfo(file, text) {\n   const name = path.basename(file).toLowerCase();\n   const dependencies = new Set();\n   const entries = [];\n+  const subpathEntries = [];\n   let alias;\n   if (name === 'package.json' || name === 'composer.json') {\n     let data;\n@@ -19,6 +20,12 @@ function manifestInfo(file, text) {\n       for (const key of fields(data[group])) dependencies.add(key);\n     }\n     const root = data.exports?.['.'] ?? data.exports;\n+    const pending = fields(data.exports).filter(key => key.startsWith('./')).map(key => data.exports[key]);\n+    while (pending.length) {\n+      const value = pending.pop();\n+      if (typeof value === 'string') subpathEntries.push(value);\n+      else if (value && typeof value === 'object') pending.push(...Object.values(value));\n+    }\n     entries.push(data.main, data.module, data.bin, ...fields(data.bin).map(k => data.bin[k]),\n       root, root?.import, root?.require, root?.default);\n   } else if (name.endsWith('.toml') || name === 'pipfile') {\n@@ -60,7 +67,7 @@ function manifestInfo(file, text) {\n     const count = text.match(/<(?:dependency|PackageReference)\\b|^[ \\t]*(?:implementation|testImplementation|api|gem)[ \\t]*[( '\"]/gm)?.length;\n     return { count };\n   }\n-  return { alias, entries, count: dependencies.size, refs: [...dependencies].slice(0, MAX_REFS) };\n+  return { alias, entries, subpathEntries, count: dependencies.size, refs: [...dependencies].slice(0, MAX_REFS) };\n }\n \n function imports(file, text) {\n@@ -104,9 +111,10 @@ function imports(file, text) {\n \n export function analyze(record, text) {\n   if (record.manifest) {\n-    const { alias, entries, count, refs } = manifestInfo(record.path, text);\n+    const { alias, entries, subpathEntries, count, refs } = manifestInfo(record.path, text);\n     if (typeof alias === 'string' && alias.length <= 512 && /^[\\w@.-]+(?:\\/[\\w.-]+)*$/.test(alias)) record.alias = alias;\n     record.entries = entries?.filter(p => typeof p === 'string' && p.length <= 512).slice(0, MAX_REFS);\n+    record.subpathEntries = subpathEntries?.filter(p => p.length <= 512);\n     record.owner.dependencyCount += count ?? 0;\n     record.refs = refs;\n   } else {\n@@ -167,6 +175,10 @@ export function link(records, sampleSize, maxPath) {\n       ?? lookup(path.join(r.owner.path, 'src/main/java', ref));\n   }\n   for (const r of records.values()) {\n+    for (const entry of r.subpathEntries ?? []) {\n+      const target = lookup(path.join(r.owner.path, entry));\n+      if (target?.owner === r.owner && target.code && !target.isTest) target.entry = true;\n+    }\n     for (const entry of r.entries ?? []) {\n       const target = lookup(path.join(r.owner.path, entry));\n       if (target?.owner !== r.owner || !target.code || target.isTest) continue;\n",
+    "eac4ae18f848680794c3158ac29860c9f3a9b21b0d2fff0148a5763419b93c80": "diff --git a/inventory.mjs b/inventory.mjs\nindex a0709b2..09960e4 100644\n--- a/inventory.mjs\n+++ b/inventory.mjs\n@@ -29,7 +29,7 @@ function ownerOf(file, roots) {\n function inScope(file, scope) {\n   if (!scope.size || scope.has('.')) return true;\n   for (let p = file; p !== '.'; p = path.dirname(p)) {\n-    if ([...scope].some(prefix => p.startsWith(prefix))) return true;\n+    if (scope.has(p)) return true;\n   }\n   return false;\n }\n",
+    "c09ef910f8eed3a733c31cd8e8c476ef4dc08648c25e9098ef2260407bfff632": "diff --git a/links.mjs b/links.mjs\nindex 79c537c..76676a7 100644\n--- a/links.mjs\n+++ b/links.mjs\n@@ -126,7 +126,7 @@ function testKey(record) {\n   const family = javascript.test(record.path) ? '.js' : path.extname(record.path);\n   let name = path.basename(stem(record.path));\n   if (record.isTest) name = name.replace(/^test[_-]/i, '').replace(/[._-](?:tests?|spec)$/i, '').replace(/(?:Tests?|Spec)$/, '');\n-  return name.toLowerCase() + family;\n+  return name + family;\n }\n \n function workspace(ref, aliases) {\n@@ -140,7 +140,9 @@ function workspace(ref, aliases) {\n export function link(records, sampleSize, maxPath) {\n   const aliases = new Map(), stems = new Map(), names = new Map();\n   const mirrored = new Map(), goPackages = new Map();\n+  const manifestOwners = new Set();\n   for (const r of records.values()) {\n+    if (r.manifest) manifestOwners.add(r.owner);\n     if (r.alias) unique(aliases, r.alias, r.owner);\n     if (!r.code || r.isTest) continue;\n     unique(stems, stem(r.path), r);\n@@ -184,11 +186,13 @@ export function link(records, sampleSize, maxPath) {\n       const target = resolve(r, ref, peer, subpath);\n       if (target && target !== r && target.code && !target.isTest) targets.add(target);\n     }\n-    if (r.code && r.isTest && targets.size) {\n+    if (r.code && r.isTest && r.refs && targets.size === 0) {\n       const key = testKey(r);\n       let match = names.get(path.join(r.owner.path, key));\n-      if (/^(?:tests?|specs?|__tests__)\\//.test(r.path)) {\n-        match ??= mirrored.get(path.join(path.dirname(r.path.replace(/^[^/]+\\//, '')), key));\n+      // Mirror test and source directories only in trees without package boundaries.\n+      if (match === undefined && !manifestOwners.has(r.owner) && /^(?:tests?|specs?|__tests__)\\//.test(r.path)) {\n+        const source = mirrored.get(path.join(path.dirname(r.path.replace(/^[^/]+\\//, '')), key));\n+        if (source && !manifestOwners.has(source.owner)) match = source;\n       }\n       if (match) targets.add(match);\n     }\n",
+    "9a4987eb30dce7f4be104a97fe72d65705b8441640b0fe228a61887795fc3281": "import { posix as path } from 'node:path';\n\n// Extract static clues only. Identifiers are transient lookup keys, never report fields.\nconst MAX_REFS = 64;\nconst stem = file => file.slice(0, -path.extname(file).length);\nconst fields = value => value && typeof value === 'object' ? Object.keys(value) : [];\n\nfunction manifestInfo(file, text) {\n  const name = path.basename(file).toLowerCase();\n  const dependencies = new Set();\n  const entries = [];\n  let alias;\n  if (name === 'package.json' || name === 'composer.json') {\n    let data;\n    try { data = JSON.parse(text); } catch { return {}; }\n    if (!data || typeof data !== 'object') return {};\n    alias = data.name;\n    for (const group of ['dependencies', 'devDependencies', 'optionalDependencies', 'require', 'require-dev']) {\n      for (const key of fields(data[group])) dependencies.add(key);\n    }\n    const root = data.exports?.['.'] ?? data.exports;\n    entries.push(data.main, data.module, data.bin, ...fields(data.bin).map(k => data.bin[k]),\n      root, root?.import, root?.require, root?.default);\n  } else if (name.endsWith('.toml') || name === 'pipfile') {\n    let section = '';\n    let list = false;\n    for (const line of text.split('\\n')) {\n      if (list || /^\\s*dependencies\\s*=\\s*\\[/.test(line)) {\n        list = true;\n        for (const token of line.matchAll(/\"([^\"]*)\"|'([^']*)'|#|\\]/g)) {\n          if (token[0] === '#') break;\n          if (token[0] === ']') { list = false; break; }\n          const name = /^[\\w.-]+/.exec(token[1] ?? token[2])?.[0];\n          if (name) dependencies.add(name);\n        }\n        continue;\n      }\n      const header = /^\\s*\\[([^\\]]+)\\]/.exec(line);\n      if (header) section = header[1];\n      const key = /^\\s*[\"']?([\\w.-]+)[\"']?\\s*=/.exec(line)?.[1];\n      if (!key) continue;\n      if (/^(?:package|project)$/.test(section) && key === 'name') alias = /[\"']([^\"']+)[\"']/.exec(line)?.[1];\n      if (/(?:^|[.-])(?:dependencies|packages)$/.test(section)) dependencies.add(key);\n    }\n  } else if (name === 'go.mod') {\n    alias = /^[ \\t]*module[ \\t]+(\\S+)/m.exec(text)?.[1];\n    let block = false;\n    for (const line of text.split('\\n')) {\n      if (/^\\s*require\\s+\\(/.test(line)) block = true;\n      if (/^\\s*\\)/.test(line)) block = false;\n      const key = (block ? /^\\s*(\\S+)\\s+v\\d/ : /^\\s*require\\s+(\\S+)\\s+v\\d/).exec(line)?.[1];\n      if (key) dependencies.add(key);\n    }\n  } else if (name.startsWith('requirements')) {\n    for (const line of text.split('\\n')) {\n      const key = /^\\s*([\\w][\\w.-]*)/.exec(line)?.[1];\n      if (key) dependencies.add(key);\n    }\n  } else {\n    const count = text.match(/<(?:dependency|PackageReference)\\b|^[ \\t]*(?:implementation|testImplementation|api|gem)[ \\t]*[( '\"]/gm)?.length;\n    return { count };\n  }\n  return { alias, entries, count: dependencies.size, refs: [...dependencies].slice(0, MAX_REFS) };\n}\n\nfunction imports(file, text) {\n  const refs = new Set();\n  const python = /\\.py[iw]?$/i.test(file);\n  const rust = file.endsWith('.rs');\n  const go = file.endsWith('.go');\n  let block = false;\n  for (const raw of text.split('\\n')) {\n    if (refs.size >= MAX_REFS) break;\n    const line = raw.trim();\n    if (!line || line.startsWith('//')) continue;\n    if (python) {\n      const match = /^(?:from|import)\\s+([\\w.]+)(?:\\s+import\\s+(\\w+))?/.exec(line);\n      if (!match) continue;\n      const dots = match[1].match(/^\\.+/)?.[0].length ?? 0;\n      const base = (dots ? './' + '../'.repeat(dots - 1) : '') + match[1].slice(dots).replaceAll('.', '/');\n      if (match[2]) refs.add(base + '/' + match[2]);\n      refs.add(base);\n    } else if (rust) {\n      const mod = /\\bmod\\s+(\\w+)\\s*;/.exec(line)?.[1];\n      if (mod) refs.add('./' + mod);\n      const use = /\\buse\\s+([\\w:]+)/.exec(line)?.[1];\n      if (use) refs.add(use.replace(/^crate::/, 'src::').replaceAll('::', '/'));\n    } else if (go) {\n      if (/^import\\s*\\(/.test(line)) block = true;\n      if (line.startsWith(')')) block = false;\n      const spec = (block || line.startsWith('import ')) && /\"([^\"]+)\"/.exec(line)?.[1];\n      if (spec) refs.add(spec);\n    } else {\n      const dotted = /^import\\s+([\\w.]+);?$/.exec(line)?.[1];\n      if (dotted) refs.add(dotted.replaceAll('.', '/'));\n      for (const match of line.matchAll(/(?:\\b(?:from|import|require)\\s*(?:\\(\\s*)?|#include\\s*)[\"']([^'\"\\r\\n]{1,512})[\"']/g)) {\n        refs.add(match[1]);\n        if (refs.size >= MAX_REFS) break;\n      }\n    }\n  }\n  return refs;\n}\n\nexport function analyze(record, text) {\n  if (record.manifest) {\n    const { alias, entries, count, refs } = manifestInfo(record.path, text);\n    if (typeof alias === 'string' && alias.length <= 512 && /^[\\w@.-]+(?:\\/[\\w.-]+)*$/.test(alias)) record.alias = alias;\n    record.entries = entries?.filter(p => typeof p === 'string' && p.length <= 512).slice(0, MAX_REFS);\n    record.owner.dependencyCount += count ?? 0;\n    record.refs = refs;\n  } else {\n    record.complexity = text.match(/\\b(?:if|elif|for|while|case|catch|except|match)\\b|&&|\\|\\|/g)?.length ?? 0;\n    record.refs = imports(record.path, text);\n  }\n}\n\n// Ambiguous aliases and basenames provide no evidence of a link.\nfunction unique(index, key, value) {\n  index.set(key, index.has(key) && index.get(key) !== value ? null : value);\n}\n\nconst javascript = /\\.[cm]?[jt]sx?$/i;\n\nfunction testKey(record) {\n  const family = javascript.test(record.path) ? '.js' : path.extname(record.path);\n  let name = path.basename(stem(record.path));\n  if (record.isTest) name = name.replace(/^test[_-]/i, '').replace(/[._-](?:tests?|spec)$/i, '').replace(/(?:Tests?|Spec)$/, '');\n  return name.toLowerCase() + family;\n}\n\nfunction workspace(ref, aliases) {\n  if (ref.startsWith('.')) return;\n  for (let end = ref.length; end > 0; end = ref.lastIndexOf('/', end - 1)) {\n    const key = ref.slice(0, end);\n    if (aliases.has(key)) return { peer: aliases.get(key), subpath: ref.slice(end + 1) };\n  }\n}\n\nexport function link(records, sampleSize, maxPath) {\n  const aliases = new Map(), stems = new Map(), names = new Map();\n  const mirrored = new Map(), goPackages = new Map();\n  for (const r of records.values()) {\n    if (r.alias) unique(aliases, r.alias, r.owner);\n    if (!r.code || r.isTest) continue;\n    unique(stems, stem(r.path), r);\n    const key = testKey(r);\n    unique(names, path.join(r.owner.path, key), r);\n    if (/^(src|lib)\\//.test(r.path)) unique(mirrored, path.join(path.dirname(r.path).slice(4), key), r);\n    if (r.path.endsWith('.go')) unique(goPackages, path.dirname(r.path), r);\n    if (r.entry) r.owner.entry ??= r;\n  }\n  function lookup(p) {\n    return records.get(p) ?? stems.get(p) ?? stems.get(p + '/index') ?? stems.get(p + '/__init__')\n      ?? stems.get(p + '/mod') ?? (/\\.[cm]?js$/.test(p) ? stems.get(stem(p)) : undefined);\n  }\n  function resolve(r, ref, peer, subpath) {\n    if (ref.startsWith('.')) return lookup(path.join(path.dirname(r.path), ref));\n    if (peer) {\n      if (!subpath) return peer.entry;\n      const file = path.join(peer.path, subpath);\n      const target = lookup(file) ?? goPackages.get(file);\n      return target?.owner === peer ? target : undefined;\n    }\n    if (javascript.test(r.path)) return;\n    return lookup(path.join(r.owner.path, ref)) ?? lookup(path.join(r.owner.path, 'src', ref))\n      ?? lookup(path.join(r.owner.path, 'src/main/java', ref));\n  }\n  for (const r of records.values()) {\n    for (const entry of r.entries ?? []) {\n      const target = lookup(path.join(r.owner.path, entry));\n      if (target?.owner !== r.owner || !target.code || target.isTest) continue;\n      target.entry = true;\n      r.owner.entry = target;\n    }\n  }\n  for (const r of records.values()) {\n    const targets = new Set();\n    for (const ref of r.refs ?? []) {\n      if (!ref || ref.length > 512) continue;\n      const { peer, subpath } = workspace(ref, aliases) ?? {};\n      if (peer && peer !== r.owner) r.owner.dependencies.add(peer.path);\n      if (r.manifest || peer === null) continue;\n      const target = resolve(r, ref, peer, subpath);\n      if (target && target !== r && target.code && !target.isTest) targets.add(target);\n    }\n    if (r.code && r.isTest && targets.size) {\n      const key = testKey(r);\n      let match = names.get(path.join(r.owner.path, key));\n      if (/^(?:tests?|specs?|__tests__)\\//.test(r.path)) {\n        match ??= mirrored.get(path.join(path.dirname(r.path.replace(/^[^/]+\\//, '')), key));\n      }\n      if (match) targets.add(match);\n    }\n    for (const target of targets) {\n      const owner = target.owner;\n      if (owner !== r.owner) r.owner.dependencies.add(owner.path);\n      if (!r.isTest) {\n        target.callers += r.refs.size;\n        continue;\n      }\n      target.linked = true;\n      if (owner.testLinks.length < sampleSize && target.path.length <= maxPath && r.path.length <= maxPath) {\n        owner.testLinks.push({ source: target.path, test: r.path });\n      }\n    }\n  }\n}\n",
+    "8db93f733d5b3b0976b27903911012c933068b262eaeff5e559280e0bd4ac8c0": "diff --git a/links.mjs b/links.mjs\nindex 79c537c..b138b8b 100644\n--- a/links.mjs\n+++ b/links.mjs\n@@ -184,11 +184,14 @@ export function link(records, sampleSize, maxPath) {\n       const target = resolve(r, ref, peer, subpath);\n       if (target && target !== r && target.code && !target.isTest) targets.add(target);\n     }\n-    if (r.code && r.isTest && targets.size) {\n+    if (r.code && r.isTest && !targets.size) {\n       const key = testKey(r);\n       let match = names.get(path.join(r.owner.path, key));\n-      if (/^(?:tests?|specs?|__tests__)\\//.test(r.path)) {\n-        match ??= mirrored.get(path.join(path.dirname(r.path.replace(/^[^/]+\\//, '')), key));\n+      // A mirrored test tree may span inferred folders, never explicit package roots.\n+      if (match === undefined && /^(?:tests?|specs?|__tests__)\\//.test(r.path)\n+          && !r.owner.records.some(file => file.manifest)) {\n+        const mirror = mirrored.get(path.join(path.dirname(r.path.replace(/^[^/]+\\//, '')), key));\n+        if (mirror && !mirror.owner.records.some(file => file.manifest)) match = mirror;\n       }\n       if (match) targets.add(match);\n     }\n",
+    "b58ff20f491fc84191be3b0e635dfe2f445484a82a8f6e7249161b90d2d9271b": "diff --git a/links.mjs b/links.mjs\nindex 79c537c..e9fc387 100644\n--- a/links.mjs\n+++ b/links.mjs\n@@ -9,6 +9,7 @@ function manifestInfo(file, text) {\n   const name = path.basename(file).toLowerCase();\n   const dependencies = new Set();\n   const entries = [];\n+  const exportTargets = [];\n   let alias;\n   if (name === 'package.json' || name === 'composer.json') {\n     let data;\n@@ -18,9 +19,16 @@ function manifestInfo(file, text) {\n     for (const group of ['dependencies', 'devDependencies', 'optionalDependencies', 'require', 'require-dev']) {\n       for (const key of fields(data[group])) dependencies.add(key);\n     }\n+    entries.push(data.main, data.module, data.bin, ...fields(data.bin).map(k => data.bin[k]));\n+    const pending = [data.exports];\n+    while (pending.length) {\n+      const value = pending.pop();\n+      if (typeof value === 'string') exportTargets.push(value);\n+      else if (value && typeof value === 'object') pending.push(...Object.values(value));\n+    }\n+    // Only root declarations can determine the target of a bare package import.\n     const root = data.exports?.['.'] ?? data.exports;\n-    entries.push(data.main, data.module, data.bin, ...fields(data.bin).map(k => data.bin[k]),\n-      root, root?.import, root?.require, root?.default);\n+    entries.push(root, root?.import, root?.require, root?.default);\n   } else if (name.endsWith('.toml') || name === 'pipfile') {\n     let section = '';\n     let list = false;\n@@ -60,7 +68,7 @@ function manifestInfo(file, text) {\n     const count = text.match(/<(?:dependency|PackageReference)\\b|^[ \\t]*(?:implementation|testImplementation|api|gem)[ \\t]*[( '\"]/gm)?.length;\n     return { count };\n   }\n-  return { alias, entries, count: dependencies.size, refs: [...dependencies].slice(0, MAX_REFS) };\n+  return { alias, entries, exportTargets, count: dependencies.size, refs: [...dependencies].slice(0, MAX_REFS) };\n }\n \n function imports(file, text) {\n@@ -104,9 +112,10 @@ function imports(file, text) {\n \n export function analyze(record, text) {\n   if (record.manifest) {\n-    const { alias, entries, count, refs } = manifestInfo(record.path, text);\n+    const { alias, entries, exportTargets, count, refs } = manifestInfo(record.path, text);\n     if (typeof alias === 'string' && alias.length <= 512 && /^[\\w@.-]+(?:\\/[\\w.-]+)*$/.test(alias)) record.alias = alias;\n     record.entries = entries?.filter(p => typeof p === 'string' && p.length <= 512).slice(0, MAX_REFS);\n+    if (exportTargets?.length) record.exportTargets = exportTargets.filter(p => p.length <= 512);\n     record.owner.dependencyCount += count ?? 0;\n     record.refs = refs;\n   } else {\n@@ -167,11 +176,13 @@ export function link(records, sampleSize, maxPath) {\n       ?? lookup(path.join(r.owner.path, 'src/main/java', ref));\n   }\n   for (const r of records.values()) {\n-    for (const entry of r.entries ?? []) {\n+    if (!r.entries) continue;\n+    const primary = new Set(r.entries);\n+    for (const entry of new Set([...primary, ...(r.exportTargets ?? [])])) {\n       const target = lookup(path.join(r.owner.path, entry));\n       if (target?.owner !== r.owner || !target.code || target.isTest) continue;\n       target.entry = true;\n-      r.owner.entry = target;\n+      if (primary.has(entry)) r.owner.entry = target;\n     }\n   }\n   for (const r of records.values()) {\n",
+    "9fccac0d040c30f73fad70c028457597102dea22df69418ed6b2095d923ee2a3": "diff --git a/links.mjs b/links.mjs\nindex 79c537c..f8e90e5 100644\n--- a/links.mjs\n+++ b/links.mjs\n@@ -122,11 +122,15 @@ function unique(index, key, value) {\n \n const javascript = /\\.[cm]?[jt]sx?$/i;\n \n+function hasManifest(owner) {\n+  return owner.records.some(r => r.manifest);\n+}\n+\n function testKey(record) {\n   const family = javascript.test(record.path) ? '.js' : path.extname(record.path);\n   let name = path.basename(stem(record.path));\n   if (record.isTest) name = name.replace(/^test[_-]/i, '').replace(/[._-](?:tests?|spec)$/i, '').replace(/(?:Tests?|Spec)$/, '');\n-  return name.toLowerCase() + family;\n+  return name + family;\n }\n \n function workspace(ref, aliases) {\n@@ -184,11 +188,13 @@ export function link(records, sampleSize, maxPath) {\n       const target = resolve(r, ref, peer, subpath);\n       if (target && target !== r && target.code && !target.isTest) targets.add(target);\n     }\n-    if (r.code && r.isTest && targets.size) {\n+    if (r.code && r.isTest && !targets.size) {\n       const key = testKey(r);\n       let match = names.get(path.join(r.owner.path, key));\n-      if (/^(?:tests?|specs?|__tests__)\\//.test(r.path)) {\n-        match ??= mirrored.get(path.join(path.dirname(r.path.replace(/^[^/]+\\//, '')), key));\n+      if (match === undefined && /^(?:tests?|specs?|__tests__)\\//.test(r.path)) {\n+        const mirror = mirrored.get(path.join(path.dirname(r.path.replace(/^[^/]+\\//, '')), key));\n+        // Only bridge inferred src/ and tests/ owners in a tree without package boundaries.\n+        if (mirror && !hasManifest(r.owner) && !hasManifest(mirror.owner)) match = mirror;\n       }\n       if (match) targets.add(match);\n     }\n",
+    "65c405cc87e9beb2629210545a0e97fde4a2f937f61e05315b059d488bed9c07": "import { posix as path } from 'node:path';\nimport { analyze, link } from './links.mjs';\n\nconst MAX_MODULES = 64;\nconst MAX_JSON = 256 * 1024;\nconst MAX_PATH = 512;\nconst SAMPLE = 8;\nconst MAX_READS = 2048;\nconst MAX_FILE = 128 * 1024;\nconst MAX_TEXT = 8 * 1024 * 1024;\n\nconst manifest = /^(?:package\\.json|pnpm-workspace\\.yaml|deno\\.jsonc?|pyproject\\.toml|setup\\.(?:cfg|py)|requirements(?:[-_.][\\w.-]+)?\\.txt|Pipfile|go\\.(?:mod|work)|Cargo\\.toml|pom\\.xml|(?:settings|build)\\.gradle(?:\\.kts)?|.*\\.(?:cs|fs|vb)proj|Gemfile|composer\\.json|CMakeLists\\.txt|Package\\.swift|pubspec\\.yaml|mix\\.exs)$/i;\nconst source = /\\.(?:[cm]?[jt]sx?|vue|svelte|py[iw]?|go|rs|java|kt[s]?|scala|[ch](?:pp|xx)?|cc|cs|fs|vb|swift|m[m]?|dart|php|rb|lua|r|exs?|sql|sh|ps1|pl|zig|hs|clj)$/i;\nconst testPath = /(?:^|\\/)(?:__tests__|tests?|specs?|e2e|integration-tests?)\\/|(?:^|\\/)test[_-]|(?:^|[./_-])(?:tests?|spec)\\./i;\nconst entry = /(?:^|\\/)(?:__main__|main|index|cli|manage|app|application|program|server|startup)\\.[^.]+$|\\/bin\\/[^/]+$|^bin\\/[^/]+$|(?:^|\\/)lib\\.rs$/i;\nconst critical = /(?:^|[._/-])(?:auth(?:n|z|entication|orization)?|login|session|permission|access|security|payment|billing|checkout|order|transaction|balance|wallet|invoice|migration|encryption|credential|password|token|account|tenant)s?(?=[._/-]|$)/i;\n\nfunction ownerOf(file, roots) {\n  const dir = path.dirname(file);\n  for (let p = dir; p !== '.'; p = path.dirname(p)) {\n    if (roots.has(p)) return p;\n  }\n  const workspace = /^(?:apps|packages|services|libs|crates|modules|plugins|projects|cmd)\\/[^/]+(?=\\/)/.exec(file);\n  if (workspace) return workspace[0];\n  if (roots.has('.') || dir === '.') return '.';\n  return /^(?:src|lib)\\/[^/]+(?=\\/)/.exec(file)?.[0] ?? file.split('/', 1)[0];\n}\n\nfunction inScope(file, scope) {\n  if (!scope.size || scope.has('.')) return true;\n  for (let p = file; p !== '.'; p = path.dirname(p)) {\n    if (scope.has(p)) return true;\n  }\n  return false;\n}\n\nfunction inventory(files, { scope = [], deep = [], churn = {} }) {\n  const paths = [...new Set(files)].sort();\n  const roots = new Set(paths.filter(p => manifest.test(path.basename(p))).map(p => path.dirname(p)));\n  const requested = new Set(scope.map(p => p.replace(/\\/+$/, '').replace(/^\\.\\//, '')));\n  const reviewed = new Set(deep);\n  const modules = new Map();\n  const records = new Map();\n  for (const file of paths) {\n    const root = ownerOf(file, roots);\n    if (!modules.has(root)) modules.set(root, {\n      path: root, hasManifest: roots.has(root), records: [],\n      dependencies: new Set(), dependencyCount: 0, testLinks: [],\n    });\n    const owner = modules.get(root);\n    const selected = inScope(file, requested);\n    const name = path.basename(file);\n    const isTest = testPath.test(file) || /(?:Test[s]?|Spec)\\.[^.]+$/.test(name);\n    const code = source.test(file);\n    const changes = churn[file];\n    const record = {\n      path: file, owner, selected, code, isTest,\n      manifest: manifest.test(name),\n      entry: code && !isTest && entry.test(file),\n      critical: code && !isTest && critical.test(file.replace(/([a-z])([A-Z])/g, '$1-$2')),\n      churn: Number.isSafeInteger(changes) && changes > 0 ? changes : 0,\n      status: selected && reviewed.has(file) ? 'deep' : 'uncovered',\n      complexity: 0, callers: 0, linked: false,\n    };\n    owner.records.push(record);\n    records.set(file, record);\n  }\n  return { modules, records };\n}\n\n// Bound each signal so a busy file cannot dominate the entire investigation.\nfunction priority(r) {\n  return 40 * r.critical + 10 * r.entry + 5 * r.code + 4 * (r.code && !r.isTest && !r.linked)\n    + Math.min(10, Math.log2(1 + r.churn) * 2) + Math.min(10, r.complexity)\n    + Math.min(12, 3 * r.callers);\n}\n\nfunction scan(records, read) {\n  if (!read) return;\n  let remaining = MAX_TEXT;\n  const candidates = [...records.values()].filter(r => r.selected && (r.code || r.manifest));\n  candidates.sort((a, b) => priority(b) - priority(a));\n  // Sample a module's most important file, manifest and test before going wider.\n  const queue = new Set();\n  const seen = new Set();\n  for (const top of candidates) {\n    const { owner } = top;\n    if (seen.has(owner)) continue;\n    seen.add(owner);\n    const group = owner.records;\n    queue.add(top);\n    const manifest = group.find(r => r.selected && r.manifest);\n    const test = group.find(r => r.selected && r.isTest && r.code);\n    if (manifest) queue.add(manifest);\n    if (test) queue.add(test);\n    if (queue.size >= MAX_READS) break;\n  }\n  for (const r of candidates) {\n    if (queue.size >= MAX_READS) break;\n    queue.add(r);\n  }\n  for (const r of [...queue].slice(0, MAX_READS)) {\n    if (remaining <= 0) break;\n    const text = read(r.path);\n    if (typeof text !== 'string') continue;\n    remaining -= Math.min(text.length, MAX_FILE);\n    if (remaining < 0 || text.length > MAX_FILE || text.includes('\\0')) continue;\n    if (r.status !== 'deep') r.status = 'scanned';\n    analyze(r, text);\n  }\n}\n\nfunction counts(records) {\n  let inScope = 0, scanned = 0, deep = 0, uncovered = 0;\n  for (const r of records) {\n    if (r.selected) inScope++;\n    if (r.status === 'deep') deep++;\n    else if (r.status === 'scanned') scanned++;\n    else uncovered++;\n  }\n  return { inScope, scanned, deep, uncovered };\n}\n\nfunction sample(records, predicate) {\n  const paths = [];\n  for (const r of records) {\n    if (r.path.length <= MAX_PATH && predicate(r)) paths.push(r.path);\n    if (paths.length === SAMPLE) break;\n  }\n  return paths;\n}\n\nfunction summarize(owner) {\n  const { path, records, dependencies, dependencyCount, testLinks } = owner;\n  const ranked = records.filter(r => r.selected && r.status !== 'deep').sort((a, b) => priority(b) - priority(a));\n  const sum = key => records.reduce((n, r) => Math.min(Number.MAX_SAFE_INTEGER, n + r[key]), 0);\n  return {\n    path, files: records.length, ...counts(records),\n    manifests: sample(records, r => r.manifest),\n    manifestCount: sum('manifest'),\n    entrypoints: sample(records, r => r.entry),\n    entrypointCount: sum('entry'),\n    tests: sample(records, r => r.isTest),\n    testCount: sum('isTest'), linkedSources: sum('linked'),\n    dependencies: [...dependencies].filter(p => p.length <= MAX_PATH).sort().slice(0, SAMPLE),\n    dependencyCount, testLinks,\n    critical: sum('critical'), churn: sum('churn'), complexity: sum('complexity'), callers: sum('callers'),\n    focus: sample(ranked, () => true),\n  };\n}\n\nexport function readerLimit({ agents = 0, remainingUsd = null }) {\n  if (!Number.isSafeInteger(agents) || agents < 1) return 0;\n  // One wave, at most four seats. Reduce fan-out as phase headroom shrinks.\n  const budget = remainingUsd === null ? 2 : Number.isFinite(remainingUsd) ? Math.ceil(remainingUsd / 5) : 0;\n  return Math.min(agents, budget, 4);\n}\n\nfunction score(owner) {\n  let best = -2;\n  for (const r of owner.records) {\n    if (r.selected) best = Math.max(best, r.status === 'deep' || r.path.length > MAX_PATH ? -1 : priority(r));\n  }\n  return best;\n}\n\nconst bytes = value => Buffer.byteLength(JSON.stringify(value));\n\n/** Structural ownership spans the inventory. Only in-scope files may be read or assigned. */\nexport function mapProject(files, options = {}) {\n  const { records, modules: owners } = inventory(files, options);\n  scan(records, options.read);\n  link(records, SAMPLE, MAX_PATH);\n  const coverage = counts(records.values());\n  coverage.total = records.size;\n  coverage.outOfScope = records.size - coverage.inScope;\n  coverage.omittedModules = owners.size;\n  for (const status of ['scanned', 'deep', 'uncovered']) {\n    coverage[status + 'Paths'] = sample(records.values(), r => r.status === status);\n  }\n  const result = { modules: [], coverage, parallelism: 0, tasks: [] };\n  let remaining = MAX_JSON - bytes(result);\n  const limit = readerLimit(options);\n  const ranked = [...owners.values()].filter(m => m.path.length <= MAX_PATH);\n  for (const owner of ranked) owner.score = score(owner);\n  ranked.sort((a, b) => b.score - a.score);\n  for (const owner of ranked.slice(0, MAX_MODULES)) {\n    const module = summarize(owner);\n    const task = result.tasks.length < limit && module.focus.length\n      ? { module: module.path, paths: module.focus, readOnly: true, recursive: false } : null;\n    remaining -= bytes(module) + 1 + (task ? bytes(task) + 1 : 0);\n    if (remaining < 0) break;\n    result.modules.push(module);\n    coverage.omittedModules--;\n    if (task) result.tasks.push(task);\n  }\n  result.parallelism = result.tasks.length;\n  return result;\n}\n",
+    "71c9cc70ae2d999c0584a97ca195c8c65250ba924f34c66686e6430e3d5fd60b": "import { posix as path } from 'node:path';\n\n// Extract static clues only. Identifiers are transient lookup keys, never report fields.\nconst MAX_REFS = 64;\nconst stem = file => file.slice(0, -path.extname(file).length);\nconst fields = value => value && typeof value === 'object' ? Object.keys(value) : [];\n\nfunction manifestInfo(file, text) {\n  const name = path.basename(file).toLowerCase();\n  const dependencies = new Set();\n  const entries = [];\n  let alias;\n  if (name === 'package.json' || name === 'composer.json') {\n    let data;\n    try { data = JSON.parse(text); } catch { return {}; }\n    if (!data || typeof data !== 'object') return {};\n    alias = data.name;\n    for (const group of ['dependencies', 'devDependencies', 'peerDependencies', 'optionalDependencies', 'require', 'require-dev']) {\n      for (const key of fields(data[group])) dependencies.add(key);\n    }\n    const root = data.exports?.['.'] ?? data.exports;\n    entries.push(data.main, data.module, data.bin, ...fields(data.bin).map(k => data.bin[k]),\n      root, root?.import, root?.require, root?.default);\n  } else if (name.endsWith('.toml') || name === 'pipfile') {\n    let section = '';\n    let list = false;\n    for (const line of text.split('\\n')) {\n      if (list || /^\\s*dependencies\\s*=\\s*\\[/.test(line)) {\n        list = true;\n        for (const token of line.matchAll(/\"([^\"]*)\"|'([^']*)'|#|\\]/g)) {\n          if (token[0] === '#') break;\n          if (token[0] === ']') { list = false; break; }\n          const name = /^[\\w.-]+/.exec(token[1] ?? token[2])?.[0];\n          if (name) dependencies.add(name);\n        }\n        continue;\n      }\n      const header = /^\\s*\\[([^\\]]+)\\]/.exec(line);\n      if (header) section = header[1];\n      const key = /^\\s*[\"']?([\\w.-]+)[\"']?\\s*=/.exec(line)?.[1];\n      if (!key) continue;\n      if (/^(?:package|project)$/.test(section) && key === 'name') alias = /[\"']([^\"']+)[\"']/.exec(line)?.[1];\n      if (/(?:^|[.-])(?:dependencies|packages)$/.test(section)) dependencies.add(key);\n    }\n  } else if (name === 'go.mod') {\n    alias = /^[ \\t]*module[ \\t]+(\\S+)/m.exec(text)?.[1];\n    let block = false;\n    for (const line of text.split('\\n')) {\n      if (/^\\s*require\\s+\\(/.test(line)) block = true;\n      if (/^\\s*\\)/.test(line)) block = false;\n      const key = (block ? /^\\s*(\\S+)\\s+v\\d/ : /^\\s*require\\s+(\\S+)\\s+v\\d/).exec(line)?.[1];\n      if (key) dependencies.add(key);\n    }\n  } else if (name.startsWith('requirements')) {\n    for (const line of text.split('\\n')) {\n      const key = /^\\s*([\\w][\\w.-]*)/.exec(line)?.[1];\n      if (key) dependencies.add(key);\n    }\n  } else {\n    const count = text.match(/<(?:dependency|PackageReference)\\b|^[ \\t]*(?:implementation|testImplementation|api|gem)[ \\t]*[( '\"]/gm)?.length;\n    return { count };\n  }\n  return { alias, entries, count: dependencies.size, refs: [...dependencies].slice(0, MAX_REFS) };\n}\n\nfunction imports(file, text) {\n  const refs = new Set();\n  const python = /\\.py[iw]?$/i.test(file);\n  const rust = file.endsWith('.rs');\n  const go = file.endsWith('.go');\n  let block = false;\n  for (const raw of text.split('\\n')) {\n    if (refs.size >= MAX_REFS) break;\n    const line = raw.trim();\n    if (!line || line.startsWith('//')) continue;\n    if (python) {\n      const match = /^(?:from|import)\\s+([\\w.]+)(?:\\s+import\\s+(\\w+))?/.exec(line);\n      if (!match) continue;\n      const dots = match[1].match(/^\\.+/)?.[0].length ?? 0;\n      const base = (dots ? './' + '../'.repeat(dots - 1) : '') + match[1].slice(dots).replaceAll('.', '/');\n      if (match[2]) refs.add(base + '/' + match[2]);\n      refs.add(base);\n    } else if (rust) {\n      const mod = /\\bmod\\s+(\\w+)\\s*;/.exec(line)?.[1];\n      if (mod) refs.add('./' + mod);\n      const use = /\\buse\\s+([\\w:]+)/.exec(line)?.[1];\n      if (use) refs.add(use.replace(/^crate::/, 'src::').replaceAll('::', '/'));\n    } else if (go) {\n      if (/^import\\s*\\(/.test(line)) block = true;\n      if (line.startsWith(')')) block = false;\n      const spec = (block || line.startsWith('import ')) && /\"([^\"]+)\"/.exec(line)?.[1];\n      if (spec) refs.add(spec);\n    } else {\n      const dotted = /^import\\s+([\\w.]+);?$/.exec(line)?.[1];\n      if (dotted) refs.add(dotted.replaceAll('.', '/'));\n      for (const match of line.matchAll(/(?:\\b(?:from|import|require)\\s*(?:\\(\\s*)?|#include\\s*)[\"']([^'\"\\s]{1,512})[\"']/g)) {\n        refs.add(match[1]);\n        if (refs.size >= MAX_REFS) break;\n      }\n    }\n  }\n  return refs;\n}\n\nexport function analyze(record, text) {\n  if (record.manifest) {\n    const { alias, entries, count, refs } = manifestInfo(record.path, text);\n    if (typeof alias === 'string' && alias.length <= 512 && /^[\\w@.-]+(?:\\/[\\w.-]+)*$/.test(alias)) record.alias = alias;\n    record.entries = entries?.filter(p => typeof p === 'string' && p.length <= 512).slice(0, MAX_REFS);\n    record.owner.dependencyCount += count ?? 0;\n    record.refs = refs;\n  } else {\n    record.complexity = text.match(/\\b(?:if|elif|for|while|case|catch|except|match)\\b|&&|\\|\\|/g)?.length ?? 0;\n    record.refs = imports(record.path, text);\n  }\n}\n\n// Ambiguous aliases and basenames provide no evidence of a link.\nfunction unique(index, key, value) {\n  index.set(key, index.has(key) && index.get(key) !== value ? null : value);\n}\n\nconst javascript = /\\.[cm]?[jt]sx?$/i;\n\nfunction testKey(record) {\n  const family = javascript.test(record.path) ? '.js' : path.extname(record.path);\n  let name = path.basename(stem(record.path));\n  if (record.isTest) name = name.replace(/^test[_-]/i, '').replace(/[._-](?:tests?|spec)$/i, '').replace(/(?:Tests?|Spec)$/, '');\n  return name + family;\n}\n\nfunction workspace(ref, aliases) {\n  if (ref.startsWith('.')) return;\n  for (let end = ref.length; end > 0; end = ref.lastIndexOf('/', end - 1)) {\n    const key = ref.slice(0, end);\n    if (aliases.has(key)) return { peer: aliases.get(key), subpath: ref.slice(end + 1) };\n  }\n}\n\nexport function link(records, sampleSize, maxPath) {\n  const aliases = new Map(), stems = new Map(), names = new Map();\n  const mirrored = new Map(), goPackages = new Map();\n  for (const r of records.values()) {\n    if (r.alias) unique(aliases, r.alias, r.owner);\n    if (!r.code || r.isTest) continue;\n    unique(stems, stem(r.path), r);\n    const key = testKey(r);\n    unique(names, path.join(r.owner.path, key), r);\n    if (!r.owner.hasManifest && /^(src|lib)\\//.test(r.path)) {\n      unique(mirrored, path.join(path.dirname(r.path).slice(4), key), r);\n    }\n    if (r.path.endsWith('.go')) unique(goPackages, path.dirname(r.path), r);\n    if (r.entry) r.owner.entry ??= r;\n  }\n  function lookup(p) {\n    return records.get(p) ?? stems.get(p) ?? stems.get(p + '/index') ?? stems.get(p + '/__init__')\n      ?? stems.get(p + '/mod') ?? (/\\.[cm]?js$/.test(p) ? stems.get(stem(p)) : undefined);\n  }\n  function resolve(r, ref, peer, subpath) {\n    if (ref.startsWith('.')) return lookup(path.join(path.dirname(r.path), ref));\n    if (peer) {\n      if (!subpath) return peer.entry;\n      const file = path.join(peer.path, subpath);\n      const target = lookup(file) ?? goPackages.get(file);\n      return target?.owner === peer ? target : undefined;\n    }\n    if (javascript.test(r.path)) return;\n    return lookup(path.join(r.owner.path, ref)) ?? lookup(path.join(r.owner.path, 'src', ref))\n      ?? lookup(path.join(r.owner.path, 'src/main/java', ref));\n  }\n  for (const r of records.values()) {\n    for (const entry of r.entries ?? []) {\n      const target = lookup(path.join(r.owner.path, entry));\n      if (target?.owner !== r.owner || !target.code || target.isTest) continue;\n      target.entry = true;\n      r.owner.entry = target;\n    }\n  }\n  for (const r of records.values()) {\n    const targets = new Set();\n    for (const ref of r.refs ?? []) {\n      if (!ref || ref.length > 512) continue;\n      const { peer, subpath } = workspace(ref, aliases) ?? {};\n      if (peer && peer !== r.owner) r.owner.dependencies.add(peer.path);\n      if (r.manifest || peer === null) continue;\n      const target = resolve(r, ref, peer, subpath);\n      if (target && target !== r && target.code && !target.isTest) targets.add(target);\n    }\n    if (r.code && r.isTest && targets.size === 0) {\n      const key = testKey(r);\n      let match = names.get(path.join(r.owner.path, key));\n      // Only infer a mirrored layout outside explicit packages. A null match is ambiguous.\n      if (match === undefined && !r.owner.hasManifest && /^(?:tests?|specs?|__tests__)\\//.test(r.path)) {\n        match = mirrored.get(path.join(path.dirname(r.path.replace(/^[^/]+\\//, '')), key));\n      }\n      if (match) targets.add(match);\n    }\n    for (const target of targets) {\n      const owner = target.owner;\n      if (owner !== r.owner) r.owner.dependencies.add(owner.path);\n      if (!r.isTest) {\n        target.callers++;\n        continue;\n      }\n      target.linked = true;\n      if (owner.testLinks.length < sampleSize && target.path.length <= maxPath && r.path.length <= maxPath) {\n        owner.testLinks.push({ source: target.path, test: r.path });\n      }\n    }\n  }\n}\n"
+  },
+  "source": {
+    "inventory": "b74ca3cacf73b8bf9c6374f57533ad72bf7218fddbfef19ae6790fc1788b0bb5",
+    "links": "091f3e6409fbcfe21f2f5ed4b24399f3754fd2efb98ae257601e5c845ae6b6d6"
+  }
+}
