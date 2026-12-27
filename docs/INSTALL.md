@@ -44,7 +44,7 @@ The locator checks the managed runtime and its protocol. A managed skill checks 
 
 Copy the entire [skill directory](../skills/pit-stop/) to a free slot named `pit-stop` in a trusted user-level skills directory. Keep the references, templates and scripts together. Restart or reload the host. The skill can produce a read-only diagnosis and independent patch proposals without Node or Git.
 
-The existing `npx skills add Finn763/pit-stop` route follows the remote source. Use a local release copy to test this version before publication. Use the corresponding skills manager for updates, or replace a manual copy after preserving local edits.
+The command `npx skills add Finn763/pit-stop` follows the remote source. To install exactly v1.0.0, download the [standalone skill](https://github.com/Finn763/pit-stop/releases/download/v1.0.0/pit-stop-1.0.0-skill.zip). Use your skills manager for updates, or preserve any local edits before replacing a manual copy.
 
 ## Host setup and evidence
 

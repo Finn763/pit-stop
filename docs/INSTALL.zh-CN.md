@@ -44,7 +44,7 @@ node "$HOME/.agents/skills/pit-stop/scripts/locate.mjs" PROJECT
 
 把 [完整 Skill 目录](../skills/pit-stop/) 复制到可信的用户级技能目录下，保留目录名 `pit-stop`、参考文档、模板和脚本。刷新宿主后即可诊断并提供候选补丁，基础流程无需 Node 或 Git。
 
-原有 `npx skills add Finn763/pit-stop` 入口读取远程版本。正式发布前请使用本地副本验证 v1。通过对应管理器更新，手工复制的版本则在保留已有修改后自行替换。
+`npx skills add Finn763/pit-stop` 会从远程仓库安装。如果需要固定使用 v1.0.0，请下载[独立技能包](https://github.com/Finn763/pit-stop/releases/download/v1.0.0/pit-stop-1.0.0-skill.zip)。通过技能管理器安装的副本可用原管理器更新。手动替换前请先保存本地改动。
 
 ## 入口和实测范围
 

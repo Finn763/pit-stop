@@ -7,58 +7,89 @@
 
 # Pit-stop 1.0
 
-English · [简体中文](README.zh-CN.md) · [Installation](docs/INSTALL.md) · [Security](SECURITY.md)
+**English** · [简体中文](README.zh-CN.md)
 
-Ask your coding agent to check a project or repair it. Pit-stop separates **changes delivered to your working files** from **candidate patches you can inspect later**. Existing staged work stays in the index. There is no automatic commit, push or publication.
+Pit-stop is a skill for coding agents. It can audit a project, explain reproducible bugs and propose patches. Add the local engine to test fixes in isolation and apply verified changes while preserving your staged work.
 
-> Use pit-stop to fix reproducible issues in this project. Leave the billing directory alone.
+## Choose your setup
 
-For a read-only investigation, ask “Use pit-stop to audit this project.” A direct pit-stop invocation or an explicit repair request selects repair. A read-only restriction wins. The host supplies the model, project understanding and code changes. The local engine starts on demand and needs no separate model account or daemon.
+### Basic mode · Read-only audits and patch suggestions
 
-## Get started
+[Download the standalone skill](https://github.com/Finn763/pit-stop/releases/download/v1.0.0/pit-stop-1.0.0-skill.zip). Unzip it and copy the entire `pit-stop` folder into your agent’s skills directory. You can also copy [skills/pit-stop](skills/pit-stop/) from this repository.
 
-From a trusted copy of this release, use Node.js 22+ and Git.
+Reload your agent’s skills and try this request.
+
+> Use pit-stop to audit this project. Show me the three most important findings and how to reproduce them. Leave all files unchanged.
+
+The standalone skill needs no Node.js or Git. If you ask for a fix, it can give you a patch to review and apply yourself.
+
+### Enhanced mode · Verified repairs
+
+[Download the offline package](https://github.com/Finn763/pit-stop/releases/download/v1.0.0/finn763-pit-stop-1.0.0.tgz). It includes the skill and the local engine. With Node.js 22 or later, npm and Git installed, open Bash or PowerShell in the trusted folder containing the `.tgz` file and run the following command.
+
+```sh
+npm exec --offline --yes --ignore-scripts --package="$PWD/finn763-pit-stop-1.0.0.tgz" -- pit-stop install
+```
+
+Reload your agent’s skills. Open the project at its Git root and specify what the agent can change.
+
+> Use pit-stop to fix reproducible issues in this project. Keep my existing changes and leave the billing directory alone.
+
+The engine starts on demand. Your agent supplies the model, so you need no separate account or background service.
+
+**For a read-only check, ask for an audit.** Invoking Pit-stop directly selects repair mode. An explicit read-only instruction always takes priority.
+
+[Installation and agent compatibility](docs/INSTALL.md) · [Release notes and checksums](docs/release-notes/v1.0.0.md)
+
+<details>
+<summary>Install from source, check your setup or uninstall</summary>
+
+From a trusted source checkout, you can install with Node.js 22 or later and Git.
 
 ```sh
 node bin/pit-stop.mjs install
 ```
 
-This installs the shared engine under `~/.pit-stop/engine` and the skill under `~/.agents/skills/pit-stop`. It leaves existing unmanaged copies alone. Restart or refresh your host's skill list. For another skill directory, see the [host setup and evidence matrix](docs/INSTALL.md).
+The default locations are `~/.agents/skills/pit-stop` for the skill and `~/.pit-stop/engine` for the engine. The installer preserves unmanaged copies. Choose an unused skill directory if the default is occupied.
 
-The [v1.0.0 downloads](https://github.com/Finn763/pit-stop/releases/tag/v1.0.0) include the standalone skill, an offline installation package, the source tree and SHA-256 checksums.
-
-**Basic mode** works by copying [skills/pit-stop](skills/pit-stop/) into your host's skill directory. No engine is needed. It supports diagnosis, prioritized findings, repair proposals and separate unified diffs. The project stays untouched.
-
-For a Git project, target its root and ask the agent to limit repair to the requested paths. When the project and home are on different drives, choose a private data directory on the project drive outside the target before starting. Pass it as `--data-home` throughout the task.
-
-**Enhanced mode** verifies the installed engine before using it. It creates a private snapshot, validates each group, requires independent review for high-risk work, rechecks the combined result and writes eligible changes together. Missing execution permission, protection, review or evidence leaves the affected group pending. New exclusions take effect on resume.
-
-| From the trusted distribution | Purpose |
+| Command from the checkout | Purpose |
 | --- | --- |
-| `node bin/pit-stop.mjs doctor` | Inspect runtime and restricted tool availability |
-| `node bin/pit-stop.mjs update` | Update a managed installation from this distribution |
-| `node bin/pit-stop.mjs uninstall` | Remove managed code and keep run data |
-| `npm run smoke:package` | Pack, install offline, repair a disposable project and verify cleanup |
+| `node bin/pit-stop.mjs doctor` | Check the runtime and available execution tools |
+| `node bin/pit-stop.mjs update` | Update a managed installation |
+| `node bin/pit-stop.mjs uninstall` | Remove the installation and keep run data |
 
-The engine CLI is a protocol for agents. Running `start` alone inventories a project. The host proposes changes. See the [working example](examples/before-after.md) and [protocol](skills/pit-stop/references/engine.md).
+If your home and project are on different drives, choose a private directory on the project drive outside the project. Use the same `--data-home` for every command in the run.
+
+</details>
 
 ## What happens to my work?
 
-![Host, local execution engine, verified delivery and candidate patches](docs/architecture.svg)
+The report separates **applied fixes** from **candidate patches**. You can ask the agent to recheck, apply or discard each candidate.
 
-[Explore the diagram](docs/architecture.html) · [Technical specification](docs/SPEC.md)
+1. The engine records your current files and Git index, including staged deletions and eligible untracked files.
+2. It checks each proposed fix on a disposable copy. The report records the scope, exit code and available test or assertion counts.
+3. It tests the combined changes against the current project. If the combination fails, it tries smaller groups in priority and dependency order.
+4. It applies verified changes and leaves conflicts or unverified fixes pending. High-risk changes need independent review.
 
-- The baseline includes eligible working bytes, tracked and untracked inputs and an index fingerprint. Staged deletions remain protected.
-- Edits happen in an isolated draft or as exact replacements. Tests use disposable copies. Unrelated edits in a shared file can merge. Unresolved conflicts stay pending.
-- A verification receipt records real exit codes, assertion or test counts where available, scope, timings and output digests. A targeted pass has a limited claim.
-- The final combination is tested on current input. If it fails, the engine tests smaller combinations in priority and dependency order. Later candidate applications must also preserve earlier deliveries.
-- The write journal supports recovery after a process interruption. A retained original can preserve a late write through an already open handle. Ambiguous ownership requires manual reconciliation.
+Pit-stop does not commit, push or publish your work. A write journal supports [recovery after an interruption](SECURITY.md#publication-and-recovery).
 
-**A source copy alone cannot restrict a host agent or contain arbitrary code.** Execution, editing, installation, builds and network capability require separate authority. Unknown code needs a working restricted runner. The included backend targets unprivileged Linux with rootless runc. On other systems, a trusted local check needs explicit authority and the host's own protection. See [the trust model](SECURITY.md) before enabling it.
+**Before running project code**, check the [security requirements](SECURITY.md). Execution, editing, builds, installation and network access need separate permission. Untrusted code needs a restricted runner. The bundled runner requires Linux with rootless runc. Your agent controls actions it takes outside the engine.
 
-## Inspect or continue a run
+[Walk through a repair](examples/before-after.md) · [Technical specification](docs/SPEC.md)
 
-From a trusted directory, replace `PROJECT`, `RUN` and `GROUP` with the target, run ID and group ID. Keep the same data home. The host can operate these commands for you.
+<details>
+<summary>See how a repair moves through the engine</summary>
+
+![How the agent and engine check a repair and decide which changes to apply](docs/architecture.svg)
+
+[Interactive diagram](docs/architecture.html)
+
+</details>
+
+<details>
+<summary>Inspect a report or resume a run from the command line</summary>
+
+Keep the run ID and the same private data directory. From the trusted checkout, replace `PROJECT`, `RUN` and `GROUP` with the project path, run ID and change group ID.
 
 ```sh
 node bin/pit-stop.mjs list --project PROJECT
@@ -69,15 +100,13 @@ node bin/pit-stop.mjs show RUN GROUP --project PROJECT
 node bin/pit-stop.mjs patch RUN GROUP --project PROJECT
 ```
 
-Ask the agent to recheck, apply or discard an individual candidate. Applying runs the acceptance gates again. No command inherits write or execution authority from a saved report. Keep the run ID after a context reset. If the host's capabilities change, use `resume RUN --agents N` with the current number of available independent contexts. For interrupted writes, follow [recovery](SECURITY.md#publication-and-recovery).
+A saved report grants no permission to execute code or write files. If the number of independent agent contexts changes, use `resume RUN --agents N`. See the [engine protocol](skills/pit-stop/references/engine.md) for details.
 
-## Evidence and development
+</details>
 
-- [Test scenarios and release checks](docs/VERIFICATION.md)
-- [Reproducible three-arm benchmark](benchmark/README.md) and [controlled results](benchmark/results/README.md)
-- [Changes](CHANGELOG.md) · [Contribution rules](AGENTS.md) · [MIT license](LICENSE)
+## Development
 
-Use Node.js 22+, Git and Python 3.11+ for repository checks. The package has no npm runtime dependencies.
+Use Node.js 22 or later, Git and Python 3.11 or later for repository checks. The engine has no third-party npm runtime dependencies.
 
 ```sh
 npm run check
@@ -85,3 +114,5 @@ npm test
 npm run smoke:package
 npm run build
 ```
+
+[Verification](docs/VERIFICATION.md) · [Benchmark design](benchmark/README.md) · [Results](benchmark/results/README.md) · [Changelog](CHANGELOG.md) · [Contributing](AGENTS.md) · [MIT license](LICENSE)

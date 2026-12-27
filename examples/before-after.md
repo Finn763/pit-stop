@@ -1,4 +1,6 @@
-# One repair from the package
+# Fixing a function that subtracts instead of adding
+
+**English** · [简体中文](before-after.zh-CN.md)
 
 Run this from the source checkout with Node.js 22+, npm and Git.
 
@@ -47,8 +49,4 @@ node bin/pit-stop.mjs apply RUN sum --project PROJECT --grant execute,write
 
 If execution, review or metadata inspection is unavailable, the report names the blocker. Inspect the candidate, restore the missing conditions and recheck it. A changed approval ticket requires a new review. Use `drop RUN sum` only when intentionally discarding the saved proposal.
 
-## 中文示例
-
-在源码目录运行 `npm run smoke:package`。脚本使用独立临时主目录，离线安装本地压缩包，复现求和函数错误，跨进程恢复任务，验收并写回，最后卸载并确认报告仍在。脚本还验证无授权时保留候选、按需放弃补丁、保护暂存内容、保留用户注释和未跟踪文件。Linux 可设置 `PIT_STOP_REQUIRE_RESTRICTED=1` 追加受限后端交付检查。这个检查只针对求和函数，不代表任意业务项目的完整测试套件。
-
-正常运行时可以用上面的命令查看摘要、逐组证据和补丁。重新验收或应用候选同样需要真实授权。验收条件不足时保留候选，复审票据变化后需要重新复审。
+This check covers the sum function in the demonstration project. A real project needs its own regression tests.
