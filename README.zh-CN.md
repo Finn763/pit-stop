@@ -5,11 +5,15 @@
   </picture>
 </p>
 
-# Pit-stop 1.0
+<h1 align="center">pit-stop</h1>
 
-[English](README.md) · **简体中文**
+<p align="center"><a href="README.md">English</a> · <strong>简体中文</strong></p>
 
 Pit-stop 是一款编程助手技能。它能检查项目、给出问题的复现步骤，并提出修复方案。安装本地引擎后，助手还可以在隔离副本中测试补丁，把通过检查的改动写回项目，同时保留你已暂存的内容。
+
+[![pit-stop 如何完成只读体检、验证修复和保留待处理补丁](docs/architecture.zh-CN.svg)](https://finn763.github.io/pit-stop/architecture.zh-CN.html)
+
+<p align="center"><a href="https://finn763.github.io/pit-stop/architecture.zh-CN.html">打开交互式流程图 →</a></p>
 
 ## 选择安装方式
 
@@ -76,15 +80,6 @@ Pit-stop 不会自动提交、推送或发布代码。如果写回中断，可�
 **运行项目代码前**，请先查看[安全说明](docs/SECURITY.zh-CN.md)。执行代码、修改文件、构建、安装和联网都需要分别授权。运行不可信代码需要受限环境，内置方案要求 Linux 支持 rootless runc。助手在引擎之外执行的操作由助手自身的权限设置约束。
 
 [查看一次完整修复](examples/before-after.zh-CN.md) · [技术规格](docs/SPEC.zh-CN.md)
-
-<details>
-<summary>查看修复流程图</summary>
-
-![编程助手和引擎如何验证修复并决定写回哪些改动](docs/architecture.zh-CN.svg)
-
-[交互式流程图](docs/architecture.zh-CN.html)
-
-</details>
 
 <details>
 <summary>用命令行查看报告或继续任务</summary>

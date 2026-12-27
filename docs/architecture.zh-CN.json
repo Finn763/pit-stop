@@ -1,27 +1,380 @@
 {
-  "lang": "zh-CN",
-  "title": "从一句请求到通过验收的修改",
-  "summary": "已安装的 Skill 协调调查。执行引擎逐组验证，再复验最终组合，之后才会写入项目。",
-  "host": "宿主 Agent",
-  "hostSteps": ["识别意图与授权范围", "梳理项目结构和调用方", "分配互不重叠的只读调查", "设计修复并组织复审"],
-  "basic": "没有引擎时",
-  "basicSteps": ["提供诊断与候选补丁", "保持项目文件不变"],
-  "engine": "本地执行引擎",
-  "steps": [
-    ["基线快照", "记录工作区内容、索引和禁区"],
-    ["隔离修改", "管理草稿、补丁和修改组依赖"],
-    ["逐组验收", "对比修复前后证据，核对复审结论"],
-    ["组合复验", "按工作区现状验证待交付组合"]
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "pit-stop · 从项目体检到修复写回",
+    "locale": "zh-CN",
+    "output": "docs/architecture.zh-CN.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "https://github.com/Finn763/pit-stop",
+      "revision": "402d17173a6efbc43fa04757546cd5a2576e352e"
+    },
+    "views": [
+      {
+        "id": "inspect",
+        "label": "只读体检",
+        "focus": [
+          "agent",
+          "report"
+        ],
+        "note": "体检不修改项目。没有引擎时，助手可以提供补丁，供你手动检查和应用。"
+      },
+      {
+        "id": "fix",
+        "label": "验证与写回",
+        "focus": [
+          "agent",
+          "draft",
+          "checks",
+          "write",
+          "project"
+        ],
+        "note": "逐组检查补丁，高风险修改交给独立助手复审，最后一起验证，获得写入授权后才写回。"
+      },
+      {
+        "id": "later",
+        "label": "待处理补丁",
+        "focus": [
+          "draft",
+          "state",
+          "checks",
+          "pending"
+        ],
+        "note": "保留运行编号。继续任务后，可以查看、复验、应用或放弃单个候选补丁。"
+      }
+    ],
+    "legend": {
+      "mode": "hidden"
+    }
+  },
+  "components": [
+    {
+      "id": "agent",
+      "type": "frontend",
+      "icon": "person",
+      "label": "编程助手",
+      "sublabel": "确认范围，调查问题",
+      "pos": [
+        36,
+        80
+      ],
+      "size": [
+        158,
+        74
+      ],
+      "sources": [
+        {
+          "path": "skills/pit-stop/SKILL.md",
+          "line": 12,
+          "end_line": 23,
+          "label": "确定意图与检查范围"
+        }
+      ]
+    },
+    {
+      "id": "draft",
+      "type": "backend",
+      "icon": "backend",
+      "label": "本地引擎",
+      "sublabel": "创建快照和隔离草稿",
+      "pos": [
+        310,
+        80
+      ],
+      "size": [
+        158,
+        74
+      ],
+      "sources": [
+        {
+          "path": "engine/main.mjs",
+          "line": 40,
+          "end_line": 59,
+          "label": "记录工作区和暂存区状态"
+        },
+        {
+          "path": "engine/proposals.mjs",
+          "line": 172,
+          "end_line": 200,
+          "label": "将修改分组生成补丁"
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "type": "security",
+      "icon": "security",
+      "label": "验证与复审",
+      "sublabel": "逐组检查，再组合测试",
+      "pos": [
+        574,
+        80
+      ],
+      "size": [
+        158,
+        74
+      ],
+      "sources": [
+        {
+          "path": "engine/delivery.mjs",
+          "line": 152,
+          "end_line": 191,
+          "label": "验收、复审和写入授权"
+        },
+        {
+          "path": "engine/delivery.mjs",
+          "line": 193,
+          "end_line": 236,
+          "label": "组合检查与拆分重试"
+        },
+        {
+          "path": "engine/delivery.mjs",
+          "line": 69,
+          "end_line": 80,
+          "label": "高风险修改需独立复审"
+        }
+      ]
+    },
+    {
+      "id": "write",
+      "type": "backend",
+      "icon": "active",
+      "label": "写回前检查",
+      "sublabel": "核对工作区，记录日志",
+      "pos": [
+        854,
+        80
+      ],
+      "size": [
+        158,
+        74
+      ],
+      "sources": [
+        {
+          "path": "engine/delivery.mjs",
+          "line": 238,
+          "end_line": 250,
+          "label": "写回通过检查的修改组"
+        },
+        {
+          "path": "engine/transaction.mjs",
+          "line": 116,
+          "end_line": 130,
+          "label": "确认工作区未变并写日志"
+        }
+      ]
+    },
+    {
+      "id": "report",
+      "type": "frontend",
+      "icon": "neutral",
+      "label": "只读结果",
+      "sublabel": "诊断报告或补丁建议",
+      "pos": [
+        36,
+        258
+      ],
+      "size": [
+        158,
+        74
+      ],
+      "sources": [
+        {
+          "path": "skills/pit-stop/SKILL.md",
+          "line": 14,
+          "end_line": 16,
+          "label": "基础版与只读检查"
+        },
+        {
+          "path": "skills/pit-stop/SKILL.md",
+          "line": 26,
+          "end_line": 28,
+          "label": "报告发现和未覆盖范围"
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "type": "database",
+      "icon": "database",
+      "label": "私有任务记录",
+      "sublabel": "运行编号和验证证据",
+      "pos": [
+        310,
+        258
+      ],
+      "size": [
+        158,
+        74
+      ],
+      "sources": [
+        {
+          "path": "engine/main.mjs",
+          "line": 47,
+          "end_line": 59,
+          "label": "创建任务记录"
+        },
+        {
+          "path": "engine/records.mjs",
+          "line": 197,
+          "end_line": 209,
+          "label": "保存状态与报告"
+        },
+        {
+          "path": "engine/delivery.mjs",
+          "line": 151,
+          "end_line": 155,
+          "label": "记录检查结果"
+        }
+      ]
+    },
+    {
+      "id": "pending",
+      "type": "frontend",
+      "icon": "waiting",
+      "label": "待处理补丁",
+      "sublabel": "查看、复验或放弃",
+      "pos": [
+        574,
+        258
+      ],
+      "size": [
+        158,
+        74
+      ],
+      "sources": [
+        {
+          "path": "engine/delivery.mjs",
+          "line": 12,
+          "end_line": 15,
+          "label": "保留未通过的补丁"
+        },
+        {
+          "path": "engine/main.mjs",
+          "line": 168,
+          "end_line": 179,
+          "label": "放弃候选补丁"
+        },
+        {
+          "path": "engine/main.mjs",
+          "line": 218,
+          "end_line": 231,
+          "label": "复验或应用补丁"
+        }
+      ]
+    },
+    {
+      "id": "project",
+      "type": "external",
+      "icon": "success",
+      "label": "项目文件",
+      "sublabel": "保留已有暂存内容",
+      "pos": [
+        854,
+        258
+      ],
+      "size": [
+        158,
+        74
+      ],
+      "sources": [
+        {
+          "path": "engine/transaction.mjs",
+          "line": 116,
+          "end_line": 141,
+          "label": "写入并核对结果与索引"
+        }
+      ]
+    }
   ],
-  "write": "写回项目",
-  "writeSteps": ["仅交付通过验收的组", "记录各文件的写回状态", "保护已有编辑和暂存内容"],
-  "keep": "保留为候选",
-  "keepSteps": ["权限、证据或复审不足", "修改冲突或验证失败", "可单独查看、复验、应用或放弃"],
-  "storage": "项目外的私有目录",
-  "storageSteps": "运行状态   /   费用   /   验证证据   /   独立补丁   /   可恢复的原件",
-  "details": [
-    ["只读体检", "不改动原工作区。验证需要独立授权。报告区分已扫描、已深入检查与未覆盖的范围。"],
-    ["独立复审", "高风险修改需要针对性测试、完整套件及独立上下文的批准。复审条件不足时保留候选。"],
-    ["中断恢复", "写回中断时用经过完整性校验的日志恢复。只恢复归属明确的修复任务，无法判定的文件保留供人工核对。"]
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "增强版修复流程",
+      "wraps": [
+        "draft",
+        "checks",
+        "write"
+      ],
+      "pad": 21
+    }
+  ],
+  "connections": [
+    {
+      "id": "agent-to-draft",
+      "from": "agent",
+      "to": "draft",
+      "label": "请求修复",
+      "variant": "emphasis"
+    },
+    {
+      "id": "draft-to-checks",
+      "from": "draft",
+      "to": "checks",
+      "label": "分组补丁",
+      "variant": "emphasis"
+    },
+    {
+      "id": "checks-to-write",
+      "from": "checks",
+      "to": "write",
+      "label": "通过且已授权",
+      "variant": "emphasis"
+    },
+    {
+      "id": "agent-to-report",
+      "from": "agent",
+      "to": "report",
+      "label": "体检或基础版",
+      "variant": "dashed"
+    },
+    {
+      "id": "draft-to-state",
+      "from": "draft",
+      "to": "state",
+      "label": "保存",
+      "variant": "dashed"
+    },
+    {
+      "id": "checks-to-pending",
+      "from": "checks",
+      "to": "pending",
+      "label": "条件不足",
+      "variant": "security"
+    },
+    {
+      "id": "write-to-project",
+      "from": "write",
+      "to": "project",
+      "label": "确认无冲突",
+      "variant": "emphasis"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "只读体检",
+      "items": [
+        "助手说明问题和复现步骤，保持项目文件不变。",
+        "基础版可按要求生成补丁，供你手动应用。"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "写回条件",
+      "items": [
+        "高风险修改必须经过独立复审。",
+        "执行测试与写入文件需要分别授权。"
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "验证未通过时",
+      "items": [
+        "组合测试失败时，引擎会拆分修改组重试。",
+        "凭运行编号继续任务，逐个检查待处理补丁。"
+      ]
+    }
   ]
 }

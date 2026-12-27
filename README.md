@@ -5,11 +5,15 @@
   </picture>
 </p>
 
-# Pit-stop 1.0
+<h1 align="center">pit-stop</h1>
 
-**English** · [简体中文](README.zh-CN.md)
+<p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a></p>
 
 Pit-stop is a skill for coding agents. It can audit a project, explain reproducible bugs and propose patches. Add the local engine to test fixes in isolation and apply verified changes while preserving your staged work.
+
+[![How pit-stop handles read-only audits, verified repairs and pending patches](docs/architecture.svg)](https://finn763.github.io/pit-stop/architecture.html)
+
+<p align="center"><a href="https://finn763.github.io/pit-stop/architecture.html">Explore the interactive diagram →</a></p>
 
 ## Choose your setup
 
@@ -76,15 +80,6 @@ Pit-stop does not commit, push or publish your work. A write journal supports [r
 **Before running project code**, check the [security requirements](SECURITY.md). Execution, editing, builds, installation and network access need separate permission. Untrusted code needs a restricted runner. The bundled runner requires Linux with rootless runc. Your agent controls actions it takes outside the engine.
 
 [Walk through a repair](examples/before-after.md) · [Technical specification](docs/SPEC.md)
-
-<details>
-<summary>See how a repair moves through the engine</summary>
-
-![How the agent and engine check a repair and decide which changes to apply](docs/architecture.svg)
-
-[Interactive diagram](docs/architecture.html)
-
-</details>
 
 <details>
 <summary>Inspect a report or resume a run from the command line</summary>

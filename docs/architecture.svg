@@ -1,56 +1,221 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 712" role="img" lang="en" aria-labelledby="title desc">
-<title id="title">From a request to a verified change</title><desc id="desc">The installed skill coordinates investigation. The local engine checks each group and the final combination before touching the working files.</desc>
-<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="#112e34" d="M0 0 10 5 0 10Z"/></marker></defs>
-<rect width="1280" height="712" rx="22" fill="#f5f6f2"/>
-<g font-family="Inter,Segoe UI,Arial,PingFang SC,Microsoft YaHei,sans-serif">
-<path fill="#df572e" d="M47 37h12l-8 19H39zM65 37h12l-8 19H57z"/>
-<text x="90" y="53" fill="#112e34" font-size="18" font-weight="700">PIT-STOP    /    1.0</text>
-<text x="40" y="111" fill="#112e34" font-size="41" font-weight="680">From a request to a verified change</text>
-<path d="M40 137H1240" stroke="#c4d3ce"/>
-<rect x="40" y="168" width="318" height="248" rx="14" fill="#ffffff" stroke="#ccdbd9"/>
-<text x="64" y="215" fill="#112e34" font-size="28" font-weight="680">Host agent</text>
-<text x="64" y="261" fill="#112e34" font-size="19" font-weight="400">Interpret intent and limits</text>
-<text x="64" y="298" fill="#112e34" font-size="19" font-weight="400">Map the project and callers</text>
-<text x="64" y="335" fill="#112e34" font-size="19" font-weight="400">Delegate read-only reviews</text>
-<text x="64" y="372" fill="#112e34" font-size="19" font-weight="400">Propose and review fixes</text>
-<path d="M199 416v27" stroke="#647d7a" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#tip)"/>
-<rect x="40" y="450" width="318" height="142" rx="14" fill="#e6ebe9" stroke="none"/>
-<text x="64" y="490" fill="#112e34" font-size="23" font-weight="650">Without an engine</text>
-<text x="64" y="529" fill="#112e34" font-size="19" font-weight="400">Diagnose and propose patches</text>
-<text x="64" y="561" fill="#112e34" font-size="19" font-weight="400">Leave project files untouched</text>
-<path d="M358 270H417" stroke="#0e5577" stroke-width="2.7" fill="none" marker-end="url(#tip)"/>
-<rect x="424" y="168" width="432" height="424" rx="14" fill="#123441" stroke="none"/>
-<text x="452" y="216" fill="#ffffff" font-size="28" font-weight="650">Local engine</text>
-<path d="M452 239H826" stroke="#335461"/>
-<circle cx="462" cy="267" r="5" fill="#75d6be"/>
-<text x="480" y="273" fill="#ffffff" font-size="22" font-weight="650">Snapshot</text>
-<text x="480" y="303" fill="#cee3e8" font-size="18" font-weight="400">Working bytes, index and exclusions</text>
-<path d="M452 327H826" stroke="#335461"/>
-<circle cx="462" cy="355" r="5" fill="#75d6be"/>
-<text x="480" y="361" fill="#ffffff" font-size="22" font-weight="650">Isolate</text>
-<text x="480" y="391" fill="#cee3e8" font-size="18" font-weight="400">Draft, patch and dependency groups</text>
-<path d="M452 415H826" stroke="#335461"/>
-<circle cx="462" cy="443" r="5" fill="#75d6be"/>
-<text x="480" y="449" fill="#ffffff" font-size="22" font-weight="650">Verify</text>
-<text x="480" y="479" fill="#cee3e8" font-size="18" font-weight="400">Baseline, repair and review evidence</text>
-<path d="M452 503H826" stroke="#335461"/>
-<circle cx="462" cy="531" r="5" fill="#75d6be"/>
-<text x="480" y="537" fill="#ffffff" font-size="22" font-weight="650">Recheck</text>
-<text x="480" y="567" fill="#cee3e8" font-size="18" font-weight="400">Current files and combined fixes</text>
-<path d="M856 346H888V270H915" stroke="#086b57" stroke-width="2.7" fill="none" marker-end="url(#tip)"/>
-<path d="M856 418H888V494H915" stroke="#84471e" stroke-width="2.7" fill="none" marker-end="url(#tip)"/>
-<rect x="922" y="168" width="318" height="200" rx="14" fill="#d9f1e7" stroke="#afd9c6"/>
-<text x="946" y="212" fill="#086b57" font-size="26" font-weight="670">Deliver</text>
-<text x="946" y="257" fill="#112e34" font-size="19" font-weight="400">Approved groups only</text>
-<text x="946" y="292" fill="#112e34" font-size="19" font-weight="400">Journal each file replacement</text>
-<text x="946" y="327" fill="#112e34" font-size="19" font-weight="400">Preserve local edits and index</text>
-<rect x="922" y="392" width="318" height="200" rx="14" fill="#fff0db" stroke="#ecd5b4"/>
-<text x="946" y="438" fill="#84471e" font-size="25" font-weight="670">Keep as candidates</text>
-<text x="946" y="482" fill="#112e34" font-size="19" font-weight="400">Missing authority or evidence</text>
-<text x="946" y="517" fill="#112e34" font-size="19" font-weight="400">Conflicts or failed checks</text>
-<text x="946" y="552" fill="#112e34" font-size="19" font-weight="400">Inspect, recheck, apply or drop</text>
-<path d="M640 592v24" stroke="#667f80" stroke-width="2"/>
-<rect x="40" y="616" width="1200" height="64" rx="14" fill="#e2ecee" stroke="none"/>
-<text x="64" y="656" fill="#0e5577" font-size="21" font-weight="680">Outside the project</text>
-<text x="425" y="656" fill="#112e34" font-size="19" font-weight="500">Run state   /   Costs   /   Evidence   /   Patches   /   Recoverable originals</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1073 400" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-preset="classic" data-quality-profile="showcase" data-reader-fit="intrinsic-height" data-reader-min-text="7.5" data-reader-primary-text="14">
+        <title id="archify-diagram-title">pit-stop · From request to verified repair</title>
+        <desc id="archify-diagram-description">An architecture diagram generated by Archify.</desc>
+        <!-- Definitions -->
+        <!-- Viewer SHA-256 ea14d82ed2eb717ffdb9a5ef0d13b48b6412ea4fa69a8edc4c14d56d1d31f2b4 -->
+<style>
+  svg { --mask:#fff; --ink:#142539; --sub:#354964; --blue:#0969da; --green:#00775b; --red:#b42347; --purple:#6939c6; --gold:#995500; }
+  @media (prefers-color-scheme:dark) {
+    svg { --mask:#101721; --ink:#f0f6fc; --sub:#c2cfe0; --blue:#76b9ff; --green:#53ddb0; --red:#ff8ca5; --purple:#c3a7ff; --gold:#ffc669; }
+  }
+  text { font:600 13px system-ui, "Microsoft YaHei", sans-serif; fill:var(--ink) }
+  .t-primary { font-size:16px; font-weight:700 }
+  [data-node-id] .t-muted { font-size:12px; font-weight:400; fill:var(--sub); transform:translateY(4px) }
+  .c-grid, .c-mask { display:none }
+  .c-region { stroke:var(--gold); stroke-dasharray:5 5; fill:var(--gold); fill-opacity:.04 }
+  .t-cloud { fill:var(--gold) }
+  [data-node-kind="frontend"] { color:var(--blue) }
+  [data-node-kind="backend"] { color:var(--green) }
+  [data-node-kind="security"] { color:var(--red) }
+  [data-node-kind="database"] { color:var(--purple) }
+  [data-node-kind="external"] { color:var(--sub) }
+  [data-node-id] rect { stroke:currentColor; fill:currentColor; fill-opacity:.07 }
+  .semantic-sigil { stroke:currentColor; fill:none; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round }
+  .sigil-fill { fill:currentColor }
+  .a-emphasis, .a-dashed, .a-security { fill:none; stroke:currentColor }
+  .a-emphasis { color:var(--green) }
+  .a-dashed { color:var(--purple); stroke-dasharray:6 4 }
+  .a-security { color:var(--red); stroke-dasharray:6 4 }
+  .m-emphasis, .t-edge-emphasis { fill:var(--green) }
+  .m-dashed, .t-edge-dashed { fill:var(--purple) }
+  .m-security, .t-edge-security { fill:var(--red) }
+  [data-edge-from] text { paint-order:stroke; stroke:var(--mask); stroke-width:4px; stroke-linejoin:round }
+  :is([data-edge-to="report"], [data-edge-to="state"], [data-edge-to="pending"], [data-edge-to="project"]) text { transform:translateX(-10px) }
+</style>
+<rect width="100%" height="100%" rx="16" fill="var(--mask)"/>
+<defs>
+          <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" class="m-default" />
+          </marker>
+          <marker id="arrowhead-emphasis" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" class="m-emphasis" />
+          </marker>
+          <marker id="arrowhead-security" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" class="m-security" />
+          </marker>
+          <marker id="arrowhead-dashed" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" class="m-dashed" />
+          </marker>
+          <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+            <path d="M 40 0 L 0 0 0 40" class="c-grid" stroke-width="0.5"/>
+          </pattern>
+        </defs>
+
+        <!-- Background Grid -->
+        <rect width="100%" height="100%" fill="url(#grid)" />
+
+        <!-- Boundaries (behind everything) -->
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="0" data-composition-frame-label="Enhanced repair" x="289" y="56" width="744" height="118" rx="12" class="c-region" stroke-width="1"/>
+
+        <!-- Connection paths (before components for correct z-order) -->
+        <g data-graph-role="automatic-crossover" style="--step:0">
+          <path data-graph-role="automatic-crossover-underlay" d="M 194 117 L 310 117" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="agent" data-edge-to="draft" data-edge-label="Repair" data-edge-key="0" data-edge-id="agent-to-draft" data-composition-points="194,117;310,117" data-composition-crossover="halo" data-composition-independent="true" d="M 194 117 L 310 117" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:1">
+          <path data-graph-role="automatic-crossover-underlay" d="M 468 117 L 574 117" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="draft" data-edge-to="checks" data-edge-label="Patches" data-edge-key="1" data-edge-id="draft-to-checks" data-composition-points="468,117;574,117" data-composition-crossover="halo" data-composition-independent="true" d="M 468 117 L 574 117" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:2">
+          <path data-graph-role="automatic-crossover-underlay" d="M 732 117 L 854 117" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="checks" data-edge-to="write" data-edge-label="Pass + consent" data-edge-key="2" data-edge-id="checks-to-write" data-composition-points="732,117;854,117" data-composition-crossover="halo" data-composition-independent="true" d="M 732 117 L 854 117" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:3">
+          <path data-graph-role="automatic-crossover-underlay" d="M 115 154 L 115 258" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="agent" data-edge-to="report" data-edge-label="Audit or basic" data-edge-key="3" data-edge-id="agent-to-report" data-composition-points="115,154;115,258" data-composition-crossover="halo" data-composition-independent="true" d="M 115 154 L 115 258" class="a-dashed" stroke-width="1.5" marker-end="url(#arrowhead-dashed)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:4">
+          <path data-graph-role="automatic-crossover-underlay" d="M 389 154 L 389 258" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="draft" data-edge-to="state" data-edge-label="Save" data-edge-key="4" data-edge-id="draft-to-state" data-composition-points="389,154;389,258" data-composition-crossover="halo" data-composition-independent="true" d="M 389 154 L 389 258" class="a-dashed" stroke-width="1.5" marker-end="url(#arrowhead-dashed)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:5">
+          <path data-graph-role="automatic-crossover-underlay" d="M 653 154 L 653 258" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="checks" data-edge-to="pending" data-edge-label="Blocked" data-edge-key="5" data-edge-id="checks-to-pending" data-composition-points="653,154;653,258" data-composition-crossover="halo" data-composition-independent="true" d="M 653 154 L 653 258" class="a-security" stroke-width="1.5" marker-end="url(#arrowhead-security)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:6">
+          <path data-graph-role="automatic-crossover-underlay" d="M 933 154 L 933 258" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="write" data-edge-to="project" data-edge-label="Apply fixes" data-edge-key="6" data-edge-id="write-to-project" data-composition-points="933,154;933,258" data-composition-crossover="halo" data-composition-independent="true" d="M 933 154 L 933 258" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+        </g>
+
+        <!-- Components -->
+        <g id="node-agent" data-node-id="agent" data-node-label="Coding agent" aria-label="Focus Coding agent, Scope and evidence, Architecture component" data-node-kind="frontend" data-node-sublabel="Scope and evidence" data-node-context="Architecture component">
+          <title>Coding agent · Scope and evidence · Architecture component</title>
+          <rect x="36" y="80" width="158" height="74" rx="6" class="c-mask"/>
+          <rect x="36" y="80" width="158" height="74" rx="6" class="c-frontend" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="person" class="semantic-sigil s-frontend" transform="translate(42 86) scale(0.6875)">
+            <circle cx="8" cy="4.5" r="2.5"/><path d="M3 14v-2a5 5 0 0 1 10 0v2"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="115" y="115" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Coding agent</text>
+        <text data-detail="context" x="115" y="131" class="t-muted" font-size="9" text-anchor="middle">Scope and evidence</text>
+        </g>
+
+        <g id="node-draft" data-node-id="draft" data-node-label="Local engine" aria-label="Focus Local engine, Snapshot and draft, Enhanced repair" data-node-kind="backend" data-node-sublabel="Snapshot and draft" data-node-context="Enhanced repair">
+          <title>Local engine · Snapshot and draft · Enhanced repair</title>
+          <rect x="310" y="80" width="158" height="74" rx="6" class="c-mask"/>
+          <rect x="310" y="80" width="158" height="74" rx="6" class="c-backend" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(316 86) scale(0.6875)">
+            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="389" y="115" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Local engine</text>
+        <text data-detail="context" x="389" y="131" class="t-muted" font-size="9" text-anchor="middle">Snapshot and draft</text>
+        </g>
+
+        <g id="node-checks" data-node-id="checks" data-node-label="Verification" aria-label="Focus Verification, Test groups and full set, Enhanced repair" data-node-kind="security" data-node-sublabel="Test groups and full set" data-node-context="Enhanced repair">
+          <title>Verification · Test groups and full set · Enhanced repair</title>
+          <rect x="574" y="80" width="158" height="74" rx="6" class="c-mask"/>
+          <rect x="574" y="80" width="158" height="74" rx="6" class="c-security" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(580 86) scale(0.6875)">
+            <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
+            <path d="m5.8 8 1.5 1.5 3-3"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="653" y="115" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Verification</text>
+        <text data-detail="context" x="653" y="131" class="t-muted" font-size="9" text-anchor="middle">Test groups and full set</text>
+        </g>
+
+        <g id="node-write" data-node-id="write" data-node-label="Pre-write check" aria-label="Focus Pre-write check, Detect new edits, Enhanced repair" data-node-kind="backend" data-node-sublabel="Detect new edits" data-node-context="Enhanced repair">
+          <title>Pre-write check · Detect new edits · Enhanced repair</title>
+          <rect x="854" y="80" width="158" height="74" rx="6" class="c-mask"/>
+          <rect x="854" y="80" width="158" height="74" rx="6" class="c-backend" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="active" class="semantic-sigil s-backend" transform="translate(860 86) scale(0.6875)">
+            <path d="M2 8h3l1.5-3.5L9 12l1.6-4H14"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="933" y="115" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Pre-write check</text>
+        <text data-detail="context" x="933" y="131" class="t-muted" font-size="9" text-anchor="middle">Detect new edits</text>
+        </g>
+
+        <g id="node-report" data-node-id="report" data-node-label="Read-only result" aria-label="Focus Read-only result, Findings or patches, Architecture component" data-node-kind="frontend" data-node-sublabel="Findings or patches" data-node-context="Architecture component">
+          <title>Read-only result · Findings or patches · Architecture component</title>
+          <rect x="36" y="258" width="158" height="74" rx="6" class="c-mask"/>
+          <rect x="36" y="258" width="158" height="74" rx="6" class="c-frontend" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="neutral" class="semantic-sigil s-frontend" transform="translate(42 264) scale(0.6875)">
+            <rect x="3" y="3" width="10" height="10" rx="2"/>
+            <circle cx="8" cy="8" r="1.2" class="sigil-fill"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="115" y="293" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Read-only result</text>
+        <text data-detail="context" x="115" y="309" class="t-muted" font-size="9" text-anchor="middle">Findings or patches</text>
+        </g>
+
+        <g id="node-state" data-node-id="state" data-node-label="Private run data" aria-label="Focus Private run data, Run ID and evidence, Architecture component" data-node-kind="database" data-node-sublabel="Run ID and evidence" data-node-context="Architecture component">
+          <title>Private run data · Run ID and evidence · Architecture component</title>
+          <rect x="310" y="258" width="158" height="74" rx="6" class="c-mask"/>
+          <rect x="310" y="258" width="158" height="74" rx="6" class="c-database" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(316 264) scale(0.6875)">
+            <ellipse cx="8" cy="4" rx="5" ry="2"/>
+            <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="389" y="293" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Private run data</text>
+        <text data-detail="context" x="389" y="309" class="t-muted" font-size="9" text-anchor="middle">Run ID and evidence</text>
+        </g>
+
+        <g id="node-pending" data-node-id="pending" data-node-label="Pending patches" aria-label="Focus Pending patches, Inspect or recheck, Architecture component" data-node-kind="frontend" data-node-sublabel="Inspect or recheck" data-node-context="Architecture component">
+          <title>Pending patches · Inspect or recheck · Architecture component</title>
+          <rect x="574" y="258" width="158" height="74" rx="6" class="c-mask"/>
+          <rect x="574" y="258" width="158" height="74" rx="6" class="c-frontend" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="waiting" class="semantic-sigil s-frontend" transform="translate(580 264) scale(0.6875)">
+            <path d="M4 2.5h8M4 13.5h8M5 3c0 2.8 2 3.2 3 5-1 1.8-3 2.2-3 5M11 3c0 2.8-2 3.2-3 5 1 1.8 3 2.2 3 5"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="653" y="293" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Pending patches</text>
+        <text data-detail="context" x="653" y="309" class="t-muted" font-size="9" text-anchor="middle">Inspect or recheck</text>
+        </g>
+
+        <g id="node-project" data-node-id="project" data-node-label="Project files" aria-label="Focus Project files, Staged edits kept, Architecture component" data-node-kind="external" data-node-sublabel="Staged edits kept" data-node-context="Architecture component">
+          <title>Project files · Staged edits kept · Architecture component</title>
+          <rect x="854" y="258" width="158" height="74" rx="6" class="c-mask"/>
+          <rect x="854" y="258" width="158" height="74" rx="6" class="c-external" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="success" class="semantic-sigil s-external" transform="translate(860 264) scale(0.6875)">
+            <circle cx="8" cy="8" r="5.3"/>
+            <path d="m5.2 8 1.8 1.8 3.8-4"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="933" y="293" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Project files</text>
+        <text data-detail="context" x="933" y="309" class="t-muted" font-size="9" text-anchor="middle">Staged edits kept</text>
+        </g>
+
+        <!-- Connection labels -->
+        <g data-detail="context" data-edge-from="agent" data-edge-to="draft" data-edge-label="Repair" data-edge-key="0" data-edge-id="agent-to-draft">
+          <rect x="232.6" y="97" width="38.8" height="14" rx="3" class="c-mask"/>
+          <text x="252" y="107" class="t-edge-emphasis" font-size="8" text-anchor="middle">Repair</text>
+        </g>
+        <g data-detail="context" data-edge-from="draft" data-edge-to="checks" data-edge-label="Patches" data-edge-key="1" data-edge-id="draft-to-checks">
+          <rect x="499.2" y="97" width="43.6" height="14" rx="3" class="c-mask"/>
+          <text x="521" y="107" class="t-edge-emphasis" font-size="8" text-anchor="middle">Patches</text>
+        </g>
+        <g data-detail="context" data-edge-from="checks" data-edge-to="write" data-edge-label="Pass + consent" data-edge-key="2" data-edge-id="checks-to-write">
+          <rect x="754.4" y="97" width="77.2" height="14" rx="3" class="c-mask"/>
+          <text x="793" y="107" class="t-edge-emphasis" font-size="8" text-anchor="middle">Pass + consent</text>
+        </g>
+        <g data-detail="context" data-edge-from="agent" data-edge-to="report" data-edge-label="Audit or basic" data-edge-key="3" data-edge-id="agent-to-report">
+          <rect x="31.800000000000004" y="199" width="77.2" height="14" rx="3" class="c-mask"/>
+          <text x="70.4" y="209" class="t-edge-dashed" font-size="8" text-anchor="middle">Audit or basic</text>
+        </g>
+        <g data-detail="context" data-edge-from="draft" data-edge-to="state" data-edge-label="Save" data-edge-key="4" data-edge-id="draft-to-state">
+          <rect x="353" y="199" width="30" height="14" rx="3" class="c-mask"/>
+          <text x="368" y="209" class="t-edge-dashed" font-size="8" text-anchor="middle">Save</text>
+        </g>
+        <g data-detail="context" data-edge-from="checks" data-edge-to="pending" data-edge-label="Blocked" data-edge-key="5" data-edge-id="checks-to-pending">
+          <rect x="603.4000000000001" y="199" width="43.6" height="14" rx="3" class="c-mask"/>
+          <text x="625.2" y="209" class="t-edge-security" font-size="8" text-anchor="middle">Blocked</text>
+        </g>
+        <g data-detail="context" data-edge-from="write" data-edge-to="project" data-edge-label="Apply fixes" data-edge-key="6" data-edge-id="write-to-project">
+          <rect x="864.2" y="199" width="62.8" height="14" rx="3" class="c-mask"/>
+          <text x="895.6" y="209" class="t-edge-emphasis" font-size="8" text-anchor="middle">Apply fixes</text>
+        </g>
+
+        <!-- Boundary labels (foreground masks keep routes out of titles) -->
+        <g data-graph-role="structural-frame-label" data-composition-frame-id="0" data-composition-frame-kind="region" data-composition-frame-label="Enhanced repair">
+          <rect data-graph-role="structural-frame-label-mask" x="293" y="60" width="91" height="16" rx="3" class="c-mask"/>
+          <text data-boundary-label="" x="297" y="73" class="t-cloud" font-size="9" font-weight="600">Enhanced repair</text>
+        </g>
+
+        <!-- Legend -->
+
+      </svg>

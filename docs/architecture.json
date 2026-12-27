@@ -1,27 +1,380 @@
 {
-  "lang": "en",
-  "title": "From a request to a verified change",
-  "summary": "The installed skill coordinates investigation. The local engine checks each group and the final combination before touching the working files.",
-  "host": "Host agent",
-  "hostSteps": ["Interpret intent and limits", "Map the project and callers", "Delegate read-only reviews", "Propose and review fixes"],
-  "basic": "Without an engine",
-  "basicSteps": ["Diagnose and propose patches", "Leave project files untouched"],
-  "engine": "Local engine",
-  "steps": [
-    ["Snapshot", "Working bytes, index and exclusions"],
-    ["Isolate", "Draft, patch and dependency groups"],
-    ["Verify", "Baseline, repair and review evidence"],
-    ["Recheck", "Current files and combined fixes"]
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "pit-stop · From request to verified repair",
+    "locale": "en",
+    "output": "docs/architecture.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "https://github.com/Finn763/pit-stop",
+      "revision": "402d17173a6efbc43fa04757546cd5a2576e352e"
+    },
+    "views": [
+      {
+        "id": "inspect",
+        "label": "Read-only audit",
+        "focus": [
+          "agent",
+          "report"
+        ],
+        "note": "Audits leave the project unchanged. Without the engine, repair requests yield patches for manual review."
+      },
+      {
+        "id": "fix",
+        "label": "Verified repair",
+        "focus": [
+          "agent",
+          "draft",
+          "checks",
+          "write",
+          "project"
+        ],
+        "note": "Check each patch, require independent review for high risk, then test the combined result before writing."
+      },
+      {
+        "id": "later",
+        "label": "Pending patches",
+        "focus": [
+          "draft",
+          "state",
+          "checks",
+          "pending"
+        ],
+        "note": "Keep the run ID. Resume to inspect a candidate, run its checks again, apply it or discard it."
+      }
+    ],
+    "legend": {
+      "mode": "hidden"
+    }
+  },
+  "components": [
+    {
+      "id": "agent",
+      "type": "frontend",
+      "icon": "person",
+      "label": "Coding agent",
+      "sublabel": "Scope and evidence",
+      "pos": [
+        36,
+        80
+      ],
+      "size": [
+        158,
+        74
+      ],
+      "sources": [
+        {
+          "path": "skills/pit-stop/SKILL.md",
+          "line": 12,
+          "end_line": 23,
+          "label": "Choose intent and investigate"
+        }
+      ]
+    },
+    {
+      "id": "draft",
+      "type": "backend",
+      "icon": "backend",
+      "label": "Local engine",
+      "sublabel": "Snapshot and draft",
+      "pos": [
+        310,
+        80
+      ],
+      "size": [
+        158,
+        74
+      ],
+      "sources": [
+        {
+          "path": "engine/main.mjs",
+          "line": 40,
+          "end_line": 59,
+          "label": "Capture the working baseline"
+        },
+        {
+          "path": "engine/proposals.mjs",
+          "line": 172,
+          "end_line": 200,
+          "label": "Group edits into patches"
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "type": "security",
+      "icon": "security",
+      "label": "Verification",
+      "sublabel": "Test groups and full set",
+      "pos": [
+        574,
+        80
+      ],
+      "size": [
+        158,
+        74
+      ],
+      "sources": [
+        {
+          "path": "engine/delivery.mjs",
+          "line": 152,
+          "end_line": 191,
+          "label": "Review evidence and permission"
+        },
+        {
+          "path": "engine/delivery.mjs",
+          "line": 193,
+          "end_line": 236,
+          "label": "Recheck the combined result"
+        },
+        {
+          "path": "engine/delivery.mjs",
+          "line": 69,
+          "end_line": 80,
+          "label": "Independent high-risk review"
+        }
+      ]
+    },
+    {
+      "id": "write",
+      "type": "backend",
+      "icon": "active",
+      "label": "Pre-write check",
+      "sublabel": "Detect new edits",
+      "pos": [
+        854,
+        80
+      ],
+      "size": [
+        158,
+        74
+      ],
+      "sources": [
+        {
+          "path": "engine/delivery.mjs",
+          "line": 238,
+          "end_line": 250,
+          "label": "Publish surviving groups"
+        },
+        {
+          "path": "engine/transaction.mjs",
+          "line": 116,
+          "end_line": 130,
+          "label": "Check workspace and journal"
+        }
+      ]
+    },
+    {
+      "id": "report",
+      "type": "frontend",
+      "icon": "neutral",
+      "label": "Read-only result",
+      "sublabel": "Findings or patches",
+      "pos": [
+        36,
+        258
+      ],
+      "size": [
+        158,
+        74
+      ],
+      "sources": [
+        {
+          "path": "skills/pit-stop/SKILL.md",
+          "line": 14,
+          "end_line": 16,
+          "label": "Basic mode and audit scope"
+        },
+        {
+          "path": "skills/pit-stop/SKILL.md",
+          "line": 26,
+          "end_line": 28,
+          "label": "Report findings and gaps"
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "type": "database",
+      "icon": "database",
+      "label": "Private run data",
+      "sublabel": "Run ID and evidence",
+      "pos": [
+        310,
+        258
+      ],
+      "size": [
+        158,
+        74
+      ],
+      "sources": [
+        {
+          "path": "engine/main.mjs",
+          "line": 47,
+          "end_line": 59,
+          "label": "Initialize the run"
+        },
+        {
+          "path": "engine/records.mjs",
+          "line": 197,
+          "end_line": 209,
+          "label": "Save state and reports"
+        },
+        {
+          "path": "engine/delivery.mjs",
+          "line": 151,
+          "end_line": 155,
+          "label": "Record check evidence"
+        }
+      ]
+    },
+    {
+      "id": "pending",
+      "type": "frontend",
+      "icon": "waiting",
+      "label": "Pending patches",
+      "sublabel": "Inspect or recheck",
+      "pos": [
+        574,
+        258
+      ],
+      "size": [
+        158,
+        74
+      ],
+      "sources": [
+        {
+          "path": "engine/delivery.mjs",
+          "line": 12,
+          "end_line": 15,
+          "label": "Retain a blocked change"
+        },
+        {
+          "path": "engine/main.mjs",
+          "line": 168,
+          "end_line": 179,
+          "label": "Discard a candidate"
+        },
+        {
+          "path": "engine/main.mjs",
+          "line": 218,
+          "end_line": 231,
+          "label": "Recheck or apply"
+        }
+      ]
+    },
+    {
+      "id": "project",
+      "type": "external",
+      "icon": "success",
+      "label": "Project files",
+      "sublabel": "Staged edits kept",
+      "pos": [
+        854,
+        258
+      ],
+      "size": [
+        158,
+        74
+      ],
+      "sources": [
+        {
+          "path": "engine/transaction.mjs",
+          "line": 116,
+          "end_line": 141,
+          "label": "Install and check the result"
+        }
+      ]
+    }
   ],
-  "write": "Deliver",
-  "writeSteps": ["Approved groups only", "Journal each file replacement", "Preserve local edits and index"],
-  "keep": "Keep as candidates",
-  "keepSteps": ["Missing authority or evidence", "Conflicts or failed checks", "Inspect, recheck, apply or drop"],
-  "storage": "Outside the project",
-  "storageSteps": "Run state   /   Costs   /   Evidence   /   Patches   /   Recoverable originals",
-  "details": [
-    ["Read-only audit", "The original project stays untouched. Verification needs separate authority. The report distinguishes inventory, deeper investigation and gaps."],
-    ["Independent review", "High-risk changes need targeted and full checks, plus approval from a fresh context. An unavailable reviewer leaves the patch pending."],
-    ["Recovery", "An interrupted write has a signed journal. Resume only the matching repair run. An ambiguous file stays available for manual reconciliation."]
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Enhanced repair",
+      "wraps": [
+        "draft",
+        "checks",
+        "write"
+      ],
+      "pad": 21
+    }
+  ],
+  "connections": [
+    {
+      "id": "agent-to-draft",
+      "from": "agent",
+      "to": "draft",
+      "label": "Repair",
+      "variant": "emphasis"
+    },
+    {
+      "id": "draft-to-checks",
+      "from": "draft",
+      "to": "checks",
+      "label": "Patches",
+      "variant": "emphasis"
+    },
+    {
+      "id": "checks-to-write",
+      "from": "checks",
+      "to": "write",
+      "label": "Pass + consent",
+      "variant": "emphasis"
+    },
+    {
+      "id": "agent-to-report",
+      "from": "agent",
+      "to": "report",
+      "label": "Audit or basic",
+      "variant": "dashed"
+    },
+    {
+      "id": "draft-to-state",
+      "from": "draft",
+      "to": "state",
+      "label": "Save",
+      "variant": "dashed"
+    },
+    {
+      "id": "checks-to-pending",
+      "from": "checks",
+      "to": "pending",
+      "label": "Blocked",
+      "variant": "security"
+    },
+    {
+      "id": "write-to-project",
+      "from": "write",
+      "to": "project",
+      "label": "Apply fixes",
+      "variant": "emphasis"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Read-only audit",
+      "items": [
+        "The agent explains findings without editing files.",
+        "The basic skill can propose patches on request."
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Before writing",
+      "items": [
+        "High-risk fixes need independent review.",
+        "Running tests and writing require separate grants."
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "After a check fails",
+      "items": [
+        "The engine retries smaller patch groups.",
+        "Resume by run ID to inspect pending patches."
+      ]
+    }
   ]
 }

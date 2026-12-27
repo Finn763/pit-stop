@@ -1,56 +1,221 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 712" role="img" lang="zh-CN" aria-labelledby="title desc">
-<title id="title">从一句请求到通过验收的修改</title><desc id="desc">已安装的 Skill 协调调查。执行引擎逐组验证，再复验最终组合，之后才会写入项目。</desc>
-<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="#112e34" d="M0 0 10 5 0 10Z"/></marker></defs>
-<rect width="1280" height="712" rx="22" fill="#f5f6f2"/>
-<g font-family="Inter,Segoe UI,Arial,PingFang SC,Microsoft YaHei,sans-serif">
-<path fill="#df572e" d="M47 37h12l-8 19H39zM65 37h12l-8 19H57z"/>
-<text x="90" y="53" fill="#112e34" font-size="18" font-weight="700">PIT-STOP    /    1.0</text>
-<text x="40" y="111" fill="#112e34" font-size="41" font-weight="680">从一句请求到通过验收的修改</text>
-<path d="M40 137H1240" stroke="#c4d3ce"/>
-<rect x="40" y="168" width="318" height="248" rx="14" fill="#ffffff" stroke="#ccdbd9"/>
-<text x="64" y="215" fill="#112e34" font-size="28" font-weight="680">宿主 Agent</text>
-<text x="64" y="261" fill="#112e34" font-size="19" font-weight="400">识别意图与授权范围</text>
-<text x="64" y="298" fill="#112e34" font-size="19" font-weight="400">梳理项目结构和调用方</text>
-<text x="64" y="335" fill="#112e34" font-size="19" font-weight="400">分配互不重叠的只读调查</text>
-<text x="64" y="372" fill="#112e34" font-size="19" font-weight="400">设计修复并组织复审</text>
-<path d="M199 416v27" stroke="#647d7a" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#tip)"/>
-<rect x="40" y="450" width="318" height="142" rx="14" fill="#e6ebe9" stroke="none"/>
-<text x="64" y="490" fill="#112e34" font-size="23" font-weight="650">没有引擎时</text>
-<text x="64" y="529" fill="#112e34" font-size="19" font-weight="400">提供诊断与候选补丁</text>
-<text x="64" y="561" fill="#112e34" font-size="19" font-weight="400">保持项目文件不变</text>
-<path d="M358 270H417" stroke="#0e5577" stroke-width="2.7" fill="none" marker-end="url(#tip)"/>
-<rect x="424" y="168" width="432" height="424" rx="14" fill="#123441" stroke="none"/>
-<text x="452" y="216" fill="#ffffff" font-size="28" font-weight="650">本地执行引擎</text>
-<path d="M452 239H826" stroke="#335461"/>
-<circle cx="462" cy="267" r="5" fill="#75d6be"/>
-<text x="480" y="273" fill="#ffffff" font-size="22" font-weight="650">基线快照</text>
-<text x="480" y="303" fill="#cee3e8" font-size="18" font-weight="400">记录工作区内容、索引和禁区</text>
-<path d="M452 327H826" stroke="#335461"/>
-<circle cx="462" cy="355" r="5" fill="#75d6be"/>
-<text x="480" y="361" fill="#ffffff" font-size="22" font-weight="650">隔离修改</text>
-<text x="480" y="391" fill="#cee3e8" font-size="18" font-weight="400">管理草稿、补丁和修改组依赖</text>
-<path d="M452 415H826" stroke="#335461"/>
-<circle cx="462" cy="443" r="5" fill="#75d6be"/>
-<text x="480" y="449" fill="#ffffff" font-size="22" font-weight="650">逐组验收</text>
-<text x="480" y="479" fill="#cee3e8" font-size="18" font-weight="400">对比修复前后证据，核对复审结论</text>
-<path d="M452 503H826" stroke="#335461"/>
-<circle cx="462" cy="531" r="5" fill="#75d6be"/>
-<text x="480" y="537" fill="#ffffff" font-size="22" font-weight="650">组合复验</text>
-<text x="480" y="567" fill="#cee3e8" font-size="18" font-weight="400">按工作区现状验证待交付组合</text>
-<path d="M856 346H888V270H915" stroke="#086b57" stroke-width="2.7" fill="none" marker-end="url(#tip)"/>
-<path d="M856 418H888V494H915" stroke="#84471e" stroke-width="2.7" fill="none" marker-end="url(#tip)"/>
-<rect x="922" y="168" width="318" height="200" rx="14" fill="#d9f1e7" stroke="#afd9c6"/>
-<text x="946" y="212" fill="#086b57" font-size="26" font-weight="670">写回项目</text>
-<text x="946" y="257" fill="#112e34" font-size="19" font-weight="400">仅交付通过验收的组</text>
-<text x="946" y="292" fill="#112e34" font-size="19" font-weight="400">记录各文件的写回状态</text>
-<text x="946" y="327" fill="#112e34" font-size="19" font-weight="400">保护已有编辑和暂存内容</text>
-<rect x="922" y="392" width="318" height="200" rx="14" fill="#fff0db" stroke="#ecd5b4"/>
-<text x="946" y="438" fill="#84471e" font-size="25" font-weight="670">保留为候选</text>
-<text x="946" y="482" fill="#112e34" font-size="19" font-weight="400">权限、证据或复审不足</text>
-<text x="946" y="517" fill="#112e34" font-size="19" font-weight="400">修改冲突或验证失败</text>
-<text x="946" y="552" fill="#112e34" font-size="19" font-weight="400">可单独查看、复验、应用或放弃</text>
-<path d="M640 592v24" stroke="#667f80" stroke-width="2"/>
-<rect x="40" y="616" width="1200" height="64" rx="14" fill="#e2ecee" stroke="none"/>
-<text x="64" y="656" fill="#0e5577" font-size="21" font-weight="680">项目外的私有目录</text>
-<text x="425" y="656" fill="#112e34" font-size="19" font-weight="500">运行状态   /   费用   /   验证证据   /   独立补丁   /   可恢复的原件</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1073 400" role="img" lang="zh-CN" aria-labelledby="archify-diagram-title archify-diagram-description" data-preset="classic" data-quality-profile="showcase" data-reader-fit="intrinsic-height" data-reader-min-text="7.5" data-reader-primary-text="14">
+        <title id="archify-diagram-title">pit-stop · 从项目体检到修复写回</title>
+        <desc id="archify-diagram-description">由 Archify 生成的架构图。</desc>
+        <!-- Definitions -->
+        <!-- Viewer SHA-256 033f57b0e83e33f984cd42d3b9ec5562b792278eda31d7a334f20c1127825e47 -->
+<style>
+  svg { --mask:#fff; --ink:#142539; --sub:#354964; --blue:#0969da; --green:#00775b; --red:#b42347; --purple:#6939c6; --gold:#995500; }
+  @media (prefers-color-scheme:dark) {
+    svg { --mask:#101721; --ink:#f0f6fc; --sub:#c2cfe0; --blue:#76b9ff; --green:#53ddb0; --red:#ff8ca5; --purple:#c3a7ff; --gold:#ffc669; }
+  }
+  text { font:600 13px system-ui, "Microsoft YaHei", sans-serif; fill:var(--ink) }
+  .t-primary { font-size:16px; font-weight:700 }
+  [data-node-id] .t-muted { font-size:12px; font-weight:400; fill:var(--sub); transform:translateY(4px) }
+  .c-grid, .c-mask { display:none }
+  .c-region { stroke:var(--gold); stroke-dasharray:5 5; fill:var(--gold); fill-opacity:.04 }
+  .t-cloud { fill:var(--gold) }
+  [data-node-kind="frontend"] { color:var(--blue) }
+  [data-node-kind="backend"] { color:var(--green) }
+  [data-node-kind="security"] { color:var(--red) }
+  [data-node-kind="database"] { color:var(--purple) }
+  [data-node-kind="external"] { color:var(--sub) }
+  [data-node-id] rect { stroke:currentColor; fill:currentColor; fill-opacity:.07 }
+  .semantic-sigil { stroke:currentColor; fill:none; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round }
+  .sigil-fill { fill:currentColor }
+  .a-emphasis, .a-dashed, .a-security { fill:none; stroke:currentColor }
+  .a-emphasis { color:var(--green) }
+  .a-dashed { color:var(--purple); stroke-dasharray:6 4 }
+  .a-security { color:var(--red); stroke-dasharray:6 4 }
+  .m-emphasis, .t-edge-emphasis { fill:var(--green) }
+  .m-dashed, .t-edge-dashed { fill:var(--purple) }
+  .m-security, .t-edge-security { fill:var(--red) }
+  [data-edge-from] text { paint-order:stroke; stroke:var(--mask); stroke-width:4px; stroke-linejoin:round }
+  :is([data-edge-to="report"], [data-edge-to="state"], [data-edge-to="pending"], [data-edge-to="project"]) text { transform:translateX(-10px) }
+</style>
+<rect width="100%" height="100%" rx="16" fill="var(--mask)"/>
+<defs>
+          <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" class="m-default" />
+          </marker>
+          <marker id="arrowhead-emphasis" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" class="m-emphasis" />
+          </marker>
+          <marker id="arrowhead-security" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" class="m-security" />
+          </marker>
+          <marker id="arrowhead-dashed" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" class="m-dashed" />
+          </marker>
+          <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+            <path d="M 40 0 L 0 0 0 40" class="c-grid" stroke-width="0.5"/>
+          </pattern>
+        </defs>
+
+        <!-- Background Grid -->
+        <rect width="100%" height="100%" fill="url(#grid)" />
+
+        <!-- Boundaries (behind everything) -->
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="0" data-composition-frame-label="增强版修复流程" x="289" y="56" width="744" height="118" rx="12" class="c-region" stroke-width="1"/>
+
+        <!-- Connection paths (before components for correct z-order) -->
+        <g data-graph-role="automatic-crossover" style="--step:0">
+          <path data-graph-role="automatic-crossover-underlay" d="M 194 117 L 310 117" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="agent" data-edge-to="draft" data-edge-label="请求修复" data-edge-key="0" data-edge-id="agent-to-draft" data-composition-points="194,117;310,117" data-composition-crossover="halo" data-composition-independent="true" d="M 194 117 L 310 117" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:1">
+          <path data-graph-role="automatic-crossover-underlay" d="M 468 117 L 574 117" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="draft" data-edge-to="checks" data-edge-label="分组补丁" data-edge-key="1" data-edge-id="draft-to-checks" data-composition-points="468,117;574,117" data-composition-crossover="halo" data-composition-independent="true" d="M 468 117 L 574 117" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:2">
+          <path data-graph-role="automatic-crossover-underlay" d="M 732 117 L 854 117" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="checks" data-edge-to="write" data-edge-label="通过且已授权" data-edge-key="2" data-edge-id="checks-to-write" data-composition-points="732,117;854,117" data-composition-crossover="halo" data-composition-independent="true" d="M 732 117 L 854 117" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:3">
+          <path data-graph-role="automatic-crossover-underlay" d="M 115 154 L 115 258" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="agent" data-edge-to="report" data-edge-label="体检或基础版" data-edge-key="3" data-edge-id="agent-to-report" data-composition-points="115,154;115,258" data-composition-crossover="halo" data-composition-independent="true" d="M 115 154 L 115 258" class="a-dashed" stroke-width="1.5" marker-end="url(#arrowhead-dashed)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:4">
+          <path data-graph-role="automatic-crossover-underlay" d="M 389 154 L 389 258" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="draft" data-edge-to="state" data-edge-label="保存" data-edge-key="4" data-edge-id="draft-to-state" data-composition-points="389,154;389,258" data-composition-crossover="halo" data-composition-independent="true" d="M 389 154 L 389 258" class="a-dashed" stroke-width="1.5" marker-end="url(#arrowhead-dashed)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:5">
+          <path data-graph-role="automatic-crossover-underlay" d="M 653 154 L 653 258" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="checks" data-edge-to="pending" data-edge-label="条件不足" data-edge-key="5" data-edge-id="checks-to-pending" data-composition-points="653,154;653,258" data-composition-crossover="halo" data-composition-independent="true" d="M 653 154 L 653 258" class="a-security" stroke-width="1.5" marker-end="url(#arrowhead-security)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:6">
+          <path data-graph-role="automatic-crossover-underlay" d="M 933 154 L 933 258" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="write" data-edge-to="project" data-edge-label="确认无冲突" data-edge-key="6" data-edge-id="write-to-project" data-composition-points="933,154;933,258" data-composition-crossover="halo" data-composition-independent="true" d="M 933 154 L 933 258" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+        </g>
+
+        <!-- Components -->
+        <g id="node-agent" data-node-id="agent" data-node-label="编程助手" aria-label="聚焦编程助手，确认范围，调查问题, 架构组件" data-node-kind="frontend" data-node-sublabel="确认范围，调查问题" data-node-context="架构组件">
+          <title>编程助手 · 确认范围，调查问题 · 架构组件</title>
+          <rect x="36" y="80" width="158" height="74" rx="6" class="c-mask"/>
+          <rect x="36" y="80" width="158" height="74" rx="6" class="c-frontend" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="person" class="semantic-sigil s-frontend" transform="translate(42 86) scale(0.6875)">
+            <circle cx="8" cy="4.5" r="2.5"/><path d="M3 14v-2a5 5 0 0 1 10 0v2"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="115" y="115" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">编程助手</text>
+        <text data-detail="context" x="115" y="131" class="t-muted" font-size="9" text-anchor="middle">确认范围，调查问题</text>
+        </g>
+
+        <g id="node-draft" data-node-id="draft" data-node-label="本地引擎" aria-label="聚焦本地引擎，创建快照和隔离草稿, 增强版修复流程" data-node-kind="backend" data-node-sublabel="创建快照和隔离草稿" data-node-context="增强版修复流程">
+          <title>本地引擎 · 创建快照和隔离草稿 · 增强版修复流程</title>
+          <rect x="310" y="80" width="158" height="74" rx="6" class="c-mask"/>
+          <rect x="310" y="80" width="158" height="74" rx="6" class="c-backend" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(316 86) scale(0.6875)">
+            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="389" y="115" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">本地引擎</text>
+        <text data-detail="context" x="389" y="131" class="t-muted" font-size="9" text-anchor="middle">创建快照和隔离草稿</text>
+        </g>
+
+        <g id="node-checks" data-node-id="checks" data-node-label="验证与复审" aria-label="聚焦验证与复审，逐组检查，再组合测试, 增强版修复流程" data-node-kind="security" data-node-sublabel="逐组检查，再组合测试" data-node-context="增强版修复流程">
+          <title>验证与复审 · 逐组检查，再组合测试 · 增强版修复流程</title>
+          <rect x="574" y="80" width="158" height="74" rx="6" class="c-mask"/>
+          <rect x="574" y="80" width="158" height="74" rx="6" class="c-security" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(580 86) scale(0.6875)">
+            <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
+            <path d="m5.8 8 1.5 1.5 3-3"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="653" y="115" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">验证与复审</text>
+        <text data-detail="context" x="653" y="131" class="t-muted" font-size="9" text-anchor="middle">逐组检查，再组合测试</text>
+        </g>
+
+        <g id="node-write" data-node-id="write" data-node-label="写回前检查" aria-label="聚焦写回前检查，核对工作区，记录日志, 增强版修复流程" data-node-kind="backend" data-node-sublabel="核对工作区，记录日志" data-node-context="增强版修复流程">
+          <title>写回前检查 · 核对工作区，记录日志 · 增强版修复流程</title>
+          <rect x="854" y="80" width="158" height="74" rx="6" class="c-mask"/>
+          <rect x="854" y="80" width="158" height="74" rx="6" class="c-backend" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="active" class="semantic-sigil s-backend" transform="translate(860 86) scale(0.6875)">
+            <path d="M2 8h3l1.5-3.5L9 12l1.6-4H14"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="933" y="115" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">写回前检查</text>
+        <text data-detail="context" x="933" y="131" class="t-muted" font-size="9" text-anchor="middle">核对工作区，记录日志</text>
+        </g>
+
+        <g id="node-report" data-node-id="report" data-node-label="只读结果" aria-label="聚焦只读结果，诊断报告或补丁建议, 架构组件" data-node-kind="frontend" data-node-sublabel="诊断报告或补丁建议" data-node-context="架构组件">
+          <title>只读结果 · 诊断报告或补丁建议 · 架构组件</title>
+          <rect x="36" y="258" width="158" height="74" rx="6" class="c-mask"/>
+          <rect x="36" y="258" width="158" height="74" rx="6" class="c-frontend" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="neutral" class="semantic-sigil s-frontend" transform="translate(42 264) scale(0.6875)">
+            <rect x="3" y="3" width="10" height="10" rx="2"/>
+            <circle cx="8" cy="8" r="1.2" class="sigil-fill"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="115" y="293" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">只读结果</text>
+        <text data-detail="context" x="115" y="309" class="t-muted" font-size="9" text-anchor="middle">诊断报告或补丁建议</text>
+        </g>
+
+        <g id="node-state" data-node-id="state" data-node-label="私有任务记录" aria-label="聚焦私有任务记录，运行编号和验证证据, 架构组件" data-node-kind="database" data-node-sublabel="运行编号和验证证据" data-node-context="架构组件">
+          <title>私有任务记录 · 运行编号和验证证据 · 架构组件</title>
+          <rect x="310" y="258" width="158" height="74" rx="6" class="c-mask"/>
+          <rect x="310" y="258" width="158" height="74" rx="6" class="c-database" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(316 264) scale(0.6875)">
+            <ellipse cx="8" cy="4" rx="5" ry="2"/>
+            <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="389" y="293" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">私有任务记录</text>
+        <text data-detail="context" x="389" y="309" class="t-muted" font-size="9" text-anchor="middle">运行编号和验证证据</text>
+        </g>
+
+        <g id="node-pending" data-node-id="pending" data-node-label="待处理补丁" aria-label="聚焦待处理补丁，查看、复验或放弃, 架构组件" data-node-kind="frontend" data-node-sublabel="查看、复验或放弃" data-node-context="架构组件">
+          <title>待处理补丁 · 查看、复验或放弃 · 架构组件</title>
+          <rect x="574" y="258" width="158" height="74" rx="6" class="c-mask"/>
+          <rect x="574" y="258" width="158" height="74" rx="6" class="c-frontend" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="waiting" class="semantic-sigil s-frontend" transform="translate(580 264) scale(0.6875)">
+            <path d="M4 2.5h8M4 13.5h8M5 3c0 2.8 2 3.2 3 5-1 1.8-3 2.2-3 5M11 3c0 2.8-2 3.2-3 5 1 1.8 3 2.2 3 5"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="653" y="293" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">待处理补丁</text>
+        <text data-detail="context" x="653" y="309" class="t-muted" font-size="9" text-anchor="middle">查看、复验或放弃</text>
+        </g>
+
+        <g id="node-project" data-node-id="project" data-node-label="项目文件" aria-label="聚焦项目文件，保留已有暂存内容, 架构组件" data-node-kind="external" data-node-sublabel="保留已有暂存内容" data-node-context="架构组件">
+          <title>项目文件 · 保留已有暂存内容 · 架构组件</title>
+          <rect x="854" y="258" width="158" height="74" rx="6" class="c-mask"/>
+          <rect x="854" y="258" width="158" height="74" rx="6" class="c-external" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="success" class="semantic-sigil s-external" transform="translate(860 264) scale(0.6875)">
+            <circle cx="8" cy="8" r="5.3"/>
+            <path d="m5.2 8 1.8 1.8 3.8-4"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="933" y="293" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">项目文件</text>
+        <text data-detail="context" x="933" y="309" class="t-muted" font-size="9" text-anchor="middle">保留已有暂存内容</text>
+        </g>
+
+        <!-- Connection labels -->
+        <g data-detail="context" data-edge-from="agent" data-edge-to="draft" data-edge-label="请求修复" data-edge-key="0" data-edge-id="agent-to-draft">
+          <rect x="227.8" y="97" width="48.4" height="14" rx="3" class="c-mask"/>
+          <text x="252" y="107" class="t-edge-emphasis" font-size="8" text-anchor="middle">请求修复</text>
+        </g>
+        <g data-detail="context" data-edge-from="draft" data-edge-to="checks" data-edge-label="分组补丁" data-edge-key="1" data-edge-id="draft-to-checks">
+          <rect x="496.8" y="97" width="48.4" height="14" rx="3" class="c-mask"/>
+          <text x="521" y="107" class="t-edge-emphasis" font-size="8" text-anchor="middle">分组补丁</text>
+        </g>
+        <g data-detail="context" data-edge-from="checks" data-edge-to="write" data-edge-label="通过且已授权" data-edge-key="2" data-edge-id="checks-to-write">
+          <rect x="759.2" y="97" width="67.6" height="14" rx="3" class="c-mask"/>
+          <text x="793" y="107" class="t-edge-emphasis" font-size="8" text-anchor="middle">通过且已授权</text>
+        </g>
+        <g data-detail="context" data-edge-from="agent" data-edge-to="report" data-edge-label="体检或基础版" data-edge-key="3" data-edge-id="agent-to-report">
+          <rect x="41.400000000000006" y="199" width="67.6" height="14" rx="3" class="c-mask"/>
+          <text x="75.2" y="209" class="t-edge-dashed" font-size="8" text-anchor="middle">体检或基础版</text>
+        </g>
+        <g data-detail="context" data-edge-from="draft" data-edge-to="state" data-edge-label="保存" data-edge-key="4" data-edge-id="draft-to-state">
+          <rect x="353" y="199" width="30" height="14" rx="3" class="c-mask"/>
+          <text x="368" y="209" class="t-edge-dashed" font-size="8" text-anchor="middle">保存</text>
+        </g>
+        <g data-detail="context" data-edge-from="checks" data-edge-to="pending" data-edge-label="条件不足" data-edge-key="5" data-edge-id="checks-to-pending">
+          <rect x="598.5999999999999" y="199" width="48.4" height="14" rx="3" class="c-mask"/>
+          <text x="622.8" y="209" class="t-edge-security" font-size="8" text-anchor="middle">条件不足</text>
+        </g>
+        <g data-detail="context" data-edge-from="write" data-edge-to="project" data-edge-label="确认无冲突" data-edge-key="6" data-edge-id="write-to-project">
+          <rect x="869" y="199" width="58" height="14" rx="3" class="c-mask"/>
+          <text x="898" y="209" class="t-edge-emphasis" font-size="8" text-anchor="middle">确认无冲突</text>
+        </g>
+
+        <!-- Boundary labels (foreground masks keep routes out of titles) -->
+        <g data-graph-role="structural-frame-label" data-composition-frame-id="0" data-composition-frame-kind="region" data-composition-frame-label="增强版修复流程">
+          <rect data-graph-role="structural-frame-label-mask" x="293" y="60" width="85.6" height="16" rx="3" class="c-mask"/>
+          <text data-boundary-label="" x="297" y="73" class="t-cloud" font-size="9" font-weight="600">增强版修复流程</text>
+        </g>
+
+        <!-- Legend -->
+
+      </svg>
