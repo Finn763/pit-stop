@@ -1,4 +1,9 @@
 $ErrorActionPreference = 'Stop'
+# Each inspection has a fresh private profile. Load the two system modules
+# directly so command discovery cannot consume the inspection timeout.
+Import-Module "$PSHOME\Modules\Microsoft.PowerShell.Utility\Microsoft.PowerShell.Utility.psd1"
+Import-Module "$PSHOME\Modules\Microsoft.PowerShell.Management\Microsoft.PowerShell.Management.psd1"
+
 $reader = [IO.StreamReader]::new([Console]::OpenStandardInput(), [Text.Encoding]::UTF8)
 $pairs = ConvertFrom-Json -InputObject $reader.ReadToEnd()
 

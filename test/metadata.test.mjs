@@ -83,6 +83,22 @@ function staged(t, mode = 0o644) {
   return { ...f, store, target, fresh, old, edit, install, archive:join(store.dir,'originals') }
 }
 
+test('Windows inspects ordinary files without scanning for PowerShell modules', { skip:!windows }, t => {
+  const f = staged(t)
+  const bin = join(process.env.SystemRoot, 'System32', 'WindowsPowerShell', 'v1.0')
+  const script = readFileSync(new URL('../engine/metadata-windows.ps1', import.meta.url), 'utf8')
+  // A fresh private profile has no module analysis cache. Make accidental
+  // discovery deterministic instead of asserting a machine-specific duration.
+  const count = execFileSync(join(bin,'powershell.exe'), [
+    '-NoLogo','-NoProfile','-NonInteractive','-Command',"$PSModuleAutoLoadingPreference = 'None'\n" + script,
+  ], {
+    cwd:bin, windowsHide:true, encoding:'utf8', timeout:30_000,
+    input:JSON.stringify([[f.target,f.fresh]]),
+    env:{ ...f.env, PSModulePath:join(bin,'Modules'), PSModuleAnalysisCachePath:join(f.tmp,'cache') },
+  })
+  assert.equal(count,'1')
+})
+
 test('both layouts accept ordinary files and cleanup retries require the exact archived inode', t => {
   const f = staged(t)
   guardMetadata(f.store,[f.edit])
